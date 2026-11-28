@@ -760,20 +760,6 @@
       "url": "https://blog.talosintelligence.com/bring-a-tent-ive-got-the-coffee-lessons-from-it-sa/",
       "weight": 1.5
     },
-    "url:https://blog.talosintelligence.com/ir-trends-q3-2026/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://blog.talosintelligence.com/ir-trends-q3-2026/",
-      "publishable": true,
-      "published": "2026-10-29T14:00:00+00:00",
-      "ransomware": true,
-      "seen_at": "2026-11-26T05:01:04.946265+00:00",
-      "source": "Cisco Talos",
-      "summary": "Phishing remained the leading initial access technique, while percentage of ransomware and pre-ransomware cases increased. Finance and public administration tied as the top-targeted industries.",
-      "title": "IR trends Q3 2026: Actors impersonate IT help desks in vishing attacks as ransomware activity increases",
-      "url": "https://blog.talosintelligence.com/ir-trends-q3-2026/",
-      "weight": 1.5
-    },
     "url:https://blog.talosintelligence.com/java4shell/": {
       "cves": [
         "CVE-2026-114938"
@@ -816,20 +802,6 @@
       "summary": "Amy reflects on a formative college anthropology course that taught her the power of asking questions to bridge cultural gaps.",
       "title": "Never be afraid to ask questions",
       "url": "https://blog.talosintelligence.com/never-be-afraid-to-ask-questions/",
-      "weight": 1.5
-    },
-    "url:https://blog.talosintelligence.com/nik-c2-new-ai-enabled-framework/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://blog.talosintelligence.com/nik-c2-new-ai-enabled-framework/",
-      "publishable": true,
-      "published": "2026-10-29T10:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:04.946267+00:00",
-      "source": "Cisco Talos",
-      "summary": "Cisco Talos observed a new AI-integrated command-and-control (C2) framework in the wild called \u201cNIK C2.\u201d",
-      "title": "NIK C2: The new AI-enabled command-and-control framework",
-      "url": "https://blog.talosintelligence.com/nik-c2-new-ai-enabled-framework/",
       "weight": 1.5
     },
     "url:https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/": {
@@ -1523,6 +1495,20 @@
       "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
       "title": "pCloud confirms password manager hack after suspicious login alerts",
       "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "publishable": true,
+      "published": "2026-11-28T15:32:49+00:00",
+      "ransomware": false,
+      "seen_at": "2026-11-28T16:56:14.288081+00:00",
+      "source": "BleepingComputer",
+      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/": {
@@ -2433,20 +2419,6 @@
       "url": "https://www.huntress.com/blog/n-able-disables-cloud-services-following-disclosure-of-able2shell-exploit-chains",
       "weight": 1.4
     },
-    "url:https://www.huntress.com/blog/reports-that-siem-is-dead-are-exaggerated": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/reports-that-siem-is-dead-are-exaggerated",
-      "publishable": true,
-      "published": "2026-10-29T14:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.345666+00:00",
-      "source": "Huntress Blog",
-      "summary": "SIEM isn't dead. Its bloated pricing model is. Discover why legacy pricing models need to go, how AI fits in, and how to build a smarter, cost-effective security logging strategy.",
-      "title": "Reports of SIEM's Death Have Been Greatly Exaggerated",
-      "url": "https://www.huntress.com/blog/reports-that-siem-is-dead-are-exaggerated",
-      "weight": 1.4
-    },
     "url:https://www.huntress.com/blog/rmm-alerts-msp-soc-incident-response": {
       "cves": [],
       "kev": false,
@@ -2714,5 +2686,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-11-28T07:57:14.049197+00:00"
+  "updated": "2026-11-28T16:56:14.699360+00:00"
 }
