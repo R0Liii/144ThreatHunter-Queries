@@ -10,7 +10,7 @@
       ],
       "severity": "medium",
       "status": "experimental",
-      "summary": "Huntress investigated unauthorized Microsoft Entra application sign-ins using existing service principal credentials. This hunt finds successful sign-ins from a source IP absent from that service principal\u2019s preceding 14-day baseline. It compares identities within each Entra tenant and normalizes IPv4 and IPv6 before comparison. A new source IP is a lead to verify with the application owner.",
+      "summary": "Todyl investigated unauthorized Microsoft Entra application sign-ins using existing service principal credentials. This hunt finds successful sign-ins from a source IP absent from that service principal\u2019s preceding 14-day baseline. It compares identities within each Entra tenant and normalizes IPv4 and IPv6 before comparison. A new source IP is a lead to verify with the application owner.",
       "techniques": [
         "T1078.004"
       ],

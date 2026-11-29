@@ -17,12 +17,12 @@ threat:
   name: Abuse of existing Entra application credentials
   cves: []
   actors: []
-summary: Huntress investigated unauthorized Microsoft Entra application sign-ins using existing service
-  principal credentials. This hunt finds successful sign-ins from a source IP absent from that service
-  principal’s preceding 14-day baseline. It compares identities within each Entra tenant and normalizes
-  IPv4 and IPv6 before comparison. A new source IP is a lead to verify with the application owner.
+summary: Todyl investigated unauthorized Microsoft Entra application sign-ins using existing service principal
+  credentials. This hunt finds successful sign-ins from a source IP absent from that service principal’s
+  preceding 14-day baseline. It compares identities within each Entra tenant and normalizes IPv4 and IPv6
+  before comparison. A new source IP is a lead to verify with the application owner.
 sources:
-- https://support.huntress.io/hc/en-us/articles/57116045727379-2026-November-Suspicious-Entra-App-Sign-Ins-from-a-Malicious-IP
+- https://www.todyl.com/blog/stolen-app-credentials-real-access-an-actor-is-signing-into-entra-id-and-azure-devops-as-your-workloads
 - https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/aadserviceprincipalsigninlogs
 - https://learn.microsoft.com/en-us/azure/azure-monitor/reference/queries/aadserviceprincipalsigninlogs
 - https://learn.microsoft.com/en-us/kusto/query/parse-ipv6-function?view=microsoft-fabric
