@@ -2,6 +2,24 @@
   "hunts": [
     {
       "cves": [],
+      "date": "2026-11-28",
+      "id": "TH-2026-0004",
+      "kql": "// TH-2026-0004 Entra service principal sign-ins from new IPs\n// Platform: Microsoft Sentinel / Azure Monitor Logs using TimeGenerated.\n// MITRE ATT&CK: T1078.004\nlet HuntStart = ago(1d);\nlet BaselineStart = HuntStart - 14d;\nlet PriorSources =\n    AADServicePrincipalSignInLogs\n    | where TimeGenerated >= BaselineStart and TimeGenerated < HuntStart\n    | where ResultType in~ (\"0\", \"Success\")\n    | where isnotempty(AADTenantId) and isnotempty(ServicePrincipalId)\n    | extend SourceKey = parse_ipv6(IPAddress)\n    | where isnotempty(SourceKey)\n    | distinct AADTenantId, ServicePrincipalId, SourceKey;\nlet RecentSources =\n    AADServicePrincipalSignInLogs\n    | where TimeGenerated >= HuntStart\n    | where ResultType in~ (\"0\", \"Success\")\n    | where isnotempty(AADTenantId) and isnotempty(ServicePrincipalId)\n    | extend SourceKey = parse_ipv6(IPAddress)\n    | where isnotempty(SourceKey)\n    | summarize FirstSeen=min(TimeGenerated), SignIns=count(),\n        arg_max(TimeGenerated, IPAddress, ServicePrincipalName, AppId,\n            ResourceDisplayName, ServicePrincipalCredentialKeyId, CorrelationId)\n        by AADTenantId, ServicePrincipalId, SourceKey;\nRecentSources\n| join kind=leftanti (PriorSources) on AADTenantId, ServicePrincipalId, SourceKey\n| join kind=inner (\n    PriorSources\n    | summarize BaselineSourceCount=count() by AADTenantId, ServicePrincipalId\n    ) on AADTenantId, ServicePrincipalId\n| project FirstSeen, LastSeen=TimeGenerated, SignIns, IPAddress, BaselineSourceCount,\n    AADTenantId, ServicePrincipalId, ServicePrincipalName, AppId,\n    ResourceDisplayName, ServicePrincipalCredentialKeyId, CorrelationId\n| order by LastSeen desc\n",
+      "platforms": [
+        "sentinel"
+      ],
+      "severity": "medium",
+      "status": "experimental",
+      "summary": "Huntress investigated unauthorized Microsoft Entra application sign-ins using existing service principal credentials. This hunt finds successful sign-ins from a source IP absent from that service principal\u2019s preceding 14-day baseline. It compares identities within each Entra tenant and normalizes IPv4 and IPv6 before comparison. A new source IP is a lead to verify with the application owner.",
+      "techniques": [
+        "T1078.004"
+      ],
+      "title": "Entra service principal sign-ins from new IPs",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-11-28-entra-service-principal-sign-ins-from-new-ips",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
       "date": "2026-11-27",
       "id": "TH-2026-0003",
       "kql": "// TH-2026-0003 Scheduled tasks launching encoded PowerShell\n// Platform: Microsoft Defender XDR\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated.\n// MITRE ATT&CK: T1053.005, T1059.001\nDeviceProcessEvents\n| where Timestamp >= ago(7d)\n| where ActionType == \"ProcessCreated\"\n| where FileName in~ (\"powershell.exe\", \"pwsh.exe\")\n| where InitiatingProcessFileName =~ \"taskeng.exe\"\n    or (InitiatingProcessFileName =~ \"svchost.exe\"\n        and InitiatingProcessCommandLine matches regex @\"(?i)(^|[ \\t])-s[ \\t]+schedule($|[ \\t])\")\n| where ProcessCommandLine matches regex @\"(?i)(^|[ \\t])-(encodedcommand|enc|e)[ \\t]+\"\n| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,\n    FileName, FolderPath, ProcessId, ProcessCommandLine, InitiatingProcessFileName,\n    InitiatingProcessId, InitiatingProcessCommandLine\n| order by Timestamp desc\n",

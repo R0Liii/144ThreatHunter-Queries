@@ -1,0 +1,34 @@
+// TH-2026-0004 Entra service principal sign-ins from new IPs
+// Platform: Microsoft Sentinel / Azure Monitor Logs using TimeGenerated.
+// MITRE ATT&CK: T1078.004
+let HuntStart = ago(1d);
+let BaselineStart = HuntStart - 14d;
+let PriorSources =
+    AADServicePrincipalSignInLogs
+    | where TimeGenerated >= BaselineStart and TimeGenerated < HuntStart
+    | where ResultType in~ ("0", "Success")
+    | where isnotempty(AADTenantId) and isnotempty(ServicePrincipalId)
+    | extend SourceKey = parse_ipv6(IPAddress)
+    | where isnotempty(SourceKey)
+    | distinct AADTenantId, ServicePrincipalId, SourceKey;
+let RecentSources =
+    AADServicePrincipalSignInLogs
+    | where TimeGenerated >= HuntStart
+    | where ResultType in~ ("0", "Success")
+    | where isnotempty(AADTenantId) and isnotempty(ServicePrincipalId)
+    | extend SourceKey = parse_ipv6(IPAddress)
+    | where isnotempty(SourceKey)
+    | summarize FirstSeen=min(TimeGenerated), SignIns=count(),
+        arg_max(TimeGenerated, IPAddress, ServicePrincipalName, AppId,
+            ResourceDisplayName, ServicePrincipalCredentialKeyId, CorrelationId)
+        by AADTenantId, ServicePrincipalId, SourceKey;
+RecentSources
+| join kind=leftanti (PriorSources) on AADTenantId, ServicePrincipalId, SourceKey
+| join kind=inner (
+    PriorSources
+    | summarize BaselineSourceCount=count() by AADTenantId, ServicePrincipalId
+    ) on AADTenantId, ServicePrincipalId
+| project FirstSeen, LastSeen=TimeGenerated, SignIns, IPAddress, BaselineSourceCount,
+    AADTenantId, ServicePrincipalId, ServicePrincipalName, AppId,
+    ResourceDisplayName, ServicePrincipalCredentialKeyId, CorrelationId
+| order by LastSeen desc

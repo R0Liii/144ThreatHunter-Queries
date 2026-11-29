@@ -1,0 +1,46 @@
+id: TH-2026-0004
+title: Entra service principal sign-ins from new IPs
+date: '2026-11-28'
+author: Jose (R0Liii)
+status: experimental
+severity: medium
+platforms:
+- sentinel
+tables:
+- AADServicePrincipalSignInLogs
+attack:
+  tactics:
+  - TA0001
+  techniques:
+  - T1078.004
+threat:
+  name: Abuse of existing Entra application credentials
+  cves: []
+  actors: []
+summary: Huntress investigated unauthorized Microsoft Entra application sign-ins using existing service
+  principal credentials. This hunt finds successful sign-ins from a source IP absent from that service
+  principal’s preceding 14-day baseline. It compares identities within each Entra tenant and normalizes
+  IPv4 and IPv6 before comparison. A new source IP is a lead to verify with the application owner.
+sources:
+- https://support.huntress.io/hc/en-us/articles/57116045727379-2026-November-Suspicious-Entra-App-Sign-Ins-from-a-Malicious-IP
+- https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/aadserviceprincipalsigninlogs
+- https://learn.microsoft.com/en-us/azure/azure-monitor/reference/queries/aadserviceprincipalsigninlogs
+- https://learn.microsoft.com/en-us/kusto/query/parse-ipv6-function?view=microsoft-fabric
+- https://attack.mitre.org/techniques/T1078/004/
+false_positives:
+- CI runners, automation services, or integration partners with rotating outbound addresses.
+- A planned NAT change, regional failover, migration, or replacement of a self-hosted runner.
+tuning: Requires Microsoft Entra service principal sign-in logs routed to a Sentinel or Log Analytics
+  workspace with at least 15 days of representative history. Use a longer baseline for infrequent jobs
+  and exclude verified egress ranges per service principal where appropriate. The hunt requires a prior
+  successful sign-in from that service principal and a parseable source IP. Managed identities use separate
+  telemetry. Treat the most recent resource, credential key, and correlation ID as pivots and inspect
+  the individual sign-in events.
+triage:
+- Use the Entra tenant and service principal IDs to identify the app owner and verify the source IP against
+  expected workload egress and recent change records.
+- Review the underlying sign-ins during the returned time window. Compare target resources and credential
+  key IDs against the principal’s normal use.
+- Check Entra audit logs and application ownership records for unexpected recent credential or permission
+  changes. Escalate unexplained access through the identity incident response process.
+validated: syntax
