@@ -128,22 +128,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
       "weight": 2.0
     },
-    "kev:CVE-2026-111357": {
-      "cves": [
-        "CVE-2026-111357"
-      ],
-      "kev": true,
-      "key": "kev:CVE-2026-111357",
-      "publishable": true,
-      "published": "2026-10-30T00:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.265816+00:00",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "summary": "Ivanti Connect Secure contains a missing authentication for critical function vulnerability that could allow a local authenticated attacker to escalate their privileges. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-118527.",
-      "title": "CVE-2026-111357 Ivanti Connect Secure: Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111357",
-      "weight": 2.0
-    },
     "kev:CVE-2026-111560": {
       "cves": [
         "CVE-2026-111560"
@@ -238,22 +222,6 @@
       "summary": "SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution.",
       "title": "CVE-2026-116779 SignalWire FreeSwitch: SignalWire FreeSwitch Code Injection Vulnerability",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116779",
-      "weight": 2.0
-    },
-    "kev:CVE-2026-118527": {
-      "cves": [
-        "CVE-2026-118527"
-      ],
-      "kev": true,
-      "key": "kev:CVE-2026-118527",
-      "publishable": true,
-      "published": "2026-10-30T00:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.265814+00:00",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "summary": "Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-111357.",
-      "title": "CVE-2026-118527 Ivanti Connect Secure: Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118527",
       "weight": 2.0
     },
     "kev:CVE-2026-119977": {
@@ -704,20 +672,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90817",
       "weight": 2.0
     },
-    "url:https://blog.talosintelligence.com/a-quiet-week-in-infosec/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://blog.talosintelligence.com/a-quiet-week-in-infosec/",
-      "publishable": true,
-      "published": "2026-10-29T18:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:04.946264+00:00",
-      "source": "Cisco Talos",
-      "summary": "In this edition of the Threat Source newsletter, William explores how PHP has taken over the conversation, Node.js has joined in, but underneath it all, there are still good people doing good work.",
-      "title": "A quiet week in infosec <.<",
-      "url": "https://blog.talosintelligence.com/a-quiet-week-in-infosec/",
-      "weight": 1.5
-    },
     "url:https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/": {
       "cves": [],
       "kev": false,
@@ -1112,23 +1066,6 @@
       "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/",
       "weight": 1.5
     },
-    "url:https://unit42.paloaltonetworks.com/cve-2026-109618-cve-2026-109619/": {
-      "cves": [
-        "CVE-2026-109618",
-        "CVE-2026-109619"
-      ],
-      "kev": false,
-      "key": "url:https://unit42.paloaltonetworks.com/cve-2026-109618-cve-2026-109619/",
-      "publishable": true,
-      "published": "2026-10-29T18:00:34+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:04.696324+00:00",
-      "source": "Unit 42",
-      "summary": "CVE-2026-109618 and CVE-2026-109619 are Critical vulnerabilities in PHP, a scripting language used globally for web servers and CMS systems. The post Threat Brief: Critical Vulnerabilities in PHP: CVE-2026-109618, CVE-2026-109619 (Updated November 19) appeared first on Unit 42 .",
-      "title": "Threat Brief: Critical Vulnerabilities in PHP: CVE-2026-109618, CVE-2026-109619 (Updated November 19)",
-      "url": "https://unit42.paloaltonetworks.com/cve-2026-109618-cve-2026-109619/",
-      "weight": 1.5
-    },
     "url:https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/": {
       "cves": [
         "CVE-2026-123633"
@@ -1311,6 +1248,20 @@
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning about a critical vulnerability in Danfoss AK-SM 8xxA Series controllers used by food retailers to manage commercial refrigeration, HVAC, and lighting systems. [...]",
       "title": "CISA warns of critical unpatched flaw in Danfoss refrigeration controllers",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "publishable": true,
+      "published": "2026-11-28T17:45:59+00:00",
+      "ransomware": false,
+      "seen_at": "2026-11-29T01:22:26.086714+00:00",
+      "source": "BleepingComputer",
+      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/": {
@@ -2686,5 +2637,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-11-28T16:56:14.699360+00:00"
+  "updated": "2026-11-29T01:22:26.412414+00:00"
 }
