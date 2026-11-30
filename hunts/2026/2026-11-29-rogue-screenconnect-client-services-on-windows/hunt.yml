@@ -1,0 +1,44 @@
+id: TH-2026-0005
+title: Rogue ScreenConnect client services on Windows
+date: '2026-11-29'
+author: Jose (R0Liii)
+status: experimental
+severity: medium
+platforms:
+- defender-xdr
+- sentinel
+tables:
+- DeviceProcessEvents
+attack:
+  tactics:
+  - TA0011
+  techniques:
+  - T1219.002
+threat:
+  name: Rogue ScreenConnect clients in the SCKit investigation
+  cves: []
+  actors: []
+summary: Huntress documented a rogue ScreenConnect client installed as a service that posed as a Windows
+  update component. This hunt surfaces the observed executable name, or a client-service executable running
+  from a Windows Update Agent lookalike directory. Check matches against your approved remote support
+  inventory.
+sources:
+- https://www.huntress.com/blog/sckit-worm-rogue-screenconnect
+- https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table
+- https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/deviceprocessevents
+- https://attack.mitre.org/techniques/T1219/002/
+false_positives:
+- Authorized detection exercises or remote support packaging tests using the same names.
+- A custom support utility that uses the same ProgramData directory and executable suffix.
+tuning: Requires Windows process creation data. Use DeviceProcessEvents in Microsoft Defender XDR, or
+  a Sentinel workspace ingesting that table. The Sigma rule expects a full process path in Image. Begin
+  with seven days and compare hits with approved support software before making exceptions. Confirm sanctioned
+  exceptions by device and package. This hunt covers the documented image and folder pattern.
+triage:
+- Review strong identity signals such as the executable hash, package provenance, and signing information.
+  Compare them with the approved remote support package for that device.
+- Find the associated Windows service in the device timeline and compare its configured executable and
+  account with the device’s expected configuration.
+- Review related support installation and connection events. Escalate unapproved clients through your
+  incident response process.
+validated: syntax
