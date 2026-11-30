@@ -42,3 +42,9 @@
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
 | 2026-11-26 | [TH-2026-0001](../hunts/2026/2026-11-26-web-server-spawning-shells) | Web server worker processes spawning shells and recon tools | high |
+
+## [T1564.008](https://attack.mitre.org/techniques/T1564/008/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-11-30 | [TH-2026-0006](../hunts/2026/2026-11-30-exchange-inbox-rules-that-mark-and-delete-mail) | Exchange inbox rules that mark and delete mail | medium |
