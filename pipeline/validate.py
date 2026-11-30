@@ -35,7 +35,8 @@ KNOWN_TABLES = {
     "IdentityLogonEvents", "IdentityQueryEvents", "IdentityDirectoryEvents", "IdentityInfo",
     "CloudAppEvents", "AlertInfo", "AlertEvidence", "BehaviorInfo", "BehaviorEntities",
     # Sentinel / Log Analytics
-    "SigninLogs", "AADNonInteractiveUserSignInLogs", "AuditLogs", "AzureActivity",
+    "SigninLogs", "AADNonInteractiveUserSignInLogs", "AADServicePrincipalSignInLogs",
+    "AuditLogs", "AzureActivity",
     "OfficeActivity", "SecurityEvent", "Syslog", "CommonSecurityLog", "W3CIISLog",
     "AzureDiagnostics", "SecurityAlert", "SecurityIncident", "ThreatIntelligenceIndicator",
     "DnsEvents", "Event", "Heartbeat",

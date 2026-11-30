@@ -25,6 +25,12 @@
 | --- | --- | --- | --- |
 | 2026-11-26 | [TH-2026-0001](../hunts/2026/2026-11-26-web-server-spawning-shells) | Web server worker processes spawning shells and recon tools | high |
 
+## [T1078.004](https://attack.mitre.org/techniques/T1078/004/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-11-28 | [TH-2026-0004](../hunts/2026/2026-11-28-entra-service-principal-sign-ins-from-new-ips) | Entra service principal sign-ins from new IPs | medium |
+
 ## [T1219.002](https://attack.mitre.org/techniques/T1219/002/)
 
 | Date | ID | Hunt | Severity |
