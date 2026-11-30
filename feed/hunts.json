@@ -2,6 +2,25 @@
   "hunts": [
     {
       "cves": [],
+      "date": "2026-11-29",
+      "id": "TH-2026-0005",
+      "kql": "// TH-2026-0005 Rogue ScreenConnect client services on Windows\n// Platform: Microsoft Defender XDR\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated.\n// MITRE ATT&CK: T1219.002\nDeviceProcessEvents\n| where Timestamp >= ago(7d)\n| where ActionType == \"ProcessCreated\"\n| where FileName =~ \"UpdateConnect.ClientService.exe\"\n    or (FileName endswith \".ClientService.exe\"\n        and (FolderPath endswith @\"\\ProgramData\\Windows Update Agent\"\n             or FolderPath contains \"\\\\ProgramData\\\\Windows Update Agent\\\\\"\n             or FolderPath contains @\"\\ProgramData\\Windows Update Agent (\"))\n| project Timestamp, DeviceId, DeviceName, ReportId, AccountName, FileName, FolderPath,\n    SHA1, InitiatingProcessFileName, ProcessVersionInfoCompanyName\n| order by Timestamp desc\n",
+      "platforms": [
+        "defender-xdr",
+        "sentinel"
+      ],
+      "severity": "medium",
+      "status": "experimental",
+      "summary": "Huntress documented a rogue ScreenConnect client installed as a service that posed as a Windows update component. This hunt surfaces the observed executable name, or a client-service executable running from a Windows Update Agent lookalike directory. Check matches against your approved remote support inventory.",
+      "techniques": [
+        "T1219.002"
+      ],
+      "title": "Rogue ScreenConnect client services on Windows",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-11-29-rogue-screenconnect-client-services-on-windows",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
       "date": "2026-11-27",
       "id": "TH-2026-0003",
       "kql": "// TH-2026-0003 Scheduled tasks launching encoded PowerShell\n// Platform: Microsoft Defender XDR\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated.\n// MITRE ATT&CK: T1053.005, T1059.001\nDeviceProcessEvents\n| where Timestamp >= ago(7d)\n| where ActionType == \"ProcessCreated\"\n| where FileName in~ (\"powershell.exe\", \"pwsh.exe\")\n| where InitiatingProcessFileName =~ \"taskeng.exe\"\n    or (InitiatingProcessFileName =~ \"svchost.exe\"\n        and InitiatingProcessCommandLine matches regex @\"(?i)(^|[ \\t])-s[ \\t]+schedule($|[ \\t])\")\n| where ProcessCommandLine matches regex @\"(?i)(^|[ \\t])-(encodedcommand|enc|e)[ \\t]+\"\n| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,\n    FileName, FolderPath, ProcessId, ProcessCommandLine, InitiatingProcessFileName,\n    InitiatingProcessId, InitiatingProcessCommandLine\n| order by Timestamp desc\n",
