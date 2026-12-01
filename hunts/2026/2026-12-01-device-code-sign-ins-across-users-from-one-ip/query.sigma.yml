@@ -1,0 +1,52 @@
+title: Successful Microsoft Entra Device-Code Sign-In
+id: 1d73ef08-e335-4eff-8762-1554438e20c6
+name: successful_entra_device_code_signin
+status: experimental
+description: Selects successful device-code sign-ins with a tenant, user and source IP for correlation.
+references:
+    - https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/signinlogs
+tags:
+    - attack.credential-access
+    - attack.t1528
+logsource:
+    product: azure
+    service: signinlogs
+detection:
+    selection:
+        AuthenticationProtocol: deviceCode
+        ResultType: '0'
+    filter_missing:
+        - AADTenantId: null
+        - IPAddress: null
+        - UserId: null
+    filter_empty:
+        - AADTenantId: ''
+        - IPAddress: ''
+        - UserId: ''
+    condition: selection and not 1 of filter_*
+level: informational
+---
+title: Device-Code Sign-Ins Across Microsoft Entra Users From One IP
+id: 57f41035-a2b8-4510-a271-18cdf2b2d880
+status: experimental
+description: Finds one IP with successful device-code sign-ins for three or more distinct users in the same tenant within 24 hours.
+references:
+    - https://www.huntress.com/blog/device-code-phishing-evolving-threats
+    - https://www.hornetsecurity.com/en/blog/microsoft-365-device-code-phishing/
+tags:
+    - attack.credential-access
+    - attack.t1528
+correlation:
+    type: value_count
+    rules:
+        - successful_entra_device_code_signin
+    group-by:
+        - AADTenantId
+        - IPAddress
+    timespan: 24h
+    condition:
+        field: UserId
+        gte: 3
+falsepositives:
+    - Approved device-code clients used from a shared corporate proxy, VPN, or lab
+level: medium

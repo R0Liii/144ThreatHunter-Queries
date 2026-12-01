@@ -1,0 +1,16 @@
+// TH-2026-0007 Device-code sign-ins across users from one IP
+// Platform: Microsoft Sentinel, using Microsoft Entra SigninLogs.
+// MITRE ATT&CK: T1528
+let MinimumUsers = 3;
+SigninLogs
+| where TimeGenerated >= ago(24h)
+| where AuthenticationProtocol =~ "deviceCode" and ResultType == "0"
+| where isnotempty(AADTenantId) and isnotempty(IPAddress) and isnotempty(UserId)
+| summarize DistinctUsers = dcount(UserId), SignIns = count(),
+    FirstSeen = min(TimeGenerated), LastSeen = max(TimeGenerated),
+    UserNames = make_set_if(UserPrincipalName, isnotempty(UserPrincipalName), 20),
+    AppIds = make_set_if(AppId, isnotempty(AppId), 20),
+    AutonomousSystems = make_set_if(AutonomousSystemNumber, isnotempty(AutonomousSystemNumber), 5)
+    by AADTenantId, IPAddress
+| where DistinctUsers >= MinimumUsers
+| order by DistinctUsers desc, LastSeen desc

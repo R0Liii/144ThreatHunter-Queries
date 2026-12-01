@@ -43,6 +43,12 @@
 | --- | --- | --- | --- |
 | 2026-11-26 | [TH-2026-0001](../hunts/2026/2026-11-26-web-server-spawning-shells) | Web server worker processes spawning shells and recon tools | high |
 
+## [T1528](https://attack.mitre.org/techniques/T1528/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-01 | [TH-2026-0007](../hunts/2026/2026-12-01-device-code-sign-ins-across-users-from-one-ip) | Device-code sign-ins across users from one IP | medium |
+
 ## [T1564.008](https://attack.mitre.org/techniques/T1564/008/)
 
 | Date | ID | Hunt | Severity |
