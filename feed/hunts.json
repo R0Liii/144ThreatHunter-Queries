@@ -2,6 +2,24 @@
   "hunts": [
     {
       "cves": [],
+      "date": "2026-11-30",
+      "id": "TH-2026-0006",
+      "kql": "// TH-2026-0006 Exchange inbox rules that mark and delete mail\n// Platform: Microsoft Sentinel, using Exchange audit events from OfficeActivity.\n// MITRE ATT&CK: T1564.008\nOfficeActivity\n| where TimeGenerated >= ago(7d)\n| where OfficeWorkload =~ \"Exchange\"\n| where Operation in~ (\"New-InboxRule\", \"Set-InboxRule\")\n| where ResultStatus in~ (\"True\", \"Success\", \"Succeeded\")\n| where Parameters has_all (\"MarkAsRead\", \"DeleteMessage\")\n| mv-apply Parameter = parse_json(Parameters) on (\n    extend ParameterName = tostring(Parameter.Name), ParameterValue = tostring(Parameter.Value)\n    | summarize ReadActionCount = countif(ParameterName =~ \"MarkAsRead\" and ParameterValue =~ \"True\"),\n        DeleteActionCount = countif(ParameterName =~ \"DeleteMessage\" and ParameterValue =~ \"True\"),\n        RuleNames = make_set_if(ParameterValue, ParameterName in~ (\"Name\", \"Identity\") and isnotempty(ParameterValue), 8),\n        Mailboxes = make_set_if(ParameterValue, ParameterName =~ \"Mailbox\" and isnotempty(ParameterValue), 8)\n)\n| where ReadActionCount > 0 and DeleteActionCount > 0\n| project TimeGenerated, OrganizationId, OfficeId, Operation, UserId,\n    MailboxOwnerUPN, Mailboxes, RuleNames, ClientIP, ResultStatus\n| order by TimeGenerated desc\n",
+      "platforms": [
+        "sentinel"
+      ],
+      "severity": "medium",
+      "status": "experimental",
+      "summary": "Huntress documented mailbox rules that marked messages as read and deleted them during a Microsoft 365 account-compromise campaign. This Microsoft Sentinel hunt looks for successful Exchange inbox-rule changes where the same audit event explicitly enables both actions. Review the rule and affected mailbox before treating a match as malicious.",
+      "techniques": [
+        "T1564.008"
+      ],
+      "title": "Exchange inbox rules that mark and delete mail",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-11-30-exchange-inbox-rules-that-mark-and-delete-mail",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
       "date": "2026-11-29",
       "id": "TH-2026-0005",
       "kql": "// TH-2026-0005 Rogue ScreenConnect client services on Windows\n// Platform: Microsoft Defender XDR\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated.\n// MITRE ATT&CK: T1219.002\nDeviceProcessEvents\n| where Timestamp >= ago(7d)\n| where ActionType == \"ProcessCreated\"\n| where FileName =~ \"UpdateConnect.ClientService.exe\"\n    or (FileName endswith \".ClientService.exe\"\n        and (FolderPath endswith @\"\\ProgramData\\Windows Update Agent\"\n             or FolderPath contains \"\\\\ProgramData\\\\Windows Update Agent\\\\\"\n             or FolderPath contains @\"\\ProgramData\\Windows Update Agent (\"))\n| project Timestamp, DeviceId, DeviceName, ReportId, AccountName, FileName, FolderPath,\n    SHA1, InitiatingProcessFileName, ProcessVersionInfoCompanyName\n| order by Timestamp desc\n",

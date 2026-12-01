@@ -1,0 +1,20 @@
+// TH-2026-0006 Exchange inbox rules that mark and delete mail
+// Platform: Microsoft Sentinel, using Exchange audit events from OfficeActivity.
+// MITRE ATT&CK: T1564.008
+OfficeActivity
+| where TimeGenerated >= ago(7d)
+| where OfficeWorkload =~ "Exchange"
+| where Operation in~ ("New-InboxRule", "Set-InboxRule")
+| where ResultStatus in~ ("True", "Success", "Succeeded")
+| where Parameters has_all ("MarkAsRead", "DeleteMessage")
+| mv-apply Parameter = parse_json(Parameters) on (
+    extend ParameterName = tostring(Parameter.Name), ParameterValue = tostring(Parameter.Value)
+    | summarize ReadActionCount = countif(ParameterName =~ "MarkAsRead" and ParameterValue =~ "True"),
+        DeleteActionCount = countif(ParameterName =~ "DeleteMessage" and ParameterValue =~ "True"),
+        RuleNames = make_set_if(ParameterValue, ParameterName in~ ("Name", "Identity") and isnotempty(ParameterValue), 8),
+        Mailboxes = make_set_if(ParameterValue, ParameterName =~ "Mailbox" and isnotempty(ParameterValue), 8)
+)
+| where ReadActionCount > 0 and DeleteActionCount > 0
+| project TimeGenerated, OrganizationId, OfficeId, Operation, UserId,
+    MailboxOwnerUPN, Mailboxes, RuleNames, ClientIP, ResultStatus
+| order by TimeGenerated desc
