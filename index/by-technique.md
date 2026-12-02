@@ -54,3 +54,9 @@
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
 | 2026-11-30 | [TH-2026-0006](../hunts/2026/2026-11-30-exchange-inbox-rules-that-mark-and-delete-mail) | Exchange inbox rules that mark and delete mail | medium |
+
+## [T1566.002](https://attack.mitre.org/techniques/T1566/002/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-02 | [TH-2026-0008](../hunts/2026/2026-12-02-phishing-link-clicks-before-email-auto-purge) | Phishing link clicks before email auto-purge | medium |

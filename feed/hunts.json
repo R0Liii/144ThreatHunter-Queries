@@ -2,6 +2,24 @@
   "hunts": [
     {
       "cves": [],
+      "date": "2026-12-02",
+      "id": "TH-2026-0008",
+      "kql": "// TH-2026-0008 Phishing link clicks before email auto-purge\n// Platform: Microsoft Defender XDR, using Defender for Office 365 telemetry.\n// MITRE ATT&CK: T1566.002\nlet PurgeLookback = 7d;\nlet PrePurgeWindow = 48h;\nlet PhishPurges =\n    EmailPostDeliveryEvents\n    | where Timestamp >= ago(PurgeLookback + PrePurgeWindow)\n    | where ActionType == \"Phish ZAP\" and ActionResult == \"Success\"\n    | where isnotempty(NetworkMessageId) and isnotempty(RecipientEmailAddress)\n    | extend Mailbox = tolower(RecipientEmailAddress)\n    | summarize PurgedAt = min(Timestamp) by NetworkMessageId, Mailbox\n    | where PurgedAt >= ago(PurgeLookback);\nUrlClickEvents\n| where Timestamp >= ago(PurgeLookback + PrePurgeWindow)\n| where Workload == \"Email\" and (ActionType == \"ClickAllowed\" or IsClickedThrough == true)\n| where isnotempty(NetworkMessageId) and isnotempty(AccountUpn)\n| project NetworkMessageId, Mailbox = tolower(AccountUpn), ClickedAt = Timestamp,\n    ClickReportId = ReportId, ClickAction = ActionType, ContinuedPastWarning = IsClickedThrough\n| join kind=inner (PhishPurges) on NetworkMessageId, Mailbox\n| where ClickedAt < PurgedAt and ClickedAt >= PurgedAt - PrePurgeWindow\n| distinct Mailbox, NetworkMessageId, ClickReportId, ClickedAt, PurgedAt, ClickAction, ContinuedPastWarning\n| order by PurgedAt desc, ClickedAt desc\n",
+      "platforms": [
+        "defender-xdr"
+      ],
+      "severity": "medium",
+      "status": "experimental",
+      "summary": "Microsoft documented a November 2026 phishing campaign that impersonated Microsoft 365 outage notices. This Defender XDR hunt looks for email link clicks that Safe Links allowed or that continued past a warning before a successful phishing purge. It pairs the click and purge by message ID and mailbox to help prioritize account triage after automatic cleanup.",
+      "techniques": [
+        "T1566.002"
+      ],
+      "title": "Phishing link clicks before email auto-purge",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-02-phishing-link-clicks-before-email-auto-purge",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
       "date": "2026-12-01",
       "id": "TH-2026-0007",
       "kql": "// TH-2026-0007 Device-code sign-ins across users from one IP\n// Platform: Microsoft Sentinel, using Microsoft Entra SigninLogs.\n// MITRE ATT&CK: T1528\nlet MinimumUsers = 3;\nSigninLogs\n| where TimeGenerated >= ago(24h)\n| where AuthenticationProtocol =~ \"deviceCode\" and ResultType == \"0\"\n| where isnotempty(AADTenantId) and isnotempty(IPAddress) and isnotempty(UserId)\n| summarize DistinctUsers = dcount(UserId), SignIns = count(),\n    FirstSeen = min(TimeGenerated), LastSeen = max(TimeGenerated),\n    UserNames = make_set_if(UserPrincipalName, isnotempty(UserPrincipalName), 20),\n    AppIds = make_set_if(AppId, isnotempty(AppId), 20),\n    AutonomousSystems = make_set_if(AutonomousSystemNumber, isnotempty(AutonomousSystemNumber), 5)\n    by AADTenantId, IPAddress\n| where DistinctUsers >= MinimumUsers\n| order by DistinctUsers desc, LastSeen desc\n",

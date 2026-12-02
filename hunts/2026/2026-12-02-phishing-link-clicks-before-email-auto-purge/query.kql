@@ -1,0 +1,23 @@
+// TH-2026-0008 Phishing link clicks before email auto-purge
+// Platform: Microsoft Defender XDR, using Defender for Office 365 telemetry.
+// MITRE ATT&CK: T1566.002
+let PurgeLookback = 7d;
+let PrePurgeWindow = 48h;
+let PhishPurges =
+    EmailPostDeliveryEvents
+    | where Timestamp >= ago(PurgeLookback + PrePurgeWindow)
+    | where ActionType == "Phish ZAP" and ActionResult == "Success"
+    | where isnotempty(NetworkMessageId) and isnotempty(RecipientEmailAddress)
+    | extend Mailbox = tolower(RecipientEmailAddress)
+    | summarize PurgedAt = min(Timestamp) by NetworkMessageId, Mailbox
+    | where PurgedAt >= ago(PurgeLookback);
+UrlClickEvents
+| where Timestamp >= ago(PurgeLookback + PrePurgeWindow)
+| where Workload == "Email" and (ActionType == "ClickAllowed" or IsClickedThrough == true)
+| where isnotempty(NetworkMessageId) and isnotempty(AccountUpn)
+| project NetworkMessageId, Mailbox = tolower(AccountUpn), ClickedAt = Timestamp,
+    ClickReportId = ReportId, ClickAction = ActionType, ContinuedPastWarning = IsClickedThrough
+| join kind=inner (PhishPurges) on NetworkMessageId, Mailbox
+| where ClickedAt < PurgedAt and ClickedAt >= PurgedAt - PrePurgeWindow
+| distinct Mailbox, NetworkMessageId, ClickReportId, ClickedAt, PurgedAt, ClickAction, ContinuedPastWarning
+| order by PurgedAt desc, ClickedAt desc

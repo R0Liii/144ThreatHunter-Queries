@@ -1,0 +1,50 @@
+id: TH-2026-0008
+title: Phishing link clicks before email auto-purge
+date: '2026-12-02'
+author: Jose (R0Liii)
+status: experimental
+severity: medium
+platforms:
+- defender-xdr
+tables:
+- EmailPostDeliveryEvents
+- UrlClickEvents
+attack:
+  tactics:
+  - TA0001
+  techniques:
+  - T1566.002
+threat:
+  name: Link-based email phishing followed by automatic remediation
+  cves: []
+  actors: []
+summary: Microsoft documented a November 2026 phishing campaign that impersonated Microsoft 365 outage
+  notices. This Defender XDR hunt looks for email link clicks that Safe Links allowed or that continued
+  past a warning before a successful phishing purge. It pairs the click and purge by message ID and mailbox
+  to help prioritize account triage after automatic cleanup.
+sources:
+- https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/
+- https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-emailpostdeliveryevents-table
+- https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-urlclickevents-table
+- https://learn.microsoft.com/en-us/defender-office-365/reports-mdo-email-collaboration-dashboard
+- https://learn.microsoft.com/en-us/defender-office-365/zero-hour-auto-purge
+- https://attack.mitre.org/techniques/T1566/002/
+false_positives:
+- An approved security simulation or analyst inspection that produces an allowed click on a message later
+  purged.
+- A legitimate message later misclassified as phishing. Confirm the verdict and destination in Threat
+  Explorer.
+tuning: Use Defender for Office 365 with Advanced Hunting access to both tables and verify that Safe Links
+  click tracking and Phish ZAP events are populated. Start with seven days of purge activity and a 48-hour
+  pre-purge click window. The query uses the first successful purge in the searched history for each message
+  and mailbox. It matches the click UPN to the recipient address case-insensitively. Map approved aliases
+  or shared mailboxes to verified identities before extending the correlation. Missing message IDs, alias
+  mismatches, and unobserved clicks limit coverage. Successful purge status describes message remediation.
+  Review the click and subsequent account activity to determine exposure.
+triage:
+- Use the message ID and recipient to open the email in Threat Explorer.
+- Check the click time, Safe Links action, and destination in the security portal.
+- Review sign-ins and session changes after the click. Establish whether the user entered credentials
+  or approved a prompt.
+- Confirm whether the message was sanctioned training before escalating.
+validated: syntax
