@@ -1,0 +1,50 @@
+id: TH-2026-0007
+title: Device-code sign-ins across users from one IP
+date: '2026-12-01'
+author: Jose (R0Liii)
+status: experimental
+severity: medium
+platforms:
+- sentinel
+tables:
+- SigninLogs
+attack:
+  tactics:
+  - TA0006
+  techniques:
+  - T1528
+threat:
+  name: Microsoft 365 device-code phishing
+  cves: []
+  actors: []
+summary: Hornetsecurity observed payment-themed device-code phishing in November 2026. Huntress observed
+  repeated successful device-code sign-ins associated with shared hosting infrastructure. This hunt groups
+  successful Microsoft Entra device-code sign-ins by tenant and source IP over 24 hours. It surfaces IPs
+  used by three or more distinct users for review against approved shared networks and apps.
+sources:
+- https://www.hornetsecurity.com/en/blog/microsoft-365-device-code-phishing/
+- https://www.huntress.com/blog/device-code-phishing-evolving-threats
+- https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/signinlogs
+- https://learn.microsoft.com/en-us/kusto/query/dcount-aggregation-function
+- https://attack.mitre.org/techniques/T1528/
+- https://sigmahq.io/docs/meta/correlations.html
+false_positives:
+- A rollout or training session where several users legitimately authenticate to the same approved device-code
+  client from a corporate proxy or VPN.
+- Shared lab, kiosk or build-host egress where multiple named users are expected to use device-code sign-ins.
+tuning: Ingest Microsoft Entra user sign-in logs into Sentinel and confirm that SigninLogs records AuthenticationProtocol,
+  ResultType, AADTenantId, UserId and IPAddress. Start with a 24-hour lookback and three distinct users,
+  then compare with normal device-code usage. Scope documented exceptions to the approved app and known
+  egress together. UserNames and AppIds are bounded triage samples. The result cannot confirm session
+  theft by itself. This hunt focuses on one recorded IP and misses single-account incidents and campaigns
+  that distribute sign-ins across different IPs. The Sigma version requires raw SigninLogs field mappings
+  and backend support for value_count correlation. Confirm how your backend applies its 24-hour window.
+triage:
+- Open the underlying sign-in records for the tenant, IP and time range. Review the user IDs, apps and
+  the network owner or ASN.
+- Verify the expected client and business purpose with the affected people through a trusted channel.
+  Check for a shared VPN, proxy or approved rollout.
+- If activity is unexpected, correlate the sign-ins with phishing reports and subsequent session activity.
+  If unauthorized access is confirmed, follow your identity incident response process and revoke affected
+  sessions.
+validated: syntax
