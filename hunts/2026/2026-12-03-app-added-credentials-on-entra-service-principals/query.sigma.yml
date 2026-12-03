@@ -1,0 +1,31 @@
+title: App-Initiated Entra Service Principal Credential Addition
+id: 456fd540-cc23-58bf-807e-9fa3fd4c7269
+status: experimental
+description: Detects successful service principal credential additions attributed to an app identifier without a recorded user identifier.
+references:
+    - https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/
+    - https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-audit-activities
+author: Jose Aguilar
+date: 2026-12-03
+tags:
+    - attack.persistence
+    - attack.t1098.001
+logsource:
+    product: azure
+    service: auditlogs
+    definition: Requires Microsoft Entra audit events with the initiating identity fields flattened to the names used below.
+detection:
+    selection_event:
+        ActivityDisplayName: 'Add service principal credentials'
+        Result: 'success'
+    selection_app:
+        - InitiatedBy.app.appId|re: '.+'
+        - InitiatedBy.app.servicePrincipalId|re: '.+'
+    filter_user:
+        - InitiatedBy.user.id|re: '.+'
+        - InitiatedBy.user.userPrincipalName|re: '.+'
+    condition: selection_event and selection_app and not filter_user
+falsepositives:
+    - Approved certificate or secret rotation by a workload identity
+    - Provisioning and deployment automation that adds service principal credentials
+level: medium

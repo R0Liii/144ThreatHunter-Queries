@@ -2,6 +2,24 @@
   "hunts": [
     {
       "cves": [],
+      "date": "2026-12-03",
+      "id": "TH-2026-0009",
+      "kql": "// TH-2026-0009 App-added credentials on Entra service principals\n// Platform: Microsoft Sentinel / Log Analytics. AuditLogs uses TimeGenerated.\n// MITRE ATT&CK: T1098.001 Additional Cloud Credentials\n// Prerequisite: Send Microsoft Entra AuditLogs to the workspace.\nlet Lookback = 7d;\nAuditLogs\n| where TimeGenerated >= ago(Lookback)\n| where ActivityDisplayName =~ \"Add service principal credentials\" and Result =~ \"success\"\n| extend InitiatingAppId = tostring(InitiatedBy.app.appId),\n         InitiatingServicePrincipalId = tostring(InitiatedBy.app.servicePrincipalId),\n         InitiatingAppName = tostring(InitiatedBy.app.displayName)\n| where isnotempty(InitiatingAppId) or isnotempty(InitiatingServicePrincipalId)\n| where isempty(tostring(InitiatedBy.user.id)) and isempty(tostring(InitiatedBy.user.userPrincipalName))\n| project TimeGenerated, ActivityDateTime, AADTenantId, AuditId = Id, CorrelationId,\n          InitiatingAppId, InitiatingServicePrincipalId, InitiatingAppName, TargetResources\n| order by TimeGenerated desc\n",
+      "platforms": [
+        "sentinel"
+      ],
+      "severity": "medium",
+      "status": "experimental",
+      "summary": "Microsoft reported application credential additions during Storm-0940 intrusions. This Sentinel hunt surfaces successful service principal credential additions where Entra recorded an app identifier and no user identifier. It keeps the actor, target resources, audit ID, and correlation ID together so analysts can distinguish expected credential rotation from changes that need investigation.",
+      "techniques": [
+        "T1098.001"
+      ],
+      "title": "App-added credentials on Entra service principals",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-03-app-added-credentials-on-entra-service-principals",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
       "date": "2026-12-01",
       "id": "TH-2026-0007",
       "kql": "// TH-2026-0007 Device-code sign-ins across users from one IP\n// Platform: Microsoft Sentinel, using Microsoft Entra SigninLogs.\n// MITRE ATT&CK: T1528\nlet MinimumUsers = 3;\nSigninLogs\n| where TimeGenerated >= ago(24h)\n| where AuthenticationProtocol =~ \"deviceCode\" and ResultType == \"0\"\n| where isnotempty(AADTenantId) and isnotempty(IPAddress) and isnotempty(UserId)\n| summarize DistinctUsers = dcount(UserId), SignIns = count(),\n    FirstSeen = min(TimeGenerated), LastSeen = max(TimeGenerated),\n    UserNames = make_set_if(UserPrincipalName, isnotempty(UserPrincipalName), 20),\n    AppIds = make_set_if(AppId, isnotempty(AppId), 20),\n    AutonomousSystems = make_set_if(AutonomousSystemNumber, isnotempty(AutonomousSystemNumber), 5)\n    by AADTenantId, IPAddress\n| where DistinctUsers >= MinimumUsers\n| order by DistinctUsers desc, LastSeen desc\n",

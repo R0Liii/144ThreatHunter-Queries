@@ -1,0 +1,16 @@
+// TH-2026-0009 App-added credentials on Entra service principals
+// Platform: Microsoft Sentinel / Log Analytics. AuditLogs uses TimeGenerated.
+// MITRE ATT&CK: T1098.001 Additional Cloud Credentials
+// Prerequisite: Send Microsoft Entra AuditLogs to the workspace.
+let Lookback = 7d;
+AuditLogs
+| where TimeGenerated >= ago(Lookback)
+| where ActivityDisplayName =~ "Add service principal credentials" and Result =~ "success"
+| extend InitiatingAppId = tostring(InitiatedBy.app.appId),
+         InitiatingServicePrincipalId = tostring(InitiatedBy.app.servicePrincipalId),
+         InitiatingAppName = tostring(InitiatedBy.app.displayName)
+| where isnotempty(InitiatingAppId) or isnotempty(InitiatingServicePrincipalId)
+| where isempty(tostring(InitiatedBy.user.id)) and isempty(tostring(InitiatedBy.user.userPrincipalName))
+| project TimeGenerated, ActivityDateTime, AADTenantId, AuditId = Id, CorrelationId,
+          InitiatingAppId, InitiatingServicePrincipalId, InitiatingAppName, TargetResources
+| order by TimeGenerated desc
