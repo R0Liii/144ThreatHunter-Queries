@@ -928,6 +928,20 @@
       "url": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
       "weight": 1.0
     },
+    "url:https://therecord.media/china-hackers-russia-belarus": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/china-hackers-russia-belarus",
+      "publishable": true,
+      "published": "2026-12-04T13:15:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-04T13:55:13.299277+00:00",
+      "source": "The Record",
+      "summary": "Chinese-speaking hackers have targeted dozens of organizations in Russia and Belarus as part of a cyber-espionage operation dating back to at least 2022, Kaspersky researchers said.",
+      "title": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
+      "url": "https://therecord.media/china-hackers-russia-belarus",
+      "weight": 1.0
+    },
     "url:https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance": {
       "cves": [],
       "kev": false,
@@ -1714,6 +1728,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "publishable": true,
+      "published": "2026-12-04T07:37:14+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-04T13:55:13.129787+00:00",
+      "source": "BleepingComputer",
+      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/": {
       "cves": [],
       "kev": false,
@@ -2108,6 +2136,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "publishable": true,
+      "published": "2026-12-04T10:50:25+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-04T13:55:13.129779+00:00",
+      "source": "BleepingComputer",
+      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/": {
       "cves": [],
       "kev": false,
@@ -2220,6 +2262,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "publishable": true,
+      "published": "2026-12-04T09:44:22+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-04T13:55:13.129782+00:00",
+      "source": "BleepingComputer",
+      "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/": {
       "cves": [],
       "kev": false,
@@ -2318,6 +2374,20 @@
       "summary": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
       "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
       "url": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "publishable": true,
+      "published": "2026-12-04T13:05:24+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-04T13:55:13.129772+00:00",
+      "source": "BleepingComputer",
+      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/": {
@@ -2626,6 +2696,20 @@
       "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
       "title": "Why the Service Desk Must Rethink Identity Verification",
       "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "publishable": true,
+      "published": "2026-12-04T08:38:40+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-04T13:55:13.129785+00:00",
+      "source": "BleepingComputer",
+      "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/": {
@@ -3565,6 +3649,20 @@
       "url": "https://www.huntress.com/blog/n-able-disables-cloud-services-following-disclosure-of-able2shell-exploit-chains",
       "weight": 1.4
     },
+    "url:https://www.huntress.com/blog/operation-broken-ledger": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.huntress.com/blog/operation-broken-ledger",
+      "publishable": true,
+      "published": "2026-12-03T18:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-04T13:55:12.958516+00:00",
+      "source": "Huntress Blog",
+      "summary": "Operation Broke Ledger put 60+ scrambaiters, hackers, and law enforcement in Tampa for a week. See what Huntress learned fighting cybercrime as a network.",
+      "title": "Operation Broken Ledger: Scrambaiters Take on Cybercrime",
+      "url": "https://www.huntress.com/blog/operation-broken-ledger",
+      "weight": 1.4
+    },
     "url:https://www.huntress.com/blog/rmm-alerts-msp-soc-incident-response": {
       "cves": [],
       "kev": false,
@@ -3902,5 +4000,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-04T01:10:41.175617+00:00"
+  "updated": "2026-12-04T13:55:13.299396+00:00"
 }
