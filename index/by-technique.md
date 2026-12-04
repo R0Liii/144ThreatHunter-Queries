@@ -37,6 +37,12 @@
 | --- | --- | --- | --- |
 | 2026-11-29 | [TH-2026-0005](../hunts/2026/2026-11-29-rogue-screenconnect-client-services-on-windows) | Rogue ScreenConnect client services on Windows | medium |
 
+## [T1490](https://attack.mitre.org/techniques/T1490/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-04 | [TH-2026-0010](../hunts/2026/2026-12-04-windows-shadow-copy-deletion-attempts) | Windows shadow copy deletion attempts | medium |
+
 ## [T1505.003](https://attack.mitre.org/techniques/T1505/003/)
 
 | Date | ID | Hunt | Severity |

@@ -1,0 +1,55 @@
+id: TH-2026-0010
+title: Windows shadow copy deletion attempts
+date: '2026-12-04'
+author: Jose (R0Liii)
+status: experimental
+severity: medium
+platforms:
+- defender-xdr
+tables:
+- DeviceProcessEvents
+attack:
+  tactics:
+  - TA0040
+  techniques:
+  - T1490
+threat:
+  name: Windows recovery inhibition
+  cves: []
+  actors:
+  - The Gentlemen
+summary: Microsoft documented VSSAdmin and WMIC shadow copy deletion in The Gentlemen ransomware, and
+  a November advisory highlighted the same recovery-inhibition behavior. This Defender XDR hunt surfaces
+  matching process launches on Windows with account, parent process, and device context so responders
+  can check the backup window and scope related activity.
+sources:
+- https://www.microsoft.com/en-us/security/blog/2026/05/28/the-gentlemen-ransomware-dissecting-a-self-propagating-go-encryptor/
+- https://www.csk.gov.in/alerts/The-Gentlemen-Ransomware.html
+- https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table
+- https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/vssadmin-delete-shadows
+- https://attack.mitre.org/techniques/T1490/
+false_positives:
+- An approved storage migration, restore exercise, or decommission that explicitly retires snapshots.
+- A scheduled backup or storage maintenance job that starts VSSAdmin or WMIC for retention cleanup.
+tuning: 'Requires Windows endpoints onboarded to Microsoft Defender for Endpoint and individual process-creation
+  events with command lines. The hunt starts with seven days of data. For Sigma, map process image, original
+  file name when available, and command line to the SIEM fields.
+
+
+  Confirm the parent executable path and service identity on the designated backup hosts, then narrow
+  any exclusion to that combination and its approved maintenance window. Keep the same tools visible on
+  other hosts and outside that window.
+
+
+  The query covers the direct VSSAdmin and WMIC argument patterns with available process telemetry. Coverage
+  omits script-based, API-based, and other command forms. Original file names help identify renamed utilities
+  when version metadata is present. Verify unexpected images independently.'
+triage:
+- Open the device timeline at the match and inspect the parent executable, account, and command line.
+  Check the change record and confirm the activity with the backup owner.
+- Check the affected volumes and recovery logs for actual snapshot loss. A process creation event records
+  the request, while the outcome needs corroboration.
+- Review the same parent process and account for similar launches on other devices. Look for alerts, unusual
+  file renames, or backup failures nearby. Escalate confirmed unauthorized activity through the incident
+  response process.
+validated: syntax

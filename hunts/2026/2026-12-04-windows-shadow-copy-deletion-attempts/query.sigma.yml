@@ -1,0 +1,33 @@
+title: Windows Shadow Copy Deletion Attempt via VSSAdmin or WMIC
+id: 32a071ce-fccc-5b34-b4e8-1a970c6607ba
+status: experimental
+description: Finds Windows process launches whose VSSAdmin or WMIC arguments indicate a volume shadow copy deletion attempt.
+references:
+    - https://www.microsoft.com/en-us/security/blog/2026/05/28/the-gentlemen-ransomware-dissecting-a-self-propagating-go-encryptor/
+    - https://www.csk.gov.in/alerts/The-Gentlemen-Ransomware.html
+    - https://attack.mitre.org/techniques/T1490/
+author: Jose Aguilar
+date: 2026-12-04
+tags:
+    - attack.impact
+    - attack.t1490
+logsource:
+    category: process_creation
+    product: windows
+    definition: Requires process image and full command line. OriginalFileName adds renamed-binary coverage where collected.
+detection:
+    vss_image:
+        - Image|endswith: '\vssadmin.exe'
+        - OriginalFileName: 'vssadmin.exe'
+    vss_args:
+        CommandLine|re|i: '(^|\s)delete\s+shadows(\s|$)'
+    wmi_image:
+        - Image|endswith: '\wmic.exe'
+        - OriginalFileName: 'wmic.exe'
+    wmi_args:
+        CommandLine|re|i: '(^|\s)shadowcopy\s+delete(\s|$)'
+    condition: (vss_image and vss_args) or (wmi_image and wmi_args)
+falsepositives:
+    - Approved retirement of snapshots during a storage migration or restore exercise
+    - Scheduled backup or storage maintenance that explicitly calls one of these utilities
+level: medium
