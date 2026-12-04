@@ -1,0 +1,21 @@
+// TH-2026-0010 Windows shadow copy deletion attempts
+// Platform: Microsoft Defender XDR advanced hunting, Windows devices.
+// For Microsoft Sentinel with streamed Defender XDR data, replace Timestamp with TimeGenerated.
+// MITRE ATT&CK: T1490 Inhibit System Recovery
+let Lookback = 7d;
+DeviceProcessEvents
+| where Timestamp >= ago(Lookback)
+| where ActionType == "ProcessCreated"
+| where FileName in~ ("vssadmin.exe", "wmic.exe")
+    or ProcessVersionInfoOriginalFileName in~ ("vssadmin.exe", "wmic.exe")
+| extend VssAdminDeletion = (FileName =~ "vssadmin.exe" or ProcessVersionInfoOriginalFileName =~ "vssadmin.exe")
+        and ProcessCommandLine matches regex @"(?i)(^|\s)delete\s+shadows(\s|$)",
+    WmicDeletion = (FileName =~ "wmic.exe" or ProcessVersionInfoOriginalFileName =~ "wmic.exe")
+        and ProcessCommandLine matches regex @"(?i)(^|\s)shadowcopy\s+delete(\s|$)"
+| where VssAdminDeletion or WmicDeletion
+| extend Utility = iff(VssAdminDeletion, "VSSAdmin", "WMIC")
+| project Timestamp, DeviceId, DeviceName, ReportId, Utility, FileName, FolderPath,
+          ImageOriginalName = ProcessVersionInfoOriginalFileName, SHA1, ProcessCommandLine,
+          AccountDomain, AccountName, InitiatingProcessFileName, InitiatingProcessFolderPath,
+          InitiatingProcessCommandLine, InitiatingProcessUniqueId
+| order by Timestamp desc

@@ -2,6 +2,24 @@
   "hunts": [
     {
       "cves": [],
+      "date": "2026-12-04",
+      "id": "TH-2026-0010",
+      "kql": "// TH-2026-0010 Windows shadow copy deletion attempts\n// Platform: Microsoft Defender XDR advanced hunting, Windows devices.\n// For Microsoft Sentinel with streamed Defender XDR data, replace Timestamp with TimeGenerated.\n// MITRE ATT&CK: T1490 Inhibit System Recovery\nlet Lookback = 7d;\nDeviceProcessEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"ProcessCreated\"\n| where FileName in~ (\"vssadmin.exe\", \"wmic.exe\")\n    or ProcessVersionInfoOriginalFileName in~ (\"vssadmin.exe\", \"wmic.exe\")\n| extend VssAdminDeletion = (FileName =~ \"vssadmin.exe\" or ProcessVersionInfoOriginalFileName =~ \"vssadmin.exe\")\n        and ProcessCommandLine matches regex @\"(?i)(^|\\s)delete\\s+shadows(\\s|$)\",\n    WmicDeletion = (FileName =~ \"wmic.exe\" or ProcessVersionInfoOriginalFileName =~ \"wmic.exe\")\n        and ProcessCommandLine matches regex @\"(?i)(^|\\s)shadowcopy\\s+delete(\\s|$)\"\n| where VssAdminDeletion or WmicDeletion\n| extend Utility = iff(VssAdminDeletion, \"VSSAdmin\", \"WMIC\")\n| project Timestamp, DeviceId, DeviceName, ReportId, Utility, FileName, FolderPath,\n          ImageOriginalName = ProcessVersionInfoOriginalFileName, SHA1, ProcessCommandLine,\n          AccountDomain, AccountName, InitiatingProcessFileName, InitiatingProcessFolderPath,\n          InitiatingProcessCommandLine, InitiatingProcessUniqueId\n| order by Timestamp desc\n",
+      "platforms": [
+        "defender-xdr"
+      ],
+      "severity": "medium",
+      "status": "experimental",
+      "summary": "Microsoft documented VSSAdmin and WMIC shadow copy deletion in The Gentlemen ransomware, and a November advisory highlighted the same recovery-inhibition behavior. This Defender XDR hunt surfaces matching process launches on Windows with account, parent process, and device context so responders can check the backup window and scope related activity.",
+      "techniques": [
+        "T1490"
+      ],
+      "title": "Windows shadow copy deletion attempts",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-04-windows-shadow-copy-deletion-attempts",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
       "date": "2026-12-01",
       "id": "TH-2026-0007",
       "kql": "// TH-2026-0007 Device-code sign-ins across users from one IP\n// Platform: Microsoft Sentinel, using Microsoft Entra SigninLogs.\n// MITRE ATT&CK: T1528\nlet MinimumUsers = 3;\nSigninLogs\n| where TimeGenerated >= ago(24h)\n| where AuthenticationProtocol =~ \"deviceCode\" and ResultType == \"0\"\n| where isnotempty(AADTenantId) and isnotempty(IPAddress) and isnotempty(UserId)\n| summarize DistinctUsers = dcount(UserId), SignIns = count(),\n    FirstSeen = min(TimeGenerated), LastSeen = max(TimeGenerated),\n    UserNames = make_set_if(UserPrincipalName, isnotempty(UserPrincipalName), 20),\n    AppIds = make_set_if(AppId, isnotempty(AppId), 20),\n    AutonomousSystems = make_set_if(AutonomousSystemNumber, isnotempty(AutonomousSystemNumber), 5)\n    by AADTenantId, IPAddress\n| where DistinctUsers >= MinimumUsers\n| order by DistinctUsers desc, LastSeen desc\n",
