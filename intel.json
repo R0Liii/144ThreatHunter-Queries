@@ -3815,6 +3815,20 @@
       "url": "https://www.huntress.com/blog/handling-the-nist-800-171-rev-3-transition",
       "weight": 1.4
     },
+    "url:https://www.huntress.com/blog/huntress-blue-team-resilient-si": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.huntress.com/blog/huntress-blue-team-resilient-si",
+      "publishable": true,
+      "published": "2026-12-04T21:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-05T07:57:00.582549+00:00",
+      "source": "Huntress Blog",
+      "summary": "Huntress was named a Blue Team provider for the TSA\u2019s Resilient SI initiative\u2014alongside CrowdStrike, Palo Alto Networks, and Cloudflare\u2014providing 24/7 cybersecurity for US critical infrastructure.",
+      "title": "Huntress Selected to Help Protect America's Critical Infrastructure",
+      "url": "https://www.huntress.com/blog/huntress-blue-team-resilient-si",
+      "weight": 1.4
+    },
     "url:https://www.huntress.com/blog/huntress-response-for-microsoft-defender-incidents-across-endpoints-and-microsoft-365": {
       "cves": [],
       "kev": false,
@@ -3827,20 +3841,6 @@
       "summary": "The Huntress Agentic Security Platform now sees incidents from Defender for Identity, Defender for Office 365, Defender for Cloud Apps, and Entra ID Protection. The new data already helped uncover a token-replay campaign that hit 97 accounts at 79 organizations.",
       "title": "Huntress Delivers 24/7 Response for Microsoft Defender Incidents Across Endpoints and Microsoft 365",
       "url": "https://www.huntress.com/blog/huntress-response-for-microsoft-defender-incidents-across-endpoints-and-microsoft-365",
-      "weight": 1.4
-    },
-    "url:https://www.huntress.com/blog/itdr-adversary-infrastructure": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/itdr-adversary-infrastructure",
-      "publishable": true,
-      "published": "2026-11-05T05:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.345661+00:00",
-      "source": "Huntress Blog",
-      "summary": "Adversary Infrastructure is a new Managed ITDR feature that blocks attackers at Microsoft 365 sign-in, turning one tenant\u2019s attack into fleet-wide protection.",
-      "title": "Adversary Infrastructure New Huntress ITDR Feature",
-      "url": "https://www.huntress.com/blog/itdr-adversary-infrastructure",
       "weight": 1.4
     },
     "url:https://www.huntress.com/blog/managed-espm-endpoint-attack-prevention": {
@@ -4222,5 +4222,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-04T23:18:53.048563+00:00"
+  "updated": "2026-12-05T07:57:00.905388+00:00"
 }
