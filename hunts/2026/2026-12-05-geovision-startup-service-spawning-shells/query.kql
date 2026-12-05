@@ -1,0 +1,16 @@
+// TH-2026-0011 GeoVision startup service spawning shells
+// Platform: Microsoft Defender XDR advanced hunting.
+// For Microsoft Sentinel, replace Timestamp with TimeGenerated if your connector uses that column.
+// MITRE ATT&CK: T1059.001, T1059.003
+let lookback = 30d;
+DeviceProcessEvents
+| where Timestamp >= ago(lookback)
+| where ActionType == "ProcessCreated"
+| where InitiatingProcessFileName =~ "GeoStartupAgentService.exe"
+| where FileName in~ ("cmd.exe", "powershell.exe", "pwsh.exe")
+| order by Timestamp desc
+| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath,
+          ProcessCommandLine, ProcessUniqueId, AccountDomain, AccountName,
+          InitiatingProcessFileName, InitiatingProcessFolderPath,
+          InitiatingProcessCommandLine, InitiatingProcessUniqueId,
+          InitiatingProcessAccountDomain, InitiatingProcessAccountName
