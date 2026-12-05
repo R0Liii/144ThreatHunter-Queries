@@ -1,0 +1,27 @@
+title: GeoVision Startup Service Spawning Shells
+id: 61e03c6e-4420-42d9-87fb-e8236d35ef69
+status: experimental
+description: Detects direct Windows command shell or PowerShell launches from the GeoVision startup service.
+references:
+  - https://www.huntress.com/blog/geovision-camera-software-xmrig-cryptominer
+author: Jose (R0Liii)
+date: 2026-12-05
+tags:
+  - attack.execution
+  - attack.t1059.001
+  - attack.t1059.003
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection:
+    ParentImage|endswith: '\GeoStartupAgentService.exe'
+    Image|endswith:
+      - '\cmd.exe'
+      - '\powershell.exe'
+      - '\pwsh.exe'
+  condition: selection
+falsepositives:
+  - Approved GeoVision repair or upgrade
+  - Vendor support diagnostics or approved maintenance launched by the service
+level: medium

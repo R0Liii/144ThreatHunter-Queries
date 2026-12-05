@@ -1,0 +1,54 @@
+id: TH-2026-0011
+title: GeoVision startup service spawning shells
+date: '2026-12-05'
+author: Jose (R0Liii)
+status: experimental
+severity: medium
+platforms:
+- defender-xdr
+tables:
+- DeviceProcessEvents
+attack:
+  tactics:
+  - TA0002
+  techniques:
+  - T1059.001
+  - T1059.003
+threat:
+  name: GeoVision camera management software abuse
+  cves: []
+  actors: []
+summary: Huntress observed the GeoVision startup service spawn a command shell in a November 2026 cryptomining
+  campaign affecting 13 organizations. This hunt surfaces direct launches of the Windows command shell
+  or PowerShell from that service so responders can compare the process tree and execution account with
+  documented maintenance.
+sources:
+- https://www.huntress.com/blog/geovision-camera-software-xmrig-cryptominer
+- https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table
+- https://learn.microsoft.com/en-us/windows/security/operating-system-security/sysmon/sysmon-events
+- https://attack.mitre.org/techniques/T1059/001/
+- https://attack.mitre.org/techniques/T1059/003/
+false_positives:
+- An approved GeoVision repair or upgrade that starts a shell from the startup service.
+- A vendor support diagnostic or locally customized maintenance job that uses the service to start an
+  interpreter.
+tuning: 'Requires Windows process-creation telemetry from Defender for Endpoint. Search up to 30 days
+  where retained, or shorten the lookback when reviewing current activity. For Sigma, use Sysmon Event
+  ID 1 or equivalent Windows process-creation telemetry with Image and ParentImage populated.
+
+
+  Review sanctioned upgrades and support activity. If an exclusion is needed, scope it to the verified
+  parent path, managed host group, expected child command line, and approved time window.
+
+
+  The hunt looks at direct parent-child events. Review the full process tree for descendants and check
+  other product versions for different service names. Matches indicate an interpreter launch that warrants
+  investigation.'
+triage:
+- Confirm that the affected device runs GeoVision. Review the parent executable path, command line, and
+  account with the team that owns the camera system. Check for an approved change at the recorded time.
+- Inspect the device timeline for follow-on PowerShell, new scheduled tasks, Defender health changes,
+  or unusual outbound connections associated with the same process tree.
+- If the activity is unauthorized, follow the incident response process to contain the host, preserve
+  evidence, and check managed GeoVision hosts for the same behavior.
+validated: syntax
