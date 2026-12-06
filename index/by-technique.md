@@ -31,6 +31,12 @@
 | --- | --- | --- | --- |
 | 2026-11-28 | [TH-2026-0004](../hunts/2026/2026-11-28-entra-service-principal-sign-ins-from-new-ips) | Entra service principal sign-ins from new IPs | medium |
 
+## [T1098.005](https://attack.mitre.org/techniques/T1098/005/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-06 | [TH-2026-0012](../hunts/2026/2026-12-06-entra-device-registrations-matching-the-mh-pattern) | Entra device registrations matching the MH pattern | medium |
+
 ## [T1219.002](https://attack.mitre.org/techniques/T1219/002/)
 
 | Date | ID | Hunt | Severity |

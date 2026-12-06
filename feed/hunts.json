@@ -2,6 +2,24 @@
   "hunts": [
     {
       "cves": [],
+      "date": "2026-12-06",
+      "id": "TH-2026-0012",
+      "kql": "// TH-2026-0012 Entra device registrations matching the MH pattern\n// Platform: Microsoft Sentinel, using Microsoft Entra AuditLogs.\n// MITRE ATT&CK: T1098.005\nlet lookback = 30d;\nlet deviceNamePattern = @\"^MH-[0-9A-F]{16}$\";\nAuditLogs\n| where TimeGenerated >= ago(lookback)\n| where Result =~ \"success\"\n| where OperationName in~ (\"Register device\", \"Add device\")\n    or ActivityDisplayName in~ (\"Register device\", \"Add device\")\n| mv-expand DeviceTarget = TargetResources\n| where tostring(DeviceTarget.type) =~ \"Device\"\n| extend DeviceName = tostring(DeviceTarget.displayName)\n| where toupper(DeviceName) matches regex deviceNamePattern\n| order by TimeGenerated desc\n| project TimeGenerated, ActivityDateTime, AADTenantId, AuditEventId = Id, CorrelationId,\n          OperationName, ActivityDisplayName, LoggedByService, DeviceName,\n          DeviceObjectId = tostring(DeviceTarget.id),\n          InitiatingUser = tostring(InitiatedBy.user.userPrincipalName),\n          InitiatingUserId = tostring(InitiatedBy.user.id),\n          InitiatingUserIP = tostring(InitiatedBy.user.ipAddress),\n          DeviceProperties = DeviceTarget.modifiedProperties, AdditionalDetails\n",
+      "platforms": [
+        "sentinel"
+      ],
+      "severity": "medium",
+      "status": "experimental",
+      "summary": "Huntress documented a November 2026 device-code phishing campaign linked to 468 rogue Entra device registrations across 305 organizations. This Sentinel hunt surfaces successful device additions and registrations whose device target has the campaign's MH- naming pattern. Use each match to verify the registered device and its owner against the approved enrollment record.",
+      "techniques": [
+        "T1098.005"
+      ],
+      "title": "Entra device registrations matching the MH pattern",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-06-entra-device-registrations-matching-the-mh-pattern",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
       "date": "2026-12-01",
       "id": "TH-2026-0007",
       "kql": "// TH-2026-0007 Device-code sign-ins across users from one IP\n// Platform: Microsoft Sentinel, using Microsoft Entra SigninLogs.\n// MITRE ATT&CK: T1528\nlet MinimumUsers = 3;\nSigninLogs\n| where TimeGenerated >= ago(24h)\n| where AuthenticationProtocol =~ \"deviceCode\" and ResultType == \"0\"\n| where isnotempty(AADTenantId) and isnotempty(IPAddress) and isnotempty(UserId)\n| summarize DistinctUsers = dcount(UserId), SignIns = count(),\n    FirstSeen = min(TimeGenerated), LastSeen = max(TimeGenerated),\n    UserNames = make_set_if(UserPrincipalName, isnotempty(UserPrincipalName), 20),\n    AppIds = make_set_if(AppId, isnotempty(AppId), 20),\n    AutonomousSystems = make_set_if(AutonomousSystemNumber, isnotempty(AutonomousSystemNumber), 5)\n    by AADTenantId, IPAddress\n| where DistinctUsers >= MinimumUsers\n| order by DistinctUsers desc, LastSeen desc\n",

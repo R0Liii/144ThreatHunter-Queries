@@ -12,6 +12,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-06 | [TH-2026-0012](../hunts/2026/2026-12-06-entra-device-registrations-matching-the-mh-pattern) | Entra device registrations matching the MH pattern | medium |
 | 2026-12-01 | [TH-2026-0007](../hunts/2026/2026-12-01-device-code-sign-ins-across-users-from-one-ip) | Device-code sign-ins across users from one IP | medium |
 | 2026-11-30 | [TH-2026-0006](../hunts/2026/2026-11-30-exchange-inbox-rules-that-mark-and-delete-mail) | Exchange inbox rules that mark and delete mail | medium |
 | 2026-11-29 | [TH-2026-0005](../hunts/2026/2026-11-29-rogue-screenconnect-client-services-on-windows) | Rogue ScreenConnect client services on Windows | medium |

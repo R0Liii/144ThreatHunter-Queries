@@ -1,0 +1,22 @@
+// TH-2026-0012 Entra device registrations matching the MH pattern
+// Platform: Microsoft Sentinel, using Microsoft Entra AuditLogs.
+// MITRE ATT&CK: T1098.005
+let lookback = 30d;
+let deviceNamePattern = @"^MH-[0-9A-F]{16}$";
+AuditLogs
+| where TimeGenerated >= ago(lookback)
+| where Result =~ "success"
+| where OperationName in~ ("Register device", "Add device")
+    or ActivityDisplayName in~ ("Register device", "Add device")
+| mv-expand DeviceTarget = TargetResources
+| where tostring(DeviceTarget.type) =~ "Device"
+| extend DeviceName = tostring(DeviceTarget.displayName)
+| where toupper(DeviceName) matches regex deviceNamePattern
+| order by TimeGenerated desc
+| project TimeGenerated, ActivityDateTime, AADTenantId, AuditEventId = Id, CorrelationId,
+          OperationName, ActivityDisplayName, LoggedByService, DeviceName,
+          DeviceObjectId = tostring(DeviceTarget.id),
+          InitiatingUser = tostring(InitiatedBy.user.userPrincipalName),
+          InitiatingUserId = tostring(InitiatedBy.user.id),
+          InitiatingUserIP = tostring(InitiatedBy.user.ipAddress),
+          DeviceProperties = DeviceTarget.modifiedProperties, AdditionalDetails

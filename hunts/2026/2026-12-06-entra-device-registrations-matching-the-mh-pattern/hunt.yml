@@ -1,0 +1,61 @@
+id: TH-2026-0012
+title: Entra device registrations matching the MH pattern
+date: '2026-12-06'
+author: Jose (R0Liii)
+status: experimental
+severity: medium
+platforms:
+- sentinel
+tables:
+- AuditLogs
+attack:
+  tactics:
+  - TA0003
+  techniques:
+  - T1098.005
+threat:
+  name: Rogue Entra device registrations after device-code phishing
+  cves: []
+  actors: []
+summary: Huntress documented a November 2026 device-code phishing campaign linked to 468 rogue Entra device
+  registrations across 305 organizations. This Sentinel hunt surfaces successful device additions and
+  registrations whose device target has the campaign's MH- naming pattern. Use each match to verify the
+  registered device and its owner against the approved enrollment record.
+sources:
+- https://www.huntress.com/blog/device-code-phishing-m365-registrations
+- https://www.microsoft.com/en-us/security/blog/2025/02/13/storm-2372-conducts-device-code-phishing-campaign/
+- https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/auditlogs
+- https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-audit-activities
+- https://learn.microsoft.com/en-us/graph/api/resources/targetresource?view=graph-rest-1.0
+- https://learn.microsoft.com/en-us/graph/api/resources/useridentity?view=graph-rest-1.0
+- https://attack.mitre.org/techniques/T1098/005/
+false_positives:
+- A managed workstation or VDI image that receives an MH-prefixed inventory name with a 16-character hexadecimal
+  identifier.
+- Authorized device-enrollment testing that uses a name matching the campaign pattern.
+tuning: 'Requires Microsoft Entra audit logs forwarded to Sentinel and a named Device entry in TargetResources.
+  Compare the target type and display name to a known registration in your workspace before scheduling
+  the query.
+
+
+  The default lookback is 30 days. Adjust it to the incident window and your available retention. Keep
+  both documented operations unless local audit samples show that only one is relevant.
+
+
+  If a legitimate naming convention collides, verify the specific device object and its associated enrollment
+  record before excluding it. Keep the device properties and audit details for optional review of the
+  reported build and hardware information when those fields are present.
+
+
+  Coverage is specific to this naming pattern and to records with a typed, named device target. The match
+  alone cannot establish device-code phishing, payload execution, or unauthorized access.'
+triage:
+- Open the audit event by ID. Confirm the device's creation time, registered owner, and management status
+  in Entra. Compare the device against Intune inventory or the approved enrollment ticket.
+- Review the initiating user's nearby interactive and non-interactive sign-ins, including any authentication
+  broker use and subsequent Microsoft 365 resource access. Check the device properties for corroborating
+  evidence.
+- If incident response confirms an unauthorized registration, follow the account and device containment
+  process. Review other registered devices, authentication methods, and mailbox changes for the affected
+  user.
+validated: syntax
