@@ -1564,20 +1564,6 @@
       "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
       "weight": 1.5
     },
-    "url:https://unit42.paloaltonetworks.com/europes-refrigeration-systems-attacks/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://unit42.paloaltonetworks.com/europes-refrigeration-systems-attacks/",
-      "publishable": true,
-      "published": "2026-11-06T21:15:09+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:04.696321+00:00",
-      "source": "Unit 42",
-      "summary": "Unit 42 examines recent cyberattacks targeting European refrigeration systems and outlines defense and mitigation strategies. The post Turning Up the Heat: Inside the Attacks on Europe\u2019s Refrigeration Systems appeared first on Unit 42 .",
-      "title": "Turning Up the Heat: Inside the Attacks on Europe\u2019s Refrigeration Systems",
-      "url": "https://unit42.paloaltonetworks.com/europes-refrigeration-systems-attacks/",
-      "weight": 1.5
-    },
     "url:https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/": {
       "cves": [],
       "kev": false,
@@ -1928,6 +1914,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "publishable": true,
+      "published": "2026-12-06T21:27:55+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-06T22:49:24.990970+00:00",
+      "source": "BleepingComputer",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/": {
       "cves": [],
       "kev": false,
@@ -2180,6 +2180,20 @@
       "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
       "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
       "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "publishable": true,
+      "published": "2026-12-06T17:23:14+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-06T22:49:24.990987+00:00",
+      "source": "BleepingComputer",
+      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/": {
@@ -2436,6 +2450,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "publishable": true,
+      "published": "2026-12-06T21:01:30+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-06T22:49:24.990981+00:00",
+      "source": "BleepingComputer",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/": {
       "cves": [],
       "kev": false,
@@ -2476,6 +2504,20 @@
       "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
       "title": "Mixpanel discloses new security breach impacting customers",
       "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "publishable": true,
+      "published": "2026-12-06T15:13:25+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-06T22:49:24.990989+00:00",
+      "source": "BleepingComputer",
+      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/": {
@@ -2660,6 +2702,20 @@
       "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
       "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "publishable": true,
+      "published": "2026-12-06T18:36:49+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-06T22:49:24.990984+00:00",
+      "source": "BleepingComputer",
+      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/": {
@@ -3671,20 +3727,6 @@
       "url": "https://www.huntress.com/blog/ai-arena-huntress-ctf-2026-retro",
       "weight": 1.4
     },
-    "url:https://www.huntress.com/blog/brute-force-sentry": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/brute-force-sentry",
-      "publishable": true,
-      "published": "2026-11-06T21:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.345658+00:00",
-      "source": "Huntress Blog",
-      "summary": "Huntress Managed SIEM's Brute Force Sentry turns the brute force attacks our SOC sees in the field into detections that fire earlier, with the evidence and hardening guidance partners need to close the gap.",
-      "title": "Brute Force Sentry for Managed SIEM | Huntress",
-      "url": "https://www.huntress.com/blog/brute-force-sentry",
-      "weight": 1.4
-    },
     "url:https://www.huntress.com/blog/clickfix-incident-response": {
       "cves": [],
       "kev": false,
@@ -4234,5 +4276,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-06T13:37:37.702595+00:00"
+  "updated": "2026-12-06T22:49:25.134821+00:00"
 }
