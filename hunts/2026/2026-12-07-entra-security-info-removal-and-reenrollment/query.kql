@@ -1,0 +1,44 @@
+// TH-2026-0013 Entra security info removal and reenrollment
+// Platform: Microsoft Sentinel (Entra AuditLogs).
+// MITRE ATT&CK: T1556.006
+let registrationLookback = 24h;
+let sequenceWindow = 30m;
+let removalActivities = dynamic(["User deleted security info", "Admin deleted security info"]);
+let registrationActivities = dynamic(["User registered security info", "Admin registered security info"]);
+let Changes = materialize(
+    AuditLogs
+    | where TimeGenerated >= ago(registrationLookback + sequenceWindow)
+    | where ActivityDateTime >= ago(registrationLookback + sequenceWindow)
+    | where Result =~ "success"
+    | where ActivityDisplayName in~ (removalActivities) or ActivityDisplayName in~ (registrationActivities)
+    | where isnotempty(AADTenantId) and isnotempty(Id)
+    | mv-expand Target = TargetResources
+    | where tostring(Target.type) =~ "User"
+    | extend UserObjectId = tolower(tostring(Target.id))
+    | where isnotempty(UserObjectId)
+    | project DirectoryTenantId = tolower(AADTenantId), UserObjectId,
+        UserPrincipalName = tostring(Target.userPrincipalName), ActivityDateTime, ActivityDisplayName,
+        Id, InitiatedBy, AdditionalDetails
+);
+let Removals = Changes
+    | where ActivityDisplayName in~ (removalActivities)
+    | project DirectoryTenantId, UserObjectId, RemovedAt = ActivityDateTime,
+        RemovalAuditId = Id, RemovalActivity = ActivityDisplayName,
+        RemovalInitiator = InitiatedBy, RemovalDetails = AdditionalDetails,
+        RemovalUserPrincipalName = UserPrincipalName;
+Changes
+| where ActivityDisplayName in~ (registrationActivities)
+| where ActivityDateTime >= ago(registrationLookback)
+| project DirectoryTenantId, UserObjectId, UserPrincipalName, RegisteredAt = ActivityDateTime,
+    RegistrationAuditId = Id, RegistrationActivity = ActivityDisplayName,
+    RegistrationInitiator = InitiatedBy, RegistrationDetails = AdditionalDetails
+| join kind=inner (Removals) on DirectoryTenantId, UserObjectId
+| where RegisteredAt > RemovedAt and RegisteredAt - RemovedAt <= sequenceWindow
+| summarize arg_max(RemovedAt, RemovalAuditId, RemovalActivity, RemovalInitiator, RemovalDetails,
+    RemovalUserPrincipalName, UserPrincipalName, RegistrationActivity, RegistrationInitiator, RegistrationDetails)
+    by DirectoryTenantId, UserObjectId, RegistrationAuditId, RegisteredAt
+| project RegisteredAt, RemovedAt, Gap = RegisteredAt - RemovedAt, DirectoryTenantId, UserObjectId,
+    UserPrincipalName = coalesce(UserPrincipalName, RemovalUserPrincipalName),
+    RemovalAuditId, RegistrationAuditId, RemovalActivity, RegistrationActivity,
+    RemovalInitiator, RegistrationInitiator, RemovalDetails, RegistrationDetails
+| order by RegisteredAt desc

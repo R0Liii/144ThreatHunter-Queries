@@ -2,6 +2,24 @@
   "hunts": [
     {
       "cves": [],
+      "date": "2026-12-07",
+      "id": "TH-2026-0013",
+      "kql": "// TH-2026-0013 Entra security info removal and reenrollment\n// Platform: Microsoft Sentinel (Entra AuditLogs).\n// MITRE ATT&CK: T1556.006\nlet registrationLookback = 24h;\nlet sequenceWindow = 30m;\nlet removalActivities = dynamic([\"User deleted security info\", \"Admin deleted security info\"]);\nlet registrationActivities = dynamic([\"User registered security info\", \"Admin registered security info\"]);\nlet Changes = materialize(\n    AuditLogs\n    | where TimeGenerated >= ago(registrationLookback + sequenceWindow)\n    | where ActivityDateTime >= ago(registrationLookback + sequenceWindow)\n    | where Result =~ \"success\"\n    | where ActivityDisplayName in~ (removalActivities) or ActivityDisplayName in~ (registrationActivities)\n    | where isnotempty(AADTenantId) and isnotempty(Id)\n    | mv-expand Target = TargetResources\n    | where tostring(Target.type) =~ \"User\"\n    | extend UserObjectId = tolower(tostring(Target.id))\n    | where isnotempty(UserObjectId)\n    | project DirectoryTenantId = tolower(AADTenantId), UserObjectId,\n        UserPrincipalName = tostring(Target.userPrincipalName), ActivityDateTime, ActivityDisplayName,\n        Id, InitiatedBy, AdditionalDetails\n);\nlet Removals = Changes\n    | where ActivityDisplayName in~ (removalActivities)\n    | project DirectoryTenantId, UserObjectId, RemovedAt = ActivityDateTime,\n        RemovalAuditId = Id, RemovalActivity = ActivityDisplayName,\n        RemovalInitiator = InitiatedBy, RemovalDetails = AdditionalDetails,\n        RemovalUserPrincipalName = UserPrincipalName;\nChanges\n| where ActivityDisplayName in~ (registrationActivities)\n| where ActivityDateTime >= ago(registrationLookback)\n| project DirectoryTenantId, UserObjectId, UserPrincipalName, RegisteredAt = ActivityDateTime,\n    RegistrationAuditId = Id, RegistrationActivity = ActivityDisplayName,\n    RegistrationInitiator = InitiatedBy, RegistrationDetails = AdditionalDetails\n| join kind=inner (Removals) on DirectoryTenantId, UserObjectId\n| where RegisteredAt > RemovedAt and RegisteredAt - RemovedAt <= sequenceWindow\n| summarize arg_max(RemovedAt, RemovalAuditId, RemovalActivity, RemovalInitiator, RemovalDetails,\n    RemovalUserPrincipalName, UserPrincipalName, RegistrationActivity, RegistrationInitiator, RegistrationDetails)\n    by DirectoryTenantId, UserObjectId, RegistrationAuditId, RegisteredAt\n| project RegisteredAt, RemovedAt, Gap = RegisteredAt - RemovedAt, DirectoryTenantId, UserObjectId,\n    UserPrincipalName = coalesce(UserPrincipalName, RemovalUserPrincipalName),\n    RemovalAuditId, RegistrationAuditId, RemovalActivity, RegistrationActivity,\n    RemovalInitiator, RegistrationInitiator, RemovalDetails, RegistrationDetails\n| order by RegisteredAt desc\n",
+      "platforms": [
+        "sentinel"
+      ],
+      "severity": "medium",
+      "status": "experimental",
+      "summary": "Huntress observed attackers remove authentication methods from compromised Microsoft 365 accounts and register a new authenticator minutes later. This Sentinel hunt finds successful Entra security info removals followed by a successful registration for the same user in the same tenant within 30 minutes. Each result ties the registration to the nearest earlier removal and includes the audit IDs and initiators for review.",
+      "techniques": [
+        "T1556.006"
+      ],
+      "title": "Entra security info removal and reenrollment",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-07-entra-security-info-removal-and-reenrollment",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
       "date": "2026-12-01",
       "id": "TH-2026-0007",
       "kql": "// TH-2026-0007 Device-code sign-ins across users from one IP\n// Platform: Microsoft Sentinel, using Microsoft Entra SigninLogs.\n// MITRE ATT&CK: T1528\nlet MinimumUsers = 3;\nSigninLogs\n| where TimeGenerated >= ago(24h)\n| where AuthenticationProtocol =~ \"deviceCode\" and ResultType == \"0\"\n| where isnotempty(AADTenantId) and isnotempty(IPAddress) and isnotempty(UserId)\n| summarize DistinctUsers = dcount(UserId), SignIns = count(),\n    FirstSeen = min(TimeGenerated), LastSeen = max(TimeGenerated),\n    UserNames = make_set_if(UserPrincipalName, isnotempty(UserPrincipalName), 20),\n    AppIds = make_set_if(AppId, isnotempty(AppId), 20),\n    AutonomousSystems = make_set_if(AutonomousSystemNumber, isnotempty(AutonomousSystemNumber), 5)\n    by AADTenantId, IPAddress\n| where DistinctUsers >= MinimumUsers\n| order by DistinctUsers desc, LastSeen desc\n",

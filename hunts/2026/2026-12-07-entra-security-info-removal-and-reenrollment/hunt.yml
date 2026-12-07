@@ -1,0 +1,51 @@
+id: TH-2026-0013
+title: Entra security info removal and reenrollment
+date: '2026-12-07'
+author: Jose (R0Liii)
+status: experimental
+severity: medium
+platforms:
+- sentinel
+tables:
+- AuditLogs
+attack:
+  tactics:
+  - TA0003
+  techniques:
+  - T1556.006
+threat:
+  name: Entra authentication method changes after account compromise
+  cves: []
+  actors: []
+summary: Huntress observed attackers remove authentication methods from compromised Microsoft 365 accounts
+  and register a new authenticator minutes later. This Sentinel hunt finds successful Entra security info
+  removals followed by a successful registration for the same user in the same tenant within 30 minutes.
+  Each result ties the registration to the nearest earlier removal and includes the audit IDs and initiators
+  for review.
+sources:
+- https://www.huntress.com/blog/token-replay-spray
+- https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-audit-activities
+- https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/auditlogs
+- https://learn.microsoft.com/en-us/graph/api/resources/targetresource?view=graph-rest-1.0
+- https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-integrate-activity-logs-with-azure-monitor-logs
+- https://learn.microsoft.com/en-us/entra/backup/recover-user-secrets
+- https://attack.mitre.org/techniques/T1556/006/
+false_positives:
+- An employee removes an old authentication method while switching to a new phone or security key.
+- An approved help-desk recovery removes an outdated method and the user completes fresh enrollment shortly
+  afterward.
+tuning: Requires Entra directory audit logs routed to the Sentinel workspace and populated tenant, user
+  target, audit ID, and activity time fields. Set the query time range to cover the 24-hour registration
+  lookback plus the 30-minute pairing window. Start with privileged or high-impact users if volume is
+  high. Compare expected enrollments against tickets and verified user activity before excluding a pattern.
+  The selected audit activities can include security info used for self-service password reset. Review
+  the event details to identify the method.
+triage:
+- Open both audit events using the audit IDs. Compare timestamps, initiators, client addresses where available,
+  and any recorded authentication method details.
+- Verify the change with the account owner through a known contact channel or against an approved help-desk
+  ticket. Review the user's Entra sign-ins around both events for unfamiliar sessions or changes in device
+  and client context.
+- If the change is unauthorized, follow identity incident response procedures and review the user's current
+  authentication methods and registered devices.
+validated: syntax

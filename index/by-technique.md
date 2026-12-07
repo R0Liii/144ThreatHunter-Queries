@@ -49,6 +49,12 @@
 | --- | --- | --- | --- |
 | 2026-12-01 | [TH-2026-0007](../hunts/2026/2026-12-01-device-code-sign-ins-across-users-from-one-ip) | Device-code sign-ins across users from one IP | medium |
 
+## [T1556.006](https://attack.mitre.org/techniques/T1556/006/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-07 | [TH-2026-0013](../hunts/2026/2026-12-07-entra-security-info-removal-and-reenrollment) | Entra security info removal and reenrollment | medium |
+
 ## [T1564.008](https://attack.mitre.org/techniques/T1564/008/)
 
 | Date | ID | Hunt | Severity |
