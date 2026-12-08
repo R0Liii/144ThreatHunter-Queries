@@ -1,0 +1,23 @@
+title: Python Logon Autostart From ProgramData
+id: 6386756b-f6c2-4167-9fd0-e4308bc92890
+status: experimental
+description: Finds Windows Run or RunOnce value writes pointing directly to Python under ProgramData.
+references:
+  - https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/
+author: 144 ThreatHunter
+date: 2026-12-08
+tags:
+  - attack.persistence
+  - attack.t1547.001
+logsource:
+  category: registry_set
+  product: windows
+  definition: Requires the full registry value path and string value data.
+detection:
+  selection:
+    TargetObject|re|i: '^(hklm|hkey_local_machine|hkcu|hkey_current_user|\\registry\\machine|(hku|hkey_users|\\registry\\user)\\[^\\]+)\\software\\(wow6432node\\)?microsoft\\windows\\currentversion\\run(once)?\\[^\\]+$'
+    Details|re|i: '^\s*("([a-z]:\\programdata|%programdata%)\\([^"\\\r\n]+\\)*pythonw?\.exe"|([a-z]:\\programdata|%programdata%)\\([^"\s\\]+\\)*pythonw?\.exe)($|\s)'
+  condition: selection
+falsepositives:
+  - Approved software or internal automation registering a bundled Python helper at sign-in.
+level: medium

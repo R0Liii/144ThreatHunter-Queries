@@ -1,0 +1,46 @@
+id: TH-2026-0014
+title: Python logon autostart from ProgramData
+date: '2026-12-08'
+author: Jose (R0Liii)
+status: experimental
+severity: medium
+platforms:
+- defender-xdr
+tables:
+- DeviceRegistryEvents
+attack:
+  tactics:
+  - TA0003
+  techniques:
+  - T1547.001
+threat:
+  name: Python interpreter persistence after SoftwareOK supply-chain compromise
+  cves: []
+  actors: []
+summary: Microsoft observed tampered Q-Dir and DesktopOK packages install a bundled Python interpreter
+  under ProgramData and use Windows logon persistence. This hunt finds Windows Run and RunOnce registry
+  writes that directly reference python.exe or pythonw.exe under ProgramData. It returns the stored value
+  and writing process so responders can check whether the startup entry came from an approved deployment.
+sources:
+- https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/
+- https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceregistryevents-table
+- https://learn.microsoft.com/en-us/windows/win32/setupapi/run-and-runonce-registry-keys
+- https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+- https://github.com/SigmaHQ/pySigma-pipeline-sysmon
+- https://attack.mitre.org/techniques/T1547/001/
+false_positives:
+- An approved vendor application packages Python under ProgramData and registers a logon helper.
+- Internal desktop automation uses a bundled interpreter and an explicitly documented Run entry.
+tuning: Requires Defender for Endpoint registry telemetry on Windows and value data in DeviceRegistryEvents.
+  The Sigma rule requires a registry value-set source with the full value path in TargetObject and the
+  string value data in Details. Start with seven days. Suppress confirmed deployment combinations of package,
+  writer path and expected Run value. Confirm that the audit event captures the value text. The hunt covers
+  direct interpreter paths and expand-string ProgramData paths.
+triage:
+- Inspect the registry value, writing process, writer parent, and account. Compare the writer and interpreter
+  with the expected package hash and approved deployment record.
+- Use the device timeline to check whether the stored interpreter path was executed near sign-in. Review
+  nearby software installs and process-attributed network activity.
+- If the startup entry is unauthorized, preserve the value and supporting package evidence and check other
+  endpoints for the same deployment artifact.
+validated: syntax

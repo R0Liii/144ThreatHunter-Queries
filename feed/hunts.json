@@ -2,6 +2,24 @@
   "hunts": [
     {
       "cves": [],
+      "date": "2026-12-08",
+      "id": "TH-2026-0014",
+      "kql": "// TH-2026-0014 Python logon autostart from ProgramData\n// Platform: Microsoft Defender XDR advanced hunting with Defender for Endpoint.\n// For Sentinel workspaces using TimeGenerated with this schema, replace Timestamp with TimeGenerated.\n// MITRE ATT&CK: T1547.001\nlet RunKey = @\"(?i)^(hklm|hkey_local_machine|hkcu|hkey_current_user|\\\\registry\\\\machine|(hku|hkey_users|\\\\registry\\\\user)\\\\[^\\\\]+)\\\\software\\\\(wow6432node\\\\)?microsoft\\\\windows\\\\currentversion\\\\run(once)?$\";\nlet ProgramDataPython = @\"(?i)^\\s*(\"\"([a-z]:\\\\programdata|%programdata%)\\\\([^\"\"\\\\\\r\\n]+\\\\)*pythonw?\\.exe\"\"|([a-z]:\\\\programdata|%programdata%)\\\\([^\"\"\\s\\\\]+\\\\)*pythonw?\\.exe)($|\\s)\";\nDeviceRegistryEvents\n| where Timestamp >= ago(7d)\n| where ActionType == \"RegistryValueSet\"\n| where RegistryKey matches regex RunKey and RegistryValueData matches regex ProgramDataPython\n| project Timestamp, DeviceId, DeviceName, ReportId, RegistryKey, RegistryValueName,\n    RegistryValueData, PreviousRegistryValueData, InitiatingProcessFileName, InitiatingProcessFolderPath,\n    InitiatingProcessParentFileName, InitiatingProcessSHA1, InitiatingProcessAccountName\n| order by Timestamp desc\n",
+      "platforms": [
+        "defender-xdr"
+      ],
+      "severity": "medium",
+      "status": "experimental",
+      "summary": "Microsoft observed tampered Q-Dir and DesktopOK packages install a bundled Python interpreter under ProgramData and use Windows logon persistence. This hunt finds Windows Run and RunOnce registry writes that directly reference python.exe or pythonw.exe under ProgramData. It returns the stored value and writing process so responders can check whether the startup entry came from an approved deployment.",
+      "techniques": [
+        "T1547.001"
+      ],
+      "title": "Python logon autostart from ProgramData",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-08-python-logon-autostart-from-programdata",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
       "date": "2026-12-01",
       "id": "TH-2026-0007",
       "kql": "// TH-2026-0007 Device-code sign-ins across users from one IP\n// Platform: Microsoft Sentinel, using Microsoft Entra SigninLogs.\n// MITRE ATT&CK: T1528\nlet MinimumUsers = 3;\nSigninLogs\n| where TimeGenerated >= ago(24h)\n| where AuthenticationProtocol =~ \"deviceCode\" and ResultType == \"0\"\n| where isnotempty(AADTenantId) and isnotempty(IPAddress) and isnotempty(UserId)\n| summarize DistinctUsers = dcount(UserId), SignIns = count(),\n    FirstSeen = min(TimeGenerated), LastSeen = max(TimeGenerated),\n    UserNames = make_set_if(UserPrincipalName, isnotempty(UserPrincipalName), 20),\n    AppIds = make_set_if(AppId, isnotempty(AppId), 20),\n    AutonomousSystems = make_set_if(AutonomousSystemNumber, isnotempty(AutonomousSystemNumber), 5)\n    by AADTenantId, IPAddress\n| where DistinctUsers >= MinimumUsers\n| order by DistinctUsers desc, LastSeen desc\n",

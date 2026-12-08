@@ -4,6 +4,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-08 | [TH-2026-0014](../hunts/2026/2026-12-08-python-logon-autostart-from-programdata) | Python logon autostart from ProgramData | medium |
 | 2026-11-29 | [TH-2026-0005](../hunts/2026/2026-11-29-rogue-screenconnect-client-services-on-windows) | Rogue ScreenConnect client services on Windows | medium |
 | 2026-11-27 | [TH-2026-0003](../hunts/2026/2026-11-27-scheduled-tasks-launching-encoded-powershell) | Scheduled tasks launching encoded PowerShell | medium |
 | 2026-11-26 | [TH-2026-0001](../hunts/2026/2026-11-26-web-server-spawning-shells) | Web server worker processes spawning shells and recon tools | high |

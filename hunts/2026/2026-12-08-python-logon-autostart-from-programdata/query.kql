@@ -1,0 +1,14 @@
+// TH-2026-0014 Python logon autostart from ProgramData
+// Platform: Microsoft Defender XDR advanced hunting with Defender for Endpoint.
+// For Sentinel workspaces using TimeGenerated with this schema, replace Timestamp with TimeGenerated.
+// MITRE ATT&CK: T1547.001
+let RunKey = @"(?i)^(hklm|hkey_local_machine|hkcu|hkey_current_user|\\registry\\machine|(hku|hkey_users|\\registry\\user)\\[^\\]+)\\software\\(wow6432node\\)?microsoft\\windows\\currentversion\\run(once)?$";
+let ProgramDataPython = @"(?i)^\s*(""([a-z]:\\programdata|%programdata%)\\([^""\\\r\n]+\\)*pythonw?\.exe""|([a-z]:\\programdata|%programdata%)\\([^""\s\\]+\\)*pythonw?\.exe)($|\s)";
+DeviceRegistryEvents
+| where Timestamp >= ago(7d)
+| where ActionType == "RegistryValueSet"
+| where RegistryKey matches regex RunKey and RegistryValueData matches regex ProgramDataPython
+| project Timestamp, DeviceId, DeviceName, ReportId, RegistryKey, RegistryValueName,
+    RegistryValueData, PreviousRegistryValueData, InitiatingProcessFileName, InitiatingProcessFolderPath,
+    InitiatingProcessParentFileName, InitiatingProcessSHA1, InitiatingProcessAccountName
+| order by Timestamp desc

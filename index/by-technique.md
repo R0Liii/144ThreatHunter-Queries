@@ -49,6 +49,12 @@
 | --- | --- | --- | --- |
 | 2026-12-01 | [TH-2026-0007](../hunts/2026/2026-12-01-device-code-sign-ins-across-users-from-one-ip) | Device-code sign-ins across users from one IP | medium |
 
+## [T1547.001](https://attack.mitre.org/techniques/T1547/001/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-08 | [TH-2026-0014](../hunts/2026/2026-12-08-python-logon-autostart-from-programdata) | Python logon autostart from ProgramData | medium |
+
 ## [T1564.008](https://attack.mitre.org/techniques/T1564/008/)
 
 | Date | ID | Hunt | Severity |
