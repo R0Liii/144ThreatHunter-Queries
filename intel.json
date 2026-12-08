@@ -1004,6 +1004,20 @@
       "url": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
       "weight": 1.0
     },
+    "url:https://therecord.media/california-lawmakers-push-ai-safety-legislation": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+      "publishable": true,
+      "published": "2026-12-08T15:08:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T15:36:20.419533+00:00",
+      "source": "The Record",
+      "summary": "The bill, released at the start of the state\u2019s new legislative session, mandates that AI developers publish periodic reports documenting how much time they spend on model safety efforts and retain independent third-parties to assess them.",
+      "title": "California lawmakers push aggressive new AI safety legislation",
+      "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+      "weight": 1.0
+    },
     "url:https://therecord.media/china-hackers-russia-belarus": {
       "cves": [],
       "kev": false,
@@ -1058,6 +1072,20 @@
       "summary": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using \u201csophisticated AI tools.\u201d",
       "title": "College Board says \u2018sophisticated AI tools\u2019 used to breach user accounts",
       "url": "https://therecord.media/cyberattack-college-board-ai",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
+      "publishable": true,
+      "published": "2026-12-08T14:15:00+00:00",
+      "ransomware": true,
+      "seen_at": "2026-12-08T15:36:20.419546+00:00",
+      "source": "The Record",
+      "summary": "Clinique Bizet said in a notice to patients that all surgeries scheduled for Monday and Tuesday had been canceled. Reports said ransomware was the cause.",
+      "title": "Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
+      "url": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
       "weight": 1.0
     },
     "url:https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site": {
@@ -1270,6 +1298,34 @@
       "url": "https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool",
       "weight": 1.0
     },
+    "url:https://therecord.media/munich-re-cyber-insurance-offline": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/munich-re-cyber-insurance-offline",
+      "publishable": true,
+      "published": "2026-12-08T14:40:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T15:36:20.419544+00:00",
+      "source": "The Record",
+      "summary": "Munich Re said it detected and managed cyberattacks targeting \u201cseveral group entities\u201d last week, and that it took their systems offline as a precaution. It has initiated a \"controlled restart\" this week.",
+      "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
+      "url": "https://therecord.media/munich-re-cyber-insurance-offline",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+      "publishable": true,
+      "published": "2026-12-08T14:41:00+00:00",
+      "ransomware": true,
+      "seen_at": "2026-12-08T15:36:20.419542+00:00",
+      "source": "The Record",
+      "summary": "NYCERS, the largest municipal public employee retirement system in the U.S., confirmed claims made over the weekend by a ransomware gang.",
+      "title": "NYC pension fund says vendor incident exposed member data",
+      "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+      "weight": 1.0
+    },
     "url:https://therecord.media/polish-national-public-health-institute-cyber-disruption": {
       "cves": [],
       "kev": false,
@@ -1394,6 +1450,20 @@
       "summary": "Italy's Privacy Guarantor said security provider Sicuritalia broke worker protection laws by automatically detecting their geographic location every two minutes without proper disclosure.",
       "title": "Italian security firm fined for alleged secret tracking of workers\u2019 geolocations",
       "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+      "publishable": true,
+      "published": "2026-12-08T14:47:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T15:36:20.419540+00:00",
+      "source": "The Record",
+      "summary": "Transnet Port Terminals (TPT) said in a statement that malicious software discovered on Friday prompted them to take the NAVIS terminal operating system offline.",
+      "title": "South Africa port operator declares Force Majeure after cyberattack",
+      "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
       "weight": 1.0
     },
     "url:https://therecord.media/spyware-pegasus-poland-israel": {
@@ -2042,6 +2112,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "publishable": true,
+      "published": "2026-12-08T09:57:06+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T15:36:20.278930+00:00",
+      "source": "BleepingComputer",
+      "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/": {
       "cves": [],
       "kev": false,
@@ -2068,6 +2152,20 @@
       "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
       "title": "Canada says AI-driven attack breached its export permit system",
       "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "publishable": true,
+      "published": "2026-12-08T11:35:20+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T15:36:20.278927+00:00",
+      "source": "BleepingComputer",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/": {
@@ -2352,6 +2450,20 @@
       "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
       "title": "FBI warns of scammers impersonating European venture capitalists",
       "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "publishable": true,
+      "published": "2026-12-08T07:36:09+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T15:36:20.278934+00:00",
+      "source": "BleepingComputer",
+      "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/": {
@@ -3212,6 +3324,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "publishable": true,
+      "published": "2026-12-08T15:01:11+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T15:36:20.278919+00:00",
+      "source": "BleepingComputer",
+      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/": {
       "cves": [],
       "kev": false,
@@ -3238,6 +3364,20 @@
       "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
       "title": "Woolworths discloses data breach affecting up to 14 million Australians",
       "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "publishable": true,
+      "published": "2026-12-08T08:38:40+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T15:36:20.278932+00:00",
+      "source": "BleepingComputer",
+      "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/": {
@@ -4562,5 +4702,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-08T02:12:37.996272+00:00"
+  "updated": "2026-12-08T15:36:20.419658+00:00"
 }
