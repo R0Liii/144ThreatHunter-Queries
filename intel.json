@@ -576,6 +576,22 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
       "weight": 2.0
     },
+    "kev:CVE-2026-145693": {
+      "cves": [
+        "CVE-2026-145693"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-145693",
+      "publishable": true,
+      "published": "2026-12-07T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:35.591194+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+      "title": "CVE-2026-145693 Microsoft Exchange Server: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+      "weight": 2.0
+    },
     "kev:CVE-2026-20320": {
       "cves": [
         "CVE-2026-20320"
@@ -960,6 +976,20 @@
       "url": "https://therecord.media/australia-passes-online-safety-legislation-preempt-harms",
       "weight": 1.0
     },
+    "url:https://therecord.media/australia-under-16-social-media-ban-meta": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/australia-under-16-social-media-ban-meta",
+      "publishable": true,
+      "published": "2026-12-07T20:44:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.996158+00:00",
+      "source": "The Record",
+      "summary": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.",
+      "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+      "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
+      "weight": 1.0
+    },
     "url:https://therecord.media/britain-delays-national-cyber-action-plan-again": {
       "cves": [],
       "kev": false,
@@ -1156,6 +1186,20 @@
       "url": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
       "weight": 1.0
     },
+    "url:https://therecord.media/greece-tax-portal-myaade-disruption": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/greece-tax-portal-myaade-disruption",
+      "publishable": true,
+      "published": "2026-12-07T14:32:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.996167+00:00",
+      "source": "The Record",
+      "summary": "Greece\u2019s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens\u2019 personal data was leaked.",
+      "title": "Greece takes tax portal offline amid investigation into cyberattack",
+      "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+      "weight": 1.0
+    },
     "url:https://therecord.media/guadeloupe-ransomware-hospital-cyber": {
       "cves": [],
       "kev": false,
@@ -1196,6 +1240,20 @@
       "summary": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
       "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
       "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/lg-energy-cyberattack-factories": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/lg-energy-cyberattack-factories",
+      "publishable": true,
+      "published": "2026-12-07T13:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.996171+00:00",
+      "source": "The Record",
+      "summary": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide.",
+      "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+      "url": "https://therecord.media/lg-energy-cyberattack-factories",
       "weight": 1.0
     },
     "url:https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool": {
@@ -1252,6 +1310,20 @@
       "summary": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks.",
       "title": "UK moves forward on ransomware ban, waters down reporting requirements",
       "url": "https://therecord.media/ransomware-united-kingdom-ban",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/reddit-online-safety-uk-fine": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/reddit-online-safety-uk-fine",
+      "publishable": true,
+      "published": "2026-12-07T14:30:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.996169+00:00",
+      "source": "The Record",
+      "summary": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.\u2019s data protection regulator for allegedly failing to protect children from harm.",
+      "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+      "url": "https://therecord.media/reddit-online-safety-uk-fine",
       "weight": 1.0
     },
     "url:https://therecord.media/rotterdam-port-cyberattack-data": {
@@ -1392,6 +1464,20 @@
       "summary": "The Department for Work and Pensions said Friday that it had experienced a cyber incident, with several services taken down as a precaution.",
       "title": "British government takes services offline following \u2018cyber incident\u2019",
       "url": "https://therecord.media/uk-department-work-pensions-cyber-incident",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+      "publishable": true,
+      "published": "2026-12-07T16:22:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.996166+00:00",
+      "source": "The Record",
+      "summary": "A UNHCR spokesperson told Recorded Future News that the data includes \u201cnames, email, employment and other personal details and, for some people, information about their health and the care they received.\u201d",
+      "title": "UN Refugee Agency says 660,000 impacted by data breach",
+      "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
       "weight": 1.0
     },
     "url:https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app": {
@@ -1606,6 +1692,20 @@
       "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
       "weight": 1.5
     },
+    "url:https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+      "publishable": true,
+      "published": "2026-12-07T23:00:42+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.363410+00:00",
+      "source": "Unit 42",
+      "summary": "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 .",
+      "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+      "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+      "weight": 1.5
+    },
     "url:https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/": {
       "cves": [],
       "kev": false,
@@ -1800,6 +1900,20 @@
       "summary": "1Password has disclosed a data breach after a an employee's corporate GitHub account was hacked and used to deploy malicious code to the company's backend services to steal customer data. [...]",
       "title": "1Password customer data stolen after employee GitHub account breach",
       "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "publishable": true,
+      "published": "2026-12-08T01:25:53+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.919069+00:00",
+      "source": "BleepingComputer",
+      "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/": {
@@ -1998,6 +2112,22 @@
       "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/": {
+      "cves": [
+        "CVE-2026-139934"
+      ],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "publishable": true,
+      "published": "2026-12-07T09:34:17+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.919108+00:00",
+      "source": "BleepingComputer",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/": {
       "cves": [],
       "kev": false,
@@ -2124,6 +2254,20 @@
       "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
       "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "publishable": true,
+      "published": "2026-12-07T14:51:42+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.919085+00:00",
+      "source": "BleepingComputer",
+      "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/": {
@@ -2280,6 +2424,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "publishable": true,
+      "published": "2026-12-07T15:00:10+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.919084+00:00",
+      "source": "BleepingComputer",
+      "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/": {
       "cves": [],
       "kev": false,
@@ -2308,6 +2466,34 @@
       "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
       "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "publishable": true,
+      "published": "2026-12-07T22:15:18+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.919078+00:00",
+      "source": "BleepingComputer",
+      "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "publishable": true,
+      "published": "2026-12-07T22:32:02+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.919076+00:00",
+      "source": "BleepingComputer",
+      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/": {
@@ -2364,6 +2550,20 @@
       "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
       "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "publishable": true,
+      "published": "2026-12-07T18:25:28+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.919082+00:00",
+      "source": "BleepingComputer",
+      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/": {
@@ -2450,6 +2650,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "publishable": true,
+      "published": "2026-12-07T20:30:40+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.919080+00:00",
+      "source": "BleepingComputer",
+      "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/": {
       "cves": [],
       "kev": false,
@@ -2490,6 +2704,20 @@
       "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
       "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "publishable": true,
+      "published": "2026-12-07T08:30:41+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.919110+00:00",
+      "source": "BleepingComputer",
+      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/": {
@@ -2618,6 +2846,20 @@
       "summary": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
       "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
       "url": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "publishable": true,
+      "published": "2026-12-07T11:18:27+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.919106+00:00",
+      "source": "BleepingComputer",
+      "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/": {
@@ -2828,6 +3070,20 @@
       "summary": "A new version of the SYS01 infostealer malware delivered through Meta ads is enrolling browsers into enterprise-style management to force the installation of an extension that steals sensitive data, including Gmail and Outlook emails. [...]",
       "title": "SYS010 malware abuses browser management to spy on Gmail, Outlook",
       "url": "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "publishable": true,
+      "published": "2026-12-07T12:21:42+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.919087+00:00",
+      "source": "BleepingComputer",
+      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/": {
@@ -3254,6 +3510,22 @@
       "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability CVE-2026-139934 Microsoft Azure API Management Incorrect Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalo",
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog": {
+      "cves": [
+        "CVE-2026-145693"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "publishable": true,
+      "published": "2026-12-07T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:35.785832+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. ",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
       "weight": 1.8
     },
     "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-01": {
@@ -3771,6 +4043,20 @@
       "url": "https://www.huntress.com/blog/cve-2026-84869-screenconnect-technician-exploitation",
       "weight": 1.4
     },
+    "url:https://www.huntress.com/blog/detecting-artex-intrusions": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.huntress.com/blog/detecting-artex-intrusions",
+      "publishable": true,
+      "published": "2026-12-07T14:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-08T02:12:37.869993+00:00",
+      "source": "Huntress Blog",
+      "summary": "Huntress breaks down ARTEX-assisted intrusions with 270+ commands in an hour, zz strings, leaked intent IDs, and how defenders can detect and stop them.",
+      "title": "ARTEX Intrusions: Noisy Signs Defenders Can Spot | Huntress",
+      "url": "https://www.huntress.com/blog/detecting-artex-intrusions",
+      "weight": 1.4
+    },
     "url:https://www.huntress.com/blog/detecting-timeroasting": {
       "cves": [],
       "kev": false,
@@ -4276,5 +4562,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-07T08:25:53.863763+00:00"
+  "updated": "2026-12-08T02:12:37.996272+00:00"
 }
