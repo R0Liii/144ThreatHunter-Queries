@@ -1,0 +1,28 @@
+title: PowerShell Launches OpenCode from PDFViewer
+id: 39cb294e-48ae-480d-b11b-78eac26088b4
+status: experimental
+description: Detects a PowerShell parent launching OpenCode from the PDFViewer runtime directory in Windows user app data.
+references:
+    - https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/
+    - https://attack.mitre.org/techniques/T1059/001/
+author: Jose (R0Liii)
+date: 2026-12-10
+tags:
+    - attack.execution
+    - attack.t1059.001
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_runtime:
+        Image|contains: '\AppData\Local\PDFViewer\opencode\'
+    selection_child:
+        Image|endswith: '\opencode.exe'
+    selection_parent:
+        ParentImage|endswith:
+            - '\powershell.exe'
+            - '\pwsh.exe'
+    condition: selection_runtime and selection_child and selection_parent
+falsepositives:
+    - Authorized security tests or development fixtures using the same directory and process lineage
+level: high
