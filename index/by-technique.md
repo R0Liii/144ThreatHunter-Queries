@@ -16,6 +16,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-10 | [TH-2026-0015](../hunts/2026/2026-12-10-powershell-launches-opencode-from-pdfviewer) | PowerShell launches OpenCode from PDFViewer | high |
 | 2026-11-27 | [TH-2026-0003](../hunts/2026/2026-11-27-scheduled-tasks-launching-encoded-powershell) | Scheduled tasks launching encoded PowerShell | medium |
 | 2026-11-26 | [TH-2026-0001](../hunts/2026/2026-11-26-web-server-spawning-shells) | Web server worker processes spawning shells and recon tools | high |
 

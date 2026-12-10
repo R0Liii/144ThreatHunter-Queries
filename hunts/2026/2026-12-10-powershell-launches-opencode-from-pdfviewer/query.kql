@@ -1,0 +1,16 @@
+// TH-2026-0015 PowerShell launches OpenCode from PDFViewer
+// Platform: Microsoft Defender XDR
+// For Microsoft Sentinel, replace Timestamp with TimeGenerated if your connected table uses it.
+// MITRE ATT&CK: T1059.001
+let lookback = 7d;
+let runtimeDirectory = @"\AppData\Local\PDFViewer\opencode";
+let runtimeSubdirectory = strcat(runtimeDirectory, @"\");
+DeviceProcessEvents
+| where Timestamp >= ago(lookback)
+| where ActionType == "ProcessCreated"
+| where FileName =~ "opencode.exe"
+| where InitiatingProcessFileName in~ ("powershell.exe", "pwsh.exe")
+| where FolderPath endswith runtimeDirectory or FolderPath contains runtimeSubdirectory
+| project Timestamp, DeviceId, DeviceName, AccountDomain, AccountName, ProcessId, FolderPath,
+          SHA1, ProcessCommandLine, InitiatingProcessFileName, InitiatingProcessCommandLine,
+          InitiatingProcessUniqueId, ReportId

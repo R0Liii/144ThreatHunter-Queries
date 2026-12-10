@@ -1,0 +1,52 @@
+id: TH-2026-0015
+title: PowerShell launches OpenCode from PDFViewer
+date: '2026-12-10'
+author: Jose (R0Liii)
+status: experimental
+severity: high
+platforms:
+- defender-xdr
+tables:
+- DeviceProcessEvents
+attack:
+  tactics:
+  - TA0002
+  techniques:
+  - T1059.001
+threat:
+  name: ClickFix abuse of OpenCode
+  cves: []
+  actors: []
+summary: Microsoft Threat Intelligence documented a ClickFix campaign in which a PowerShell runner started
+  a legitimate OpenCode binary staged under a PDFViewer directory in a Windows user profile. This hunt
+  looks for the matching executable, directory, and immediate PowerShell parent in Defender for Endpoint
+  process creation telemetry. The Sigma rule needs Windows process-creation events that include full child
+  and parent image paths. A hit is a lead for reviewing the parent script and deployment context.
+sources:
+- https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/
+- https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table
+- https://learn.microsoft.com/en-us/azure/sentinel/isv/ingest-sample-data
+- https://attack.mitre.org/techniques/T1059/001/
+false_positives:
+- Authorized security exercises or a developer test fixture that deliberately places OpenCode in the same
+  PDFViewer directory.
+- An approved internal wrapper using the same name, location, and PowerShell lineage.
+tuning: 'Start with the default seven days on onboarded Windows endpoints and group repeated matches by
+  device, parent command line, and path.
+
+
+  Exclude a confirmed lab only by the combination of known device group, runner path, and testing window.
+  Keep the directory and immediate parent conditions together.
+
+
+  The hunt depends on the reported directory convention and visible PowerShell parent. If the parent is
+  missing or a different process launched the runtime, investigate the associated file and task events
+  separately.'
+triage:
+- Open the device timeline around the event. Review the parent command line, account, and OpenCode path
+  against the endpoint's approved deployment record.
+- If the launch is unauthorized, look for related PDFViewer files, browser extension changes, and scheduled-task
+  activity on the same device. Scope related matches by device and account.
+- Preserve relevant script and browser artifacts through the incident response workflow. Review possible
+  browser session exposure with the identity team.
+validated: syntax
