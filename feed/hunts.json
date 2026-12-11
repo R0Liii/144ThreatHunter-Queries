@@ -2,6 +2,24 @@
   "hunts": [
     {
       "cves": [],
+      "date": "2026-12-11",
+      "id": "TH-2026-0016",
+      "kql": "// TH-2026-0016 SystemKiller driver service registry writes\n// Platform: Microsoft Defender XDR\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated if your connected table uses it.\n// MITRE ATT&CK: T1543.003\nlet lookback = 7d;\nlet serviceKeyPattern = @\"^(?:hklm|hkey_local_machine|\\\\registry\\\\machine)\\\\system\\\\(?:currentcontrolset|controlset[0-9]{3})\\\\services\\\\systemkiller$\";\nlet driverPathPattern = @\"(?:^\\s*\"\"?|\\\\)ksldriver\\.sys\"\"?\\s*$\";\nDeviceRegistryEvents\n| where Timestamp >= ago(lookback)\n| where ActionType == \"RegistryValueSet\" and RegistryValueName =~ \"ImagePath\"\n| where tolower(RegistryKey) matches regex serviceKeyPattern\n| where tolower(RegistryValueData) matches regex driverPathPattern\n| project Timestamp, DeviceId, DeviceName, RegistryKey, RegistryValueName, RegistryValueData,\n          PreviousRegistryValueData, InitiatingProcessFileName, InitiatingProcessCommandLine,\n          InitiatingProcessAccountName, InitiatingProcessSHA1, ReportId\n",
+      "platforms": [
+        "defender-xdr"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Symantec reported that Emperador ransomware operators registered a driver named KSLDriver.sys under the SystemKiller service in multiple intrusions. Windows stores a driver service's binary path in its ImagePath value. This hunt checks for that service and file pairing in registry value writes from Windows devices onboarded to Defender for Endpoint. It returns the stored path and writing process so responders can investigate whether the driver was loaded and endpoint protection was affected.",
+      "techniques": [
+        "T1543.003"
+      ],
+      "title": "SystemKiller driver service registry writes",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-11-systemkiller-driver-service-registry-writes",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
       "date": "2026-12-01",
       "id": "TH-2026-0007",
       "kql": "// TH-2026-0007 Device-code sign-ins across users from one IP\n// Platform: Microsoft Sentinel, using Microsoft Entra SigninLogs.\n// MITRE ATT&CK: T1528\nlet MinimumUsers = 3;\nSigninLogs\n| where TimeGenerated >= ago(24h)\n| where AuthenticationProtocol =~ \"deviceCode\" and ResultType == \"0\"\n| where isnotempty(AADTenantId) and isnotempty(IPAddress) and isnotempty(UserId)\n| summarize DistinctUsers = dcount(UserId), SignIns = count(),\n    FirstSeen = min(TimeGenerated), LastSeen = max(TimeGenerated),\n    UserNames = make_set_if(UserPrincipalName, isnotempty(UserPrincipalName), 20),\n    AppIds = make_set_if(AppId, isnotempty(AppId), 20),\n    AutonomousSystems = make_set_if(AutonomousSystemNumber, isnotempty(AutonomousSystemNumber), 5)\n    by AADTenantId, IPAddress\n| where DistinctUsers >= MinimumUsers\n| order by DistinctUsers desc, LastSeen desc\n",
