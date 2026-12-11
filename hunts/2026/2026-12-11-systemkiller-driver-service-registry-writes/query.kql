@@ -1,0 +1,15 @@
+// TH-2026-0016 SystemKiller driver service registry writes
+// Platform: Microsoft Defender XDR
+// For Microsoft Sentinel, replace Timestamp with TimeGenerated if your connected table uses it.
+// MITRE ATT&CK: T1543.003
+let lookback = 7d;
+let serviceKeyPattern = @"^(?:hklm|hkey_local_machine|\\registry\\machine)\\system\\(?:currentcontrolset|controlset[0-9]{3})\\services\\systemkiller$";
+let driverPathPattern = @"(?:^\s*""?|\\)ksldriver\.sys""?\s*$";
+DeviceRegistryEvents
+| where Timestamp >= ago(lookback)
+| where ActionType == "RegistryValueSet" and RegistryValueName =~ "ImagePath"
+| where tolower(RegistryKey) matches regex serviceKeyPattern
+| where tolower(RegistryValueData) matches regex driverPathPattern
+| project Timestamp, DeviceId, DeviceName, RegistryKey, RegistryValueName, RegistryValueData,
+          PreviousRegistryValueData, InitiatingProcessFileName, InitiatingProcessCommandLine,
+          InitiatingProcessAccountName, InitiatingProcessSHA1, ReportId
