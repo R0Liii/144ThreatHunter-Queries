@@ -496,6 +496,22 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
       "weight": 2.0
     },
+    "kev:CVE-2026-140097": {
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-140097",
+      "publishable": true,
+      "published": "2026-12-11T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:01.393981+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "title": "CVE-2026-140097 Vite Vite: Vite Improper Encoding or Escaping of Output Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+      "weight": 2.0
+    },
     "kev:CVE-2026-142748": {
       "cves": [
         "CVE-2026-142748"
@@ -1149,6 +1165,20 @@
       "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
       "weight": 1.0
     },
+    "url:https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+      "publishable": true,
+      "published": "2026-12-11T21:22:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:04.450675+00:00",
+      "source": "The Record",
+      "summary": "The report focuses on the agency\u2019s Continuous Diagnostics and Mitigation (CDM) program, which provides \u201ccontinuous monitoring, diagnostic and mitigation tools to strengthen the security posture\u201d of covered federal agencies\u2019 systems and computer networks.",
+      "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+      "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+      "weight": 1.0
+    },
     "url:https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance": {
       "cves": [],
       "kev": false,
@@ -1217,6 +1247,20 @@
       "summary": "Cook County Illinois' Circuit Court faced a cyberattack and subsequent disruptions on Thanksgiving, and Alabama's state pension system had to take its site offline.",
       "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
       "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+      "publishable": true,
+      "published": "2026-12-11T18:55:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:04.450687+00:00",
+      "source": "The Record",
+      "summary": "The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday.",
+      "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
       "weight": 1.0
     },
     "url:https://therecord.media/doordash-data-breach-used-ai-tools": {
@@ -1471,6 +1515,20 @@
       "url": "https://therecord.media/munich-re-cyber-insurance-offline",
       "weight": 1.0
     },
+    "url:https://therecord.media/nasem-report-rejects-idea-cyber-force": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/nasem-report-rejects-idea-cyber-force",
+      "publishable": true,
+      "published": "2026-12-11T19:44:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:04.450686+00:00",
+      "source": "The Record",
+      "summary": "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\"",
+      "title": "Think tank rejects idea of Cyber Force, saying it would \u2018create new seams\u2019",
+      "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
+      "weight": 1.0
+    },
     "url:https://therecord.media/national-cyber-director-trump": {
       "cves": [],
       "kev": false,
@@ -1513,6 +1571,20 @@
       "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
       "weight": 1.0
     },
+    "url:https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+      "publishable": true,
+      "published": "2026-12-11T16:28:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:04.450689+00:00",
+      "source": "The Record",
+      "summary": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.",
+      "title": "Vulnerabilities in six countries\u2019 immigration systems allow broad access to passports",
+      "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+      "weight": 1.0
+    },
     "url:https://therecord.media/polish-national-public-health-institute-cyber-disruption": {
       "cves": [],
       "kev": false,
@@ -1525,6 +1597,20 @@
       "summary": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.",
       "title": "Polish public health institute restricts IT access after cyber incident",
       "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/principal-investments-cyberattack-disruption-for-customers": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+      "publishable": true,
+      "published": "2026-12-11T21:02:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:04.450683+00:00",
+      "source": "The Record",
+      "summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
+      "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+      "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
       "weight": 1.0
     },
     "url:https://therecord.media/ransomware-doj-indictment-recovery": {
@@ -1863,20 +1949,6 @@
       "url": "https://unit42.paloaltonetworks.com/ai-threat-horizon/",
       "weight": 1.5
     },
-    "url:https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/",
-      "publishable": true,
-      "published": "2026-11-11T23:00:53+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:04.696318+00:00",
-      "source": "Unit 42",
-      "summary": "Learn what Unit 42 discovered about attacker use of AI-powered red team tools, and how to mitigate these attacks. The post ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know appeared first on Unit 42 .",
-      "title": "ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know",
-      "url": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/",
-      "weight": 1.5
-    },
     "url:https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/": {
       "cves": [],
       "kev": false,
@@ -2003,20 +2075,6 @@
       "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
       "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
       "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
-      "weight": 1.5
-    },
-    "url:https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/",
-      "publishable": true,
-      "published": "2026-11-11T15:00:23+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:04.696319+00:00",
-      "source": "Unit 42",
-      "summary": "We uncover Falcon C2, a browser-based threat framework targeting governments via malicious scripts, extensions, and the Antino implant. The post The XG Files: Falcon C2 Flying Under The (Browser) Radar appeared first on Unit 42 .",
-      "title": "The XG Files: Falcon C2 Flying Under The (Browser) Radar",
-      "url": "https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/",
       "weight": 1.5
     },
     "url:https://unit42.paloaltonetworks.com/incident-response-tipping-point/": {
@@ -2201,6 +2259,20 @@
       "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
       "title": "Microsoft confirms Bluetooth issues after December Windows updates",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+      "publishable": true,
+      "published": "2026-12-11T08:23:15+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:04.291482+00:00",
+      "source": "BleepingComputer",
+      "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+      "title": "Microsoft confirms Windows Hello issues after December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/": {
@@ -2823,6 +2895,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "publishable": true,
+      "published": "2026-12-11T18:20:25+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:04.291469+00:00",
+      "source": "BleepingComputer",
+      "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/": {
       "cves": [],
       "kev": false,
@@ -2949,6 +3035,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "publishable": true,
+      "published": "2026-12-11T09:34:17+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:04.291481+00:00",
+      "source": "BleepingComputer",
+      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/": {
       "cves": [],
       "kev": false,
@@ -3003,6 +3103,20 @@
       "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
       "title": "FBI warns of scammers impersonating European venture capitalists",
       "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "publishable": true,
+      "published": "2026-12-11T17:30:58+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:04.291473+00:00",
+      "source": "BleepingComputer",
+      "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/": {
@@ -3061,6 +3175,20 @@
       "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
       "title": "German drugstore dm discloses Bazaarvoice customer data breach",
       "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "publishable": true,
+      "published": "2026-12-11T10:58:58+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:04.291479+00:00",
+      "source": "BleepingComputer",
+      "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/": {
@@ -3203,6 +3331,20 @@
       "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
       "title": "Hackers now exploiting critical Veeam flaws patched in August",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "publishable": true,
+      "published": "2026-12-11T07:04:46+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:04.291484+00:00",
+      "source": "BleepingComputer",
+      "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/": {
@@ -3741,6 +3883,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "publishable": true,
+      "published": "2026-12-11T17:09:20+00:00",
+      "ransomware": true,
+      "seen_at": "2026-12-12T01:36:04.291476+00:00",
+      "source": "BleepingComputer",
+      "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/": {
       "cves": [],
       "kev": false,
@@ -3839,6 +3995,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "publishable": true,
+      "published": "2026-12-11T20:16:48+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:04.291459+00:00",
+      "source": "BleepingComputer",
+      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/": {
       "cves": [],
       "kev": false,
@@ -3921,6 +4091,20 @@
       "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
       "title": "TeamViewer urges customers to patch max severity RCE chain",
       "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "publishable": true,
+      "published": "2026-12-11T15:01:11+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:04.291477+00:00",
+      "source": "BleepingComputer",
+      "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/": {
@@ -4033,6 +4217,20 @@
       "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
       "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
       "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "publishable": true,
+      "published": "2026-12-11T17:48:35+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:04.291471+00:00",
+      "source": "BleepingComputer",
+      "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/": {
@@ -4217,6 +4415,20 @@
       "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
       "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
       "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "publishable": true,
+      "published": "2026-12-11T19:28:28+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:04.291466+00:00",
+      "source": "BleepingComputer",
+      "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
       "weight": 1.0
     },
     "url:https://www.cisa.gov/news-events/alerts/2026/11/13/cisa-adds-two-known-exploited-vulnerabilities-catalog": {
@@ -4505,6 +4717,23 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
       "weight": 1.8
     },
+    "url:https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching": {
+      "cves": [
+        "CVE-2026-105519",
+        "CVE-2026-142748"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+      "publishable": true,
+      "published": "2026-12-10T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:01.908013+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as \u201cNemesIIS,\u201d is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. CVE-2026-105519 is an improper resolution of path equivalence in IIS that can allow for unauthenticated threat actors to bypass certain application restrictions, allowing for remote code execution. Successful exploitation of either vulnerability could result in cyber threat actors stealing sensitive data and causing disruptions to online services. The vulnerability, CVE-2026-142748, is present in the following .N",
+      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+      "weight": 1.8
+    },
     "url:https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching": {
       "cves": [
         "CVE-2026-142748"
@@ -4519,6 +4748,22 @@
       "summary": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as \u201cNemesIIS,\u201d is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. Successful exploitation of this vulnerability could result in cyber threat actors stealing data and causing disruptions to online services. This vulnerability is present in the following .NET Framework versions, depending on the underlying Windows release: .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8, and 4.8.1. Consult Microsoft\u2019s guidance, .NET Framework Remote Code Execution Vulnerability , for additional information on identifying affected versions and security updates.&nbsp; CISA added CVE-2026-142748 to its Known Exploited Vulnerabilities (KEV) Catalog on Dec. 9, 2026.&nbsp; A",
       "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog": {
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "publishable": true,
+      "published": "2026-12-11T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:01.908001+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 &nbsp;Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when ",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
       "weight": 1.8
     },
     "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-01": {
@@ -5633,6 +5878,20 @@
       "url": "https://www.huntress.com/blog/security-insights-report",
       "weight": 1.4
     },
+    "url:https://www.huntress.com/blog/shadow-ai-msp-security-conversation": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.huntress.com/blog/shadow-ai-msp-security-conversation",
+      "publishable": true,
+      "published": "2026-12-11T14:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:04.196229+00:00",
+      "source": "Huntress Blog",
+      "summary": "Shadow AI is putting your clients' data at risk. Learn how MSPs can start the AI governance conversation and become the guardrail clients need.",
+      "title": "Shadow AI: How MSPs Lead the AI Security Conversation",
+      "url": "https://www.huntress.com/blog/shadow-ai-msp-security-conversation",
+      "weight": 1.4
+    },
     "url:https://www.huntress.com/blog/three-attacks-zero-exploits-microsoft-365": {
       "cves": [],
       "kev": false,
@@ -5702,34 +5961,6 @@
       "title": "Why Resilience Has to Come First",
       "url": "https://www.huntress.com/blog/why-resilience-has-to-come-first",
       "weight": 1.4
-    },
-    "url:https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2/",
-      "publishable": true,
-      "published": "2026-11-11T19:49:57+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.734780+00:00",
-      "source": "Microsoft Security Blog",
-      "summary": "Threat actors are deploying GSocket on compromised Linux servers to keep encrypted remote access after the original vulnerability is patched. Learn how to detect, investigate, and remediate this activity. The post The global socket: how threat actors are weaponizing GSocket for stealthy C2 appeared first on Microsoft Security Blog .",
-      "title": "The global socket: how threat actors are weaponizing GSocket for stealthy C2",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2/",
-      "weight": 1.5
-    },
-    "url:https://www.microsoft.com/en-us/security/blog/2026/11/11/lessons-from-59-linux-kernel-bug-reports/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/11/11/lessons-from-59-linux-kernel-bug-reports/",
-      "publishable": true,
-      "published": "2026-11-11T16:55:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.734781+00:00",
-      "source": "Microsoft Security Blog",
-      "summary": "Microsoft FORGE Lab researchers used codename MDASH to investigate Linux kernel vulnerabilities, resulting in 59 upstream bug reports, 33 assigned CVEs, and 38 merged fixes. The research includes eight demonstrated local root privilege-escalation exploits and examines the challenges of turning AI-generated findings into validated vulnerabilities and upstream fixes. The post Lessons from 59 Linux Kernel Bug Reports appeared first on Microsoft Security Blog .",
-      "title": "Lessons from 59 Linux Kernel Bug Reports",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/11/lessons-from-59-linux-kernel-bug-reports/",
-      "weight": 1.5
     },
     "url:https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/": {
       "cves": [],
@@ -5926,7 +6157,38 @@
       "title": "ClickFix campaign targets crypto users with AI coding agent",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
       "weight": 1.5
+    },
+    "url:https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/": {
+      "cves": [
+        "CVE-2026-105519",
+        "CVE-2026-142748"
+      ],
+      "kev": false,
+      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "publishable": true,
+      "published": "2026-12-11T21:40:18+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:02.180325+00:00",
+      "source": "Microsoft Security Blog",
+      "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog .",
+      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "weight": 1.5
+    },
+    "url:https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+      "publishable": true,
+      "published": "2026-12-11T17:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T01:36:02.180336+00:00",
+      "source": "Microsoft Security Blog",
+      "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection. The post ShadowWraith &amp; FrostyMorph: Reverse engineering Secret Blizzard\u2019s .NET arsenal appeared first on Microsoft Security Blog .",
+      "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard\u2019s .NET arsenal",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+      "weight": 1.5
     }
   },
-  "updated": "2026-12-11T05:56:22.537457+00:00"
+  "updated": "2026-12-12T01:36:04.450835+00:00"
 }
