@@ -843,20 +843,6 @@
       "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
       "weight": 1.5
     },
-    "url:https://blog.talosintelligence.com/never-be-afraid-to-ask-questions/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://blog.talosintelligence.com/never-be-afraid-to-ask-questions/",
-      "publishable": true,
-      "published": "2026-11-12T19:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:04.946258+00:00",
-      "source": "Cisco Talos",
-      "summary": "Amy reflects on a formative college anthropology course that taught her the power of asking questions to bridge cultural gaps.",
-      "title": "Never be afraid to ask questions",
-      "url": "https://blog.talosintelligence.com/never-be-afraid-to-ask-questions/",
-      "weight": 1.5
-    },
     "url:https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/": {
       "cves": [],
       "kev": false,
@@ -1991,20 +1977,6 @@
       "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
       "weight": 1.5
     },
-    "url:https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/",
-      "publishable": true,
-      "published": "2026-11-12T15:00:31+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:04.696317+00:00",
-      "source": "Unit 42",
-      "summary": "Our analysis of how attackers used the open-source Cairn AI agent framework to autonomously breach semiconductor, defense and civic targets. The post Attackers Use Autonomous AI to Target Semiconductor, Defense and Civil Society Sectors appeared first on Unit 42 .",
-      "title": "Attackers Use Autonomous AI to Target Semiconductor, Defense and Civil Society Sectors",
-      "url": "https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/",
-      "weight": 1.5
-    },
     "url:https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/": {
       "cves": [],
       "kev": false,
@@ -2555,6 +2527,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "publishable": true,
+      "published": "2026-12-12T15:16:54+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T19:45:12.135075+00:00",
+      "source": "BleepingComputer",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/": {
       "cves": [],
       "kev": false,
@@ -3005,6 +2991,20 @@
       "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
       "title": "Emperador ransomware uses new SystemKiller tool to disable security",
       "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "publishable": true,
+      "published": "2026-12-12T17:50:56+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T19:45:12.135065+00:00",
+      "source": "BleepingComputer",
+      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/": {
@@ -3597,6 +3597,20 @@
       "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
       "title": "Mixpanel discloses new security breach impacting customers",
       "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "publishable": true,
+      "published": "2026-12-12T14:10:19+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T19:45:12.135079+00:00",
+      "source": "BleepingComputer",
+      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/": {
@@ -4766,88 +4780,6 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
       "weight": 1.8
     },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-01": {
-      "cves": [
-        "CVE-2026-109618",
-        "CVE-2026-109619"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-01",
-      "publishable": true,
-      "published": "2026-11-12T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495152+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary On October 21, 2026, the PHP project and security researchers disclosed two critical, unauthenticated remote code execution vulnerabilities in the core PHP language runtime known as \"php2shell\" (tracked as CVE-2026-109618 and CVE-2026-109619). This advisory covers the status of impact of various Siemens software products. As a general security measure, Siemens strongly recommends to protect network access to devices with appropriate mechanisms. In order to operate the devices in a protected IT environment, Siemens recommends to configure the environment according to Siemens' operational guidelines, and to follow the recommendations in the product manuals. Siemens is actively monitoring the situation and assessing the implications of these vulnerabilities on our portfolio. Because this evaluation is ongoing, our findings are subject to change as new technical details and vendor updates emerge. We will publish updated findings, guidance, and remediation recommendations ",
-      "title": "Siemens Building Automation and Energy Products",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-01",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-02": {
-      "cves": [
-        "CVE-2026-111497"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-02",
-      "publishable": true,
-      "published": "2026-11-12T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495156+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens software products. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Desigo, Gridscale are affected: Desigo CC family V8 vers:all/* (CVE-2026-111497) Desigo CC family V9 vers:all/* (CVE-2026-111497) Gridscale X DSA vers:intdot/&gt;=5.3|&lt;5.4 (CVE-2026-111497) Gridscale X PSS\u00aeE vers:intdot/&lt;36.8.0 (CVE-2026-111497) &nbsp; CVSS Vendor Equipment v3 9.8 Siemens Desigo CC family V8 1 Vulnerability Out-of-bounds Write Background Critical Infrastructure Sectors: Cri",
-      "title": "Siemens Desigo, Gridscale",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-02",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-03": {
-      "cves": [
-        "CVE-2026-111497"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-03",
-      "publishable": true,
-      "published": "2026-11-12T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495153+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary Siemens is currently assessing the impact of Node2Shell (CVE-2026-111497) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup: - No Management Applications installed: No action is required. Although the affected Brotli library is included in the IEM software stack, the affected functionality is not used or exposed. The same applies to IEDK. - Management Applications installed: Follow the specific mitigations until a fix is available. - Device Applications installed: Follow the specific mitigations until a fix is available. For Siemens-managed services, Industrial Edge Hub and Industrial Edge Management Cloud, appropriate Firewall/WAF protection has already been implemented. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens I",
-      "title": "Siemens Industrial Edge Management",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-03",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-04": {
-      "cves": [
-        "CVE-2026-111497"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-04",
-      "publishable": true,
-      "published": "2026-11-12T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495154+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary Palo Alto Networks has published information on a vulnerability in PAN-OS related to the Node2Shell vulnerability. This advisory lists the related Siemens Industrial products affected by this vulnerability. Customers are advised to consult and implement the workarounds provided in Palo Alto Networks' upstream security notifications.&nbsp; The following versions of Siemens RUGGEDCOM APE1808 are affected: RUGGEDCOM APE1808 vers:all/* (CVE-2026-111497) CVSS Vendor Equipment v3 9.8 Siemens RUGGEDCOM APE1808 1 Vulnerability Out-of-bounds Write Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-111497 A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a de",
-      "title": "Siemens RUGGEDCOM APE1808",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-04",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-05": {
-      "cves": [
-        "CVE-2026-109618",
-        "CVE-2026-109619"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-05",
-      "publishable": true,
-      "published": "2026-11-12T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495157+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary Palo Alto Networks has published information on vulnerabilities in PAN-OS related to PHP2Shell vulnerabilities. This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Customers are advised to consult and implement the workarounds provided in Palo Alto Networks' upstream security notifications.&nbsp; The following versions of Siemens RUGGEDCOM APE1808 are affected: RUGGEDCOM APE1808 vers:all/* (CVE-2026-109618, CVE-2026-109619) CVSS Vendor Equipment v3 9.8 Siemens RUGGEDCOM APE1808 1 Vulnerability Use After Free Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-109618 PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing",
-      "title": "Siemens RUGGEDCOM APE1808",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-05",
-      "weight": 1.8
-    },
     "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01": {
       "cves": [
         "CVE-2026-117659",
@@ -5552,20 +5484,6 @@
       "url": "https://www.huntress.com/blog/cmmc-change-control",
       "weight": 1.4
     },
-    "url:https://www.huntress.com/blog/crafty-microsoft-teams-booking-flow-disguises-device-code-phishing": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/crafty-microsoft-teams-booking-flow-disguises-device-code-phishing",
-      "publishable": true,
-      "published": "2026-11-12T14:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.345650+00:00",
-      "source": "Huntress Blog",
-      "summary": "Threat actors used a convincing Microsoft Teams meeting-booking lure to conceal device code phishing and trick victims into authorizing attacker access.",
-      "title": "Crafty Microsoft Teams Booking Flow Disguises Device Code Phishing",
-      "url": "https://www.huntress.com/blog/crafty-microsoft-teams-booking-flow-disguises-device-code-phishing",
-      "weight": 1.4
-    },
     "url:https://www.huntress.com/blog/cve-2026-84869-screenconnect-technician-exploitation": {
       "cves": [
         "CVE-2026-84869"
@@ -5850,20 +5768,6 @@
       "url": "https://www.huntress.com/blog/rmm-alerts-msp-soc-incident-response",
       "weight": 1.4
     },
-    "url:https://www.huntress.com/blog/sckit-worm-rogue-screenconnect": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/sckit-worm-rogue-screenconnect",
-      "publishable": true,
-      "published": "2026-11-12T02:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.345652+00:00",
-      "source": "Huntress Blog",
-      "summary": "Attackers are using cloud-hosted and on-premise ScreenConnect panels to install rogue clients on hundreds of managed endpoints.",
-      "title": "SCKit Worm Installs Rogue ScreenConnect Clients and Session Cookie Relays Across Hundreds of Endpoints",
-      "url": "https://www.huntress.com/blog/sckit-worm-rogue-screenconnect",
-      "weight": 1.4
-    },
     "url:https://www.huntress.com/blog/security-insights-report": {
       "cves": [],
       "kev": false,
@@ -5961,20 +5865,6 @@
       "title": "Why Resilience Has to Come First",
       "url": "https://www.huntress.com/blog/why-resilience-has-to-come-first",
       "weight": 1.4
-    },
-    "url:https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/",
-      "publishable": true,
-      "published": "2026-11-12T17:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.734778+00:00",
-      "source": "Microsoft Security Blog",
-      "summary": "Microsoft Defender Research and the AI Red Team discuss how poisoned datasets and poisoned model checkpoints can trigger remote code execution and other malicious activities. The post Trained to betray: How post-training supply chain attacks hijack coding agents appeared first on Microsoft Security Blog .",
-      "title": "Trained to betray: How post-training supply chain attacks hijack coding agents",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/",
-      "weight": 1.5
     },
     "url:https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/": {
       "cves": [],
@@ -6158,6 +6048,20 @@
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
       "weight": 1.5
     },
+    "url:https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "publishable": true,
+      "published": "2026-12-12T03:20:24+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-12T19:45:09.596586+00:00",
+      "source": "Microsoft Security Blog",
+      "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. The post Beyond patching: Protecting your business against AI-enabled attacks like ARTEX appeared first on Microsoft Security Blog .",
+      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "weight": 1.5
+    },
     "url:https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/": {
       "cves": [
         "CVE-2026-105519",
@@ -6190,5 +6094,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-12T01:36:04.450835+00:00"
+  "updated": "2026-12-12T19:45:12.201556+00:00"
 }
