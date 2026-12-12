@@ -31,10 +31,17 @@
 | --- | --- | --- | --- |
 | 2026-11-28 | [TH-2026-0004](../hunts/2026/2026-11-28-entra-service-principal-sign-ins-from-new-ips) | Entra service principal sign-ins from new IPs | medium |
 
+## [T1218.007](https://attack.mitre.org/techniques/T1218/007/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-12 | [TH-2026-0017](../hunts/2026/2026-12-12-quick-assist-followed-by-msi-from-downloads) | Quick Assist followed by MSI from Downloads | medium |
+
 ## [T1219.002](https://attack.mitre.org/techniques/T1219/002/)
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-12 | [TH-2026-0017](../hunts/2026/2026-12-12-quick-assist-followed-by-msi-from-downloads) | Quick Assist followed by MSI from Downloads | medium |
 | 2026-11-29 | [TH-2026-0005](../hunts/2026/2026-11-29-rogue-screenconnect-client-services-on-windows) | Rogue ScreenConnect client services on Windows | medium |
 
 ## [T1505.003](https://attack.mitre.org/techniques/T1505/003/)

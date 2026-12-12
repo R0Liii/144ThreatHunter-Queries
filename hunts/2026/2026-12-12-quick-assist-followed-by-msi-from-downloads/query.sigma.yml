@@ -1,0 +1,63 @@
+title: Windows Quick Assist Process Start
+name: quick_assist_process_start
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection:
+    Image|endswith: \QuickAssist.exe
+  condition: selection
+tags:
+- attack.command-and-control
+- attack.t1219.002
+- attack.t1218.007
+---
+title: Windows Installer References an MSI in Downloads
+name: msiexec_msi_from_downloads
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection:
+    Image|endswith: \msiexec.exe
+    CommandLine|re: (?i)\\downloads\\[^"\r\n]*?\.msi(?:["\s]|$)
+  condition: selection
+tags:
+- attack.command-and-control
+- attack.t1219.002
+- attack.t1218.007
+---
+title: Quick Assist followed by MSI from Downloads
+id: 91facbd6-3957-45c2-bd03-d943f22f66ef
+status: experimental
+description: Correlates a Quick Assist process start with Windows Installer referencing an MSI in Downloads in the same Windows
+  logon. Requires ordered correlation and populated host, user, logon ID and command line fields.
+references:
+- https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt
+- https://www.microsoft.com/en-us/security/blog/2026/03/16/help-on-the-line-how-a-microsoft-teams-support-call-led-to-compromise/
+- https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table
+- https://attack.mitre.org/techniques/T1219/002/
+- https://attack.mitre.org/techniques/T1218/007/
+- https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+author: Jose (R0Liii)
+date: '2026-12-12'
+correlation:
+  type: temporal_ordered
+  rules:
+  - quick_assist_process_start
+  - msiexec_msi_from_downloads
+  group-by:
+  - Computer
+  - User
+  - LogonId
+  timespan: 10m
+  condition:
+    gte: 2
+falsepositives:
+- Authorized remote support installing a trusted package from the user's Downloads folder
+- Application support labs and packaging tests
+level: medium
+tags:
+- attack.command-and-control
+- attack.t1219.002
+- attack.t1218.007

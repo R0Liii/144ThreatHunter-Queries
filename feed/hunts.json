@@ -2,6 +2,25 @@
   "hunts": [
     {
       "cves": [],
+      "date": "2026-12-12",
+      "id": "TH-2026-0017",
+      "kql": "// TH-2026-0017 Quick Assist followed by MSI from Downloads\n// Microsoft Defender XDR (Defender for Endpoint advanced hunting).\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated.\n// MITRE ATT&CK: T1219.002, T1218.007\nlet Lookback = 7d;\nlet FollowUpWindow = 10m;\nlet QuickAssistStarts =\n    DeviceProcessEvents\n    | where Timestamp >= ago(Lookback + FollowUpWindow)\n    | where ActionType == \"ProcessCreated\" and FileName =~ \"QuickAssist.exe\"\n    | where isnotempty(DeviceId) and isnotempty(AccountSid) and LogonId > 0\n    | project DeviceId, AccountSid, LogonId, QuickAssistTime = Timestamp,\n              QuickAssistPath = FolderPath;\nDeviceProcessEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"ProcessCreated\" and FileName =~ \"msiexec.exe\"\n| where ProcessCommandLine contains @\"\\Downloads\\\"\n| where ProcessCommandLine matches regex @'(?i)\\\\downloads\\\\[^\"\\r\\n]*?\\.msi(?:[\"\\s]|$)'\n| where isnotempty(DeviceId) and isnotempty(AccountSid) and LogonId > 0\n| project Timestamp, DeviceId, DeviceName, ReportId, AccountSid, AccountName,\n          AccountUpn, LogonId, ProcessCommandLine, InitiatingProcessFileName,\n          InitiatingProcessCommandLine, ProcessUniqueId\n| join kind=inner (QuickAssistStarts) on DeviceId, AccountSid, LogonId\n| where Timestamp > QuickAssistTime and Timestamp <= QuickAssistTime + FollowUpWindow\n| summarize arg_max(QuickAssistTime, *) by DeviceId, DeviceName, Timestamp, ReportId\n| project Timestamp, DeviceId, DeviceName, ReportId, AccountSid, AccountName,\n          AccountUpn, LogonId, QuickAssistTime, QuickAssistPath,\n          TimeSinceQuickAssist = Timestamp - QuickAssistTime, ProcessCommandLine,\n          InitiatingProcessFileName, InitiatingProcessCommandLine, ProcessUniqueId\n| order by Timestamp desc\n",
+      "platforms": [
+        "defender-xdr"
+      ],
+      "severity": "medium",
+      "status": "experimental",
+      "summary": "Unit 42 reported that a fake Teams support call led to Quick Assist and the launch of two unsigned MSI packages from Downloads. This hunt pairs a Quick Assist process start with msiexec referencing a Downloads MSI within 10 minutes on the same device, account SID and Windows logon. It requires Defender for Endpoint Windows process creation events with populated command lines, SIDs and logon IDs. Use the results to confirm the support ticket, package origin and installation outcome.",
+      "techniques": [
+        "T1219.002",
+        "T1218.007"
+      ],
+      "title": "Quick Assist followed by MSI from Downloads",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-12-quick-assist-followed-by-msi-from-downloads",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
       "date": "2026-12-01",
       "id": "TH-2026-0007",
       "kql": "// TH-2026-0007 Device-code sign-ins across users from one IP\n// Platform: Microsoft Sentinel, using Microsoft Entra SigninLogs.\n// MITRE ATT&CK: T1528\nlet MinimumUsers = 3;\nSigninLogs\n| where TimeGenerated >= ago(24h)\n| where AuthenticationProtocol =~ \"deviceCode\" and ResultType == \"0\"\n| where isnotempty(AADTenantId) and isnotempty(IPAddress) and isnotempty(UserId)\n| summarize DistinctUsers = dcount(UserId), SignIns = count(),\n    FirstSeen = min(TimeGenerated), LastSeen = max(TimeGenerated),\n    UserNames = make_set_if(UserPrincipalName, isnotempty(UserPrincipalName), 20),\n    AppIds = make_set_if(AppId, isnotempty(AppId), 20),\n    AutonomousSystems = make_set_if(AutonomousSystemNumber, isnotempty(AutonomousSystemNumber), 5)\n    by AADTenantId, IPAddress\n| where DistinctUsers >= MinimumUsers\n| order by DistinctUsers desc, LastSeen desc\n",
