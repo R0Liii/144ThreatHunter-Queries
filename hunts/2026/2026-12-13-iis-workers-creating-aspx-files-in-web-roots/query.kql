@@ -1,0 +1,15 @@
+// TH-2026-0018 IIS workers creating ASPX files in web roots
+// Platform: Microsoft Defender XDR advanced hunting.
+// For Microsoft Sentinel, replace Timestamp with TimeGenerated if the ingested table uses it.
+// MITRE ATT&CK: T1505.003
+let Lookback = 7d;
+DeviceFileEvents
+| where Timestamp >= ago(Lookback)
+| where ActionType == "FileCreated"
+| where InitiatingProcessFileName =~ "w3wp.exe" and FileName endswith ".aspx"
+// Add your site's physical root if it differs from the default.
+| where FolderPath endswith @"\inetpub\wwwroot" or FolderPath contains @"\inetpub\wwwroot\"
+| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,
+          InitiatingProcessAccountDomain, InitiatingProcessAccountName,
+          InitiatingProcessFolderPath, InitiatingProcessCommandLine, InitiatingProcessId
+| order by Timestamp desc

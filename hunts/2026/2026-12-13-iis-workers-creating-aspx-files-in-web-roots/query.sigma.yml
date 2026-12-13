@@ -1,0 +1,26 @@
+title: IIS Worker Creates ASPX File In Default Web Root
+id: 1f1897f7-63b4-4a26-9f41-b8828fd529fd
+status: experimental
+description: Detects ASPX file creation attributed to an IIS worker in the default site root or its subdirectories.
+references:
+  - https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
+  - https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+author: Jose (R0Liii)
+date: 2026-12-13
+tags:
+  - attack.persistence
+  - attack.t1505.003
+logsource:
+  category: file_event
+  product: windows
+detection:
+  worker:
+    Image|endswith: '\w3wp.exe'
+  web_root:
+    TargetFilename|contains: '\inetpub\wwwroot\'
+  aspx:
+    TargetFilename|endswith: '.aspx'
+  condition: worker and web_root and aspx
+falsepositives:
+  - Approved CMS publishing or maintenance through an application interface.
+level: medium

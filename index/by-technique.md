@@ -41,6 +41,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-13 | [TH-2026-0018](../hunts/2026/2026-12-13-iis-workers-creating-aspx-files-in-web-roots) | IIS workers creating ASPX files in web roots | medium |
 | 2026-11-26 | [TH-2026-0001](../hunts/2026/2026-11-26-web-server-spawning-shells) | Web server worker processes spawning shells and recon tools | high |
 
 ## [T1528](https://attack.mitre.org/techniques/T1528/)
