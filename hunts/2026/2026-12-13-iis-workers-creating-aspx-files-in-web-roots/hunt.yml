@@ -1,0 +1,49 @@
+id: TH-2026-0018
+title: IIS workers creating ASPX files in web roots
+date: '2026-12-13'
+author: Jose (R0Liii)
+status: experimental
+severity: medium
+platforms:
+- defender-xdr
+tables:
+- DeviceFileEvents
+attack:
+  tactics:
+  - TA0003
+  techniques:
+  - T1505.003
+threat:
+  name: IIS web shell persistence observed during NemesIIS incidents
+  cves:
+  - CVE-2026-142748
+  actors: []
+summary: Huntress documented ASPX web shells placed under IIS web roots in December 2026 NemesIIS incidents.
+  This hunt looks for ASPX file creation attributed directly to an IIS worker in the default web root
+  or its subdirectories. A match identifies an unexpected file write to investigate. Corroborate it with
+  site logs, deployment records, and endpoint evidence before attributing it to an incident or vulnerability.
+sources:
+- https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
+- https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/
+- https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicefileevents-table
+- https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-false-positives-negatives
+- https://learn.microsoft.com/en-us/iis/get-started/getting-started-with-iis/create-a-web-site
+- https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+- https://attack.mitre.org/techniques/T1505/003/
+false_positives:
+- Legacy CMS or application workflows that generate ASPX pages under the site directory.
+- Approved application maintenance that writes an ASPX file through a site administration interface.
+tuning: Confirm DeviceFileEvents captures file creation and the initiating process on your monitored IIS
+  servers. Add each site's configured physical path to both rules, with directory boundaries. Scope to
+  your IIS inventory and baseline known writers by host, application pool, and deployment window before
+  excluding activity. The KQL selects FileCreated. The Sigma file_event mapping typically uses Sysmon
+  Event ID 11, which can also report overwrites. Both rules are scoped to writes attributed directly to
+  the IIS worker.
+triage:
+- Match the file path and event time to an approved deployment. Use the worker command line and account
+  to identify the application pool and site.
+- Compare the file hash or contents with the approved release artifact using your incident-response tooling.
+  Treat an unexpected file as evidence to preserve.
+- Check IIS or reverse-proxy logs for nearby requests to the site and requests for the new file. Correlate
+  nearby endpoint events and escalate unexplained activity for incident response.
+validated: syntax

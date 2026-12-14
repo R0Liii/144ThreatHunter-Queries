@@ -1,6 +1,26 @@
 {
   "hunts": [
     {
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "date": "2026-12-13",
+      "id": "TH-2026-0018",
+      "kql": "// TH-2026-0018 IIS workers creating ASPX files in web roots\n// Platform: Microsoft Defender XDR advanced hunting.\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated if the ingested table uses it.\n// MITRE ATT&CK: T1505.003\nlet Lookback = 7d;\nDeviceFileEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"FileCreated\"\n| where InitiatingProcessFileName =~ \"w3wp.exe\" and FileName endswith \".aspx\"\n// Add your site's physical root if it differs from the default.\n| where FolderPath endswith @\"\\inetpub\\wwwroot\" or FolderPath contains @\"\\inetpub\\wwwroot\\\"\n| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,\n          InitiatingProcessAccountDomain, InitiatingProcessAccountName,\n          InitiatingProcessFolderPath, InitiatingProcessCommandLine, InitiatingProcessId\n| order by Timestamp desc\n",
+      "platforms": [
+        "defender-xdr"
+      ],
+      "severity": "medium",
+      "status": "experimental",
+      "summary": "Huntress documented ASPX web shells placed under IIS web roots in December 2026 NemesIIS incidents. This hunt looks for ASPX file creation attributed directly to an IIS worker in the default web root or its subdirectories. A match identifies an unexpected file write to investigate. Corroborate it with site logs, deployment records, and endpoint evidence before attributing it to an incident or vulnerability.",
+      "techniques": [
+        "T1505.003"
+      ],
+      "title": "IIS workers creating ASPX files in web roots",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-13-iis-workers-creating-aspx-files-in-web-roots",
+      "validated": "syntax"
+    },
+    {
       "cves": [],
       "date": "2026-12-12",
       "id": "TH-2026-0017",
