@@ -1,0 +1,16 @@
+// TH-2026-0019 SQL Server spawning encoded PowerShell
+// Platform: Microsoft Defender XDR advanced hunting.
+// For Microsoft Sentinel, replace Timestamp with TimeGenerated if the ingested table uses it.
+// MITRE ATT&CK: T1059.001
+let Lookback = 7d;
+DeviceProcessEvents
+| where Timestamp >= ago(Lookback)
+| where ActionType == "ProcessCreated"
+| where FileName in~ ("powershell.exe", "pwsh.exe")
+| where InitiatingProcessFileName =~ "sqlservr.exe"
+| where ProcessCommandLine matches regex @"(?i)(^|[ \\t])-(encodedcommand|enc|e)[ \\t]+"
+| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,
+    FileName, FolderPath, ProcessId, ProcessCommandLine, InitiatingProcessFileName,
+    InitiatingProcessFolderPath, InitiatingProcessCommandLine, InitiatingProcessAccountDomain,
+    InitiatingProcessAccountName, InitiatingProcessId
+| order by Timestamp desc
