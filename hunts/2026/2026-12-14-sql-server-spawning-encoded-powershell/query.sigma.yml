@@ -16,11 +16,11 @@ logsource:
 detection:
     selection_child:
         Image|endswith:
-            - '\\powershell.exe'
-            - '\\pwsh.exe'
-        CommandLine|re|i: '(^|[ \\t])-(encodedcommand|enc|e)[ \\t]+'
+            - '\powershell.exe'
+            - '\pwsh.exe'
+        CommandLine|re|i: '(^|[ \t])-(encodedcommand|enc|e)[ \t]+'
     selection_parent:
-        ParentImage|endswith: '\\sqlservr.exe'
+        ParentImage|endswith: '\sqlservr.exe'
     condition: selection_child and selection_parent
 fields:
     - Computer
