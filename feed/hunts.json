@@ -1,6 +1,25 @@
 {
   "hunts": [
     {
+      "cves": [],
+      "date": "2026-12-14",
+      "id": "TH-2026-0019",
+      "kql": "// TH-2026-0019 SQL Server spawning encoded PowerShell\n// Platform: Microsoft Defender XDR advanced hunting.\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated if the ingested table uses it.\n// MITRE ATT&CK: T1059.001\nlet Lookback = 7d;\nDeviceProcessEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"ProcessCreated\"\n| where FileName in~ (\"powershell.exe\", \"pwsh.exe\")\n| where InitiatingProcessFileName =~ \"sqlservr.exe\"\n| where ProcessCommandLine matches regex @\"(?i)(^|[ \\t])-(encodedcommand|enc|e)[ \\t]+\"\n| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,\n    FileName, FolderPath, ProcessId, ProcessCommandLine, InitiatingProcessFileName,\n    InitiatingProcessFolderPath, InitiatingProcessCommandLine, InitiatingProcessAccountDomain,\n    InitiatingProcessAccountName, InitiatingProcessId\n| order by Timestamp desc\n",
+      "platforms": [
+        "defender-xdr",
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Huntress observed ARTEX-linked activity in which the Microsoft SQL Server process spawned Command Prompt and encoded PowerShell as SYSTEM. This hunt finds the directly observable portion of that behavior: encoded PowerShell launched by sqlservr.exe. Treat a match as an investigation lead; validate SQL Agent jobs, database maintenance, and approved automation before attributing it to malicious activity.",
+      "techniques": [
+        "T1059.001"
+      ],
+      "title": "SQL Server spawning encoded PowerShell",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-14-sql-server-spawning-encoded-powershell",
+      "validated": "syntax"
+    },
+    {
       "cves": [
         "CVE-2026-142748"
       ],
