@@ -1,0 +1,30 @@
+// TH-2026-0017 Quick Assist followed by MSI from Downloads
+// Microsoft Defender XDR (Defender for Endpoint advanced hunting).
+// For Microsoft Sentinel, replace Timestamp with TimeGenerated.
+// MITRE ATT&CK: T1219.002, T1218.007
+let Lookback = 7d;
+let FollowUpWindow = 10m;
+let QuickAssistStarts =
+    DeviceProcessEvents
+    | where Timestamp >= ago(Lookback + FollowUpWindow)
+    | where ActionType == "ProcessCreated" and FileName =~ "QuickAssist.exe"
+    | where isnotempty(DeviceId) and isnotempty(AccountSid) and LogonId > 0
+    | project DeviceId, AccountSid, LogonId, QuickAssistTime = Timestamp,
+              QuickAssistPath = FolderPath;
+DeviceProcessEvents
+| where Timestamp >= ago(Lookback)
+| where ActionType == "ProcessCreated" and FileName =~ "msiexec.exe"
+| where ProcessCommandLine contains @"\Downloads\"
+| where ProcessCommandLine matches regex @'(?i)\\downloads\\[^"\r\n]*?\.msi(?:["\s]|$)'
+| where isnotempty(DeviceId) and isnotempty(AccountSid) and LogonId > 0
+| project Timestamp, DeviceId, DeviceName, ReportId, AccountSid, AccountName,
+          AccountUpn, LogonId, ProcessCommandLine, InitiatingProcessFileName,
+          InitiatingProcessCommandLine, ProcessUniqueId
+| join kind=inner (QuickAssistStarts) on DeviceId, AccountSid, LogonId
+| where Timestamp > QuickAssistTime and Timestamp <= QuickAssistTime + FollowUpWindow
+| summarize arg_max(QuickAssistTime, *) by DeviceId, DeviceName, Timestamp, ReportId
+| project Timestamp, DeviceId, DeviceName, ReportId, AccountSid, AccountName,
+          AccountUpn, LogonId, QuickAssistTime, QuickAssistPath,
+          TimeSinceQuickAssist = Timestamp - QuickAssistTime, ProcessCommandLine,
+          InitiatingProcessFileName, InitiatingProcessCommandLine, ProcessUniqueId
+| order by Timestamp desc
