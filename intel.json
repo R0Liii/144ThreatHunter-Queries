@@ -965,6 +965,20 @@
       "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
       "weight": 1.0
     },
+    "url:https://therecord.media/akira-ransomware-takedown": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/akira-ransomware-takedown",
+      "publishable": true,
+      "published": "2026-12-14T17:09:00+00:00",
+      "ransomware": true,
+      "seen_at": "2026-12-14T21:00:45.307827+00:00",
+      "source": "The Record",
+      "summary": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+      "title": "International law enforcement maneuver takes down Akira ransomware gang",
+      "url": "https://therecord.media/akira-ransomware-takedown",
+      "weight": 1.0
+    },
     "url:https://therecord.media/american-bar-extended-website-outage-ai-attacks": {
       "cves": [],
       "kev": false,
@@ -1343,6 +1357,20 @@
       "url": "https://therecord.media/guadeloupe-ransomware-hospital-cyber",
       "weight": 1.0
     },
+    "url:https://therecord.media/iran-cyberattacks-france-eu": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/iran-cyberattacks-france-eu",
+      "publishable": true,
+      "published": "2026-12-14T14:30:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-14T21:00:45.307829+00:00",
+      "source": "The Record",
+      "summary": "The European Union sanctioned a military cyber unit of Iran\u2019s Islamic Revolutionary Guard Corps and three of its officers over attacks that disrupted refrigeration systems at about 700 French supermarkets.",
+      "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+      "url": "https://therecord.media/iran-cyberattacks-france-eu",
+      "weight": 1.0
+    },
     "url:https://therecord.media/japan-cyberattack-political-party": {
       "cves": [],
       "kev": false,
@@ -1439,6 +1467,20 @@
       "summary": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
       "title": "Defenders warn of \u2018NemesIIS\u2019 as Microsoft breaks another Patch Tuesday record",
       "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
+      "publishable": true,
+      "published": "2026-12-14T14:45:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-14T21:00:45.307828+00:00",
+      "source": "The Record",
+      "summary": "The incident unfolded on Saturday evening when unidentified hackers replaced the university\u2019s homepage with a list of demands, accusing the instructor of using his position to pursue sexual relationships with first-year female students, pressuring them to send intimate photographs and sending them explicit images of himself.",
+      "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+      "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
       "weight": 1.0
     },
     "url:https://therecord.media/munich-re-cyber-insurance-offline": {
@@ -1567,6 +1609,20 @@
       "url": "https://therecord.media/ransomware-doj-indictment-recovery",
       "weight": 1.0
     },
+    "url:https://therecord.media/ransomware-kazu-morocco-arrest": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/ransomware-kazu-morocco-arrest",
+      "publishable": true,
+      "published": "2026-12-14T20:00:00+00:00",
+      "ransomware": true,
+      "seen_at": "2026-12-14T21:00:45.307821+00:00",
+      "source": "The Record",
+      "summary": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group\u2019s operation this weekend.",
+      "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+      "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
+      "weight": 1.0
+    },
     "url:https://therecord.media/ransomware-united-kingdom-ban": {
       "cves": [],
       "kev": false,
@@ -1691,6 +1747,20 @@
       "summary": "Italy's Privacy Guarantor said security provider Sicuritalia broke worker protection laws by automatically detecting their geographic location every two minutes without proper disclosure.",
       "title": "Italian security firm fined for alleged secret tracking of workers\u2019 geolocations",
       "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/social-security-cuts-links-to-state-systems-unemployment": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
+      "publishable": true,
+      "published": "2026-12-14T14:24:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-14T21:00:45.307830+00:00",
+      "source": "The Record",
+      "summary": "The SSA said it was \u201ctemporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination.\u201d",
+      "title": "Social Security Administration cuts links to state systems",
+      "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
       "weight": 1.0
     },
     "url:https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack": {
@@ -2299,6 +2369,20 @@
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+      "publishable": true,
+      "published": "2026-12-14T08:44:29+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-14T21:00:45.137505+00:00",
+      "source": "BleepingComputer",
+      "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/": {
       "cves": [],
       "kev": false,
@@ -2339,6 +2423,34 @@
       "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
       "title": "Microsoft resolves SQL Server issues caused by Windows updates",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "publishable": true,
+      "published": "2026-12-14T11:46:23+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-14T21:00:45.137502+00:00",
+      "source": "BleepingComputer",
+      "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+      "publishable": true,
+      "published": "2026-12-14T12:53:26+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-14T21:00:45.137501+00:00",
+      "source": "BleepingComputer",
+      "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/": {
@@ -2509,6 +2621,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "publishable": true,
+      "published": "2026-12-14T16:36:17+00:00",
+      "ransomware": true,
+      "seen_at": "2026-12-14T21:00:45.137497+00:00",
+      "source": "BleepingComputer",
+      "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than \u20ac3 million in cryptocurrency and fiat currency. [...]",
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/": {
       "cves": [],
       "kev": false,
@@ -2605,6 +2731,20 @@
       "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
       "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
       "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+      "publishable": true,
+      "published": "2026-12-14T15:01:11+00:00",
+      "ransomware": true,
+      "seen_at": "2026-12-14T21:00:45.137499+00:00",
+      "source": "BleepingComputer",
+      "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
+      "title": "Backup is now a security control: Building the 2027 MSP stack",
+      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/": {
@@ -2821,6 +2961,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "publishable": true,
+      "published": "2026-12-14T19:32:22+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-14T21:00:45.137496+00:00",
+      "source": "BleepingComputer",
+      "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/": {
       "cves": [],
       "kev": false,
@@ -2861,6 +3015,20 @@
       "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
       "title": "Czech government shuts down IT systems to contain cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "publishable": true,
+      "published": "2026-12-14T10:40:07+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-14T21:00:45.137503+00:00",
+      "source": "BleepingComputer",
+      "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/": {
@@ -3525,6 +3693,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "publishable": true,
+      "published": "2026-12-14T14:04:56+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-14T21:00:45.137500+00:00",
+      "source": "BleepingComputer",
+      "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/": {
       "cves": [],
       "kev": false,
@@ -3793,6 +3975,20 @@
       "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
       "title": "NRG Energy discloses data breach exposing customer information",
       "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "publishable": true,
+      "published": "2026-12-14T20:59:49+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-14T21:00:45.137491+00:00",
+      "source": "BleepingComputer",
+      "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/": {
@@ -5379,6 +5575,20 @@
       "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
       "weight": 1.8
     },
+    "url:https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+      "publishable": true,
+      "published": "2026-12-14T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-14T21:00:42.203090+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can disrupt business operations, harm economic stability, and reduce organizational resilience. SMEs face increasing cyber threats while navigating resource constraints, limited cybersecurity expertise, and digital dependencies that increase exposure and potential compromise. The statement highlights cybersecurity initiatives, resources, and tools used across G7 partner countries that can help strengthen SME cybersecurity. These include cyber hygiene guidance, cybersecurity maturity assessment tools, certifications, trusted service providers, secure products, insurance and banking incentives, and financial support programs. The statement calls for a collaborative, whole-of-ecosyste",
+      "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises\u2019 Cybersecurity Capabilities",
+      "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+      "weight": 1.8
+    },
     "url:https://www.huntress.com/blog/ad-rms-the-forgery-crosses-the-trust": {
       "cves": [],
       "kev": false,
@@ -5575,6 +5785,20 @@
       "summary": "Learn how defense contractors can navigate the transition from NIST SP 800-171 Revision 2 to Revision 3 with a practical four-step approach for CMMC compliance.",
       "title": "Handling the NIST 800-171 Rev 3 Transition",
       "url": "https://www.huntress.com/blog/handling-the-nist-800-171-rev-3-transition",
+      "weight": 1.4
+    },
+    "url:https://www.huntress.com/blog/hostile-harbor-phishing-kit": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.huntress.com/blog/hostile-harbor-phishing-kit",
+      "publishable": true,
+      "published": "2026-12-14T14:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-14T21:00:44.948876+00:00",
+      "source": "Huntress Blog",
+      "summary": "Huntress is tracking an AiTM phishing kit that relays MFA and enrolls its own authenticator within seconds. See how it works and how to defend against it.",
+      "title": "Hostile Harbor Phishing Kit: Scripted Account Takeover | Huntress",
+      "url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
       "weight": 1.4
     },
     "url:https://www.huntress.com/blog/huntress-blue-team-resilient-si": {
@@ -6003,5 +6227,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-14T03:49:58.562402+00:00"
+  "updated": "2026-12-14T21:00:45.307968+00:00"
 }
