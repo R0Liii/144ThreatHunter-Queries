@@ -5,6 +5,7 @@ import json
 import os
 import re
 import subprocess
+import time
 
 from pipeline import render, validate
 from pipeline.common import ROOT, load_hunt
@@ -70,7 +71,27 @@ def validation_runs(pr: dict) -> list[dict]:
     ]
 
 
-def prepare(pr: dict, base: str, folder: str) -> bool:
+def wait_for_validation(pr: dict) -> bool:
+    for attempt in range(19):
+        checks = [
+            item for item in validation_runs(pr)
+            if item["status"] not in {"waiting", "action_required"}
+            and item["conclusion"] != "action_required"
+        ]
+        completed = [item for item in checks if item["status"] == "completed"]
+        if completed:
+            print(f"Validation of {pr['headRefOid']}: {completed[0]['conclusion']} ({completed[0]['html_url']})")
+            return completed[0]["conclusion"] == "success"
+        if attempt == 0 and not checks:
+            run("gh", "workflow", "run", "validate.yml", "--ref", pr["headRefName"], "--repo", REPO)
+            print(f"Requested checks for {pr['url']} at {pr['headRefOid']}.")
+        if attempt < 18:
+            time.sleep(5)
+    print(f"Validation is still pending for {pr['url']}. The scheduled release check will retry.")
+    return False
+
+
+def prepare(pr: dict, base: str, folder: str) -> str:
     head = pr["headRefOid"]
     branch = pr["headRefName"]
     run("git", "switch", "--detach", head)
@@ -103,16 +124,15 @@ def prepare(pr: dict, base: str, folder: str) -> bool:
         raise RuntimeError("The refreshed feed must preserve all published hunts and add exactly one hunt")
 
     if not stale and not run("git", "status", "--porcelain"):
-        return True
+        return head
     run("git", "add", "--", *sorted(GENERATED), f"{folder}/README.md")
     run("git", "diff", "--cached", "--check")
     run("git", "commit", "-m", f"Render {hunt.meta['id']} for cloud release")
     prepared = run("git", "rev-parse", "HEAD")
     hunt_scope(base, prepared, branch)
     run("git", "push", "origin", f"HEAD:refs/heads/{branch}")
-    run("gh", "workflow", "run", "validate.yml", "--ref", branch, "--repo", REPO)
-    print(f"Rendered {pr['url']} and requested fresh checks for {prepared}.")
-    return False
+    print(f"Rendered {pr['url']} at {prepared}.")
+    return prepared
 
 
 def release(pr: dict) -> bool:
@@ -124,22 +144,12 @@ def release(pr: dict) -> bool:
         return False
     base = run("git", "rev-parse", "origin/main")
     folder = hunt_scope(base, head, branch)
-    checks = validation_runs(pr)
-    actionable = [
-        item for item in checks if item["status"] not in {"waiting", "action_required"}
-        and item["conclusion"] != "action_required"
-    ]
-    completed = [item for item in actionable if item["status"] == "completed"]
-    if not completed:
-        if not actionable:
-            run("gh", "workflow", "run", "validate.yml", "--ref", branch, "--repo", REPO)
-            print(f"Requested checks for {pr['url']} at {head}.")
+    if not wait_for_validation(pr):
         return False
-    if completed[0]["conclusion"] != "success":
-        print(f"Waiting for a successful validation of {pr['url']} at {head}.")
+    prepared = prepare(pr, base, folder)
+    if prepared != head and not wait_for_validation({**pr, "headRefOid": prepared}):
         return False
-    if not prepare(pr, base, folder):
-        return False
+    head = prepared
 
     if pr["isDraft"]:
         run("gh", "pr", "ready", number, "--repo", REPO)
