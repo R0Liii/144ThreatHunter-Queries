@@ -8,7 +8,7 @@ DeviceProcessEvents
 | where ActionType == "ProcessCreated"
 | where FileName in~ ("powershell.exe", "pwsh.exe")
 | where InitiatingProcessFileName =~ "sqlservr.exe"
-| where ProcessCommandLine matches regex @"(?i)(^|[ \\t])-(encodedcommand|enc|e)[ \\t]+"
+| where ProcessCommandLine matches regex @"(?i)(^|[ \t])-(encodedcommand|enc|e)[ \t]+"
 | project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,
     FileName, FolderPath, ProcessId, ProcessCommandLine, InitiatingProcessFileName,
     InitiatingProcessFolderPath, InitiatingProcessCommandLine, InitiatingProcessAccountDomain,
