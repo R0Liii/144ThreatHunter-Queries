@@ -24,7 +24,9 @@ jobs:
       - name: Validate all hunts
         run: python -m pipeline.validate
       - name: Check source links of changed hunts
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && startsWith(github.ref_name, 'hunt/cloud/'))
+        env:
+          BASE_REF: ${{ github.base_ref || 'main' }}
         run: |
-          changed=$(git diff --name-only "origin/${{ github.base_ref }}...HEAD" -- 'hunts/*/*/hunt.yml' | xargs -r -n1 dirname | sort -u)
-          if [ -n "$changed" ]; then python -m pipeline.validate --check-links $changed; else echo "no hunt changes"; fi
+          mapfile -t changed < <(git diff --name-only --diff-filter=AM "origin/$BASE_REF...HEAD" -- 'hunts/*/*/hunt.yml' | sed 's|/hunt.yml$||')
+          if ((${#changed[@]})); then python -m pipeline.validate --check-links "${changed[@]}"; else echo "no hunt changes"; fi

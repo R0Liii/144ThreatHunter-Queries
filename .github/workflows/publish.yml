@@ -1,7 +1,7 @@
 name: Publish merged hunt
 
 # Runs when a hunt lands on main: regenerates READMEs, indexes and the JSON feed
-# (picking up any edits made during review), then shows the LinkedIn draft.
+# (picking up any edits made during review).
 on:
   push:
     branches: [main]
@@ -30,11 +30,3 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add hunts index feed README.md
           git diff --cached --quiet || { git commit -m "chore: regenerate indexes and feed"; git push; }
-      - name: LinkedIn draft
-        run: |
-          ids=$(git diff --name-only HEAD~1 HEAD -- 'hunts/*/*/hunt.yml' | xargs -r grep -h '^id:' | awk '{print $2}')
-          for id in $ids; do
-            f="drafts/linkedin/$id.md"
-            [ -f "$f" ] || continue
-            { echo "## LinkedIn draft for $id"; echo; echo '```text'; cat "$f"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
-          done
