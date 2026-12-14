@@ -720,20 +720,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90817",
       "weight": 2.0
     },
-    "url:https://blog.talosintelligence.com/artex-and-beyond/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://blog.talosintelligence.com/artex-and-beyond/",
-      "publishable": true,
-      "published": "2026-11-13T20:57:13+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:04.946257+00:00",
-      "source": "Cisco Talos",
-      "summary": "AI-enabled penetration testing and red team frameworks can automate and chain reconnaissance, vulnerability testing, and follow-on actions, lowering the skill threshold for attackers and accelerating intrusions when the tools are misused.",
-      "title": "ARTEX and beyond: AI-enabled penetration testing platforms",
-      "url": "https://blog.talosintelligence.com/artex-and-beyond/",
-      "weight": 1.5
-    },
     "url:https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/": {
       "cves": [],
       "kev": false,
@@ -2749,6 +2735,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "publishable": true,
+      "published": "2026-12-13T15:26:13+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-14T03:49:58.500317+00:00",
+      "source": "BleepingComputer",
+      "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/": {
       "cves": [],
       "kev": false,
@@ -4413,23 +4413,6 @@
       "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
       "weight": 1.0
     },
-    "url:https://www.cisa.gov/news-events/alerts/2026/11/13/cisa-adds-two-known-exploited-vulnerabilities-catalog": {
-      "cves": [
-        "CVE-2026-114713",
-        "CVE-2026-123039"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/alerts/2026/11/13/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "publishable": true,
-      "published": "2026-11-13T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495151+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-114713 UnrealIRCd Improper Neutralization of Delimiters Vulnerability CVE-2026-123039 Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, w",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/13/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "weight": 1.8
-    },
     "url:https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog": {
       "cves": [
         "CVE-2026-115731"
@@ -5566,34 +5549,6 @@
       "url": "https://www.huntress.com/blog/eu-data-hosting",
       "weight": 1.4
     },
-    "url:https://www.huntress.com/blog/fake-crypto-exchange-sessions-screenconnect": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/fake-crypto-exchange-sessions-screenconnect",
-      "publishable": true,
-      "published": "2026-11-14T01:50:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.345647+00:00",
-      "source": "Huntress Blog",
-      "summary": "Fake crypto exchange sessions are showing up on ScreenConnect servers and could be bait for technicians. See what Huntress found and what to do.",
-      "title": "Attackers use Crypto Exchange Names to Disguise Unauthorized Sessions on 100+ ScreenConnect Servers",
-      "url": "https://www.huntress.com/blog/fake-crypto-exchange-sessions-screenconnect",
-      "weight": 1.4
-    },
-    "url:https://www.huntress.com/blog/geovision-camera-software-xmrig-cryptominer": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/geovision-camera-software-xmrig-cryptominer",
-      "publishable": true,
-      "published": "2026-11-13T14:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.345648+00:00",
-      "source": "Huntress Blog",
-      "summary": "Attackers abused publicly exposed GeoVision camera software at 13 organizations, tried to disable Defender, and deployed XMRig. Get the IoCs and next steps.",
-      "title": "GeoVision Camera Software Abused to Deploy XMRig Cryptominer",
-      "url": "https://www.huntress.com/blog/geovision-camera-software-xmrig-cryptominer",
-      "weight": 1.4
-    },
     "url:https://www.huntress.com/blog/gta-vi-malware": {
       "cves": [],
       "kev": false,
@@ -5834,20 +5789,6 @@
       "url": "https://www.huntress.com/blog/why-resilience-has-to-come-first",
       "weight": 1.4
     },
-    "url:https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/",
-      "publishable": true,
-      "published": "2026-11-13T21:31:44+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.734777+00:00",
-      "source": "Microsoft Security Blog",
-      "summary": "SCKit abuses ScreenConnect to deploy unauthorized remote access and target technicians. Explore the attack chain, mitigations, and Microsoft Defender XDR hunting. The post SCKit abuses ScreenConnect to deploy remote access and target technician sessions appeared first on Microsoft Security Blog .",
-      "title": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/",
-      "weight": 1.5
-    },
     "url:https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/": {
       "cves": [],
       "kev": false,
@@ -6062,5 +6003,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-13T08:41:26.148461+00:00"
+  "updated": "2026-12-14T03:49:58.562402+00:00"
 }
