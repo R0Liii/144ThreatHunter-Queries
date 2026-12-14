@@ -1,0 +1,58 @@
+id: TH-2026-0017
+title: Quick Assist followed by MSI from Downloads
+date: '2026-12-12'
+author: Jose (R0Liii)
+status: experimental
+severity: medium
+platforms:
+- defender-xdr
+tables:
+- DeviceProcessEvents
+attack:
+  tactics:
+  - TA0011
+  - TA0005
+  techniques:
+  - T1219.002
+  - T1218.007
+threat:
+  name: Fake IT support and Quick Assist misuse
+  cves: []
+  actors: []
+summary: Unit 42 reported that a fake Teams support call led to Quick Assist and the launch of two unsigned
+  MSI packages from Downloads. This hunt pairs a Quick Assist process start with msiexec referencing a
+  Downloads MSI within 10 minutes on the same device, account SID and Windows logon. It requires Defender
+  for Endpoint Windows process creation events with populated command lines, SIDs and logon IDs. Use the
+  results to confirm the support ticket, package origin and installation outcome.
+sources:
+- https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt
+- https://www.microsoft.com/en-us/security/blog/2026/03/16/help-on-the-line-how-a-microsoft-teams-support-call-led-to-compromise/
+- https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table
+- https://attack.mitre.org/techniques/T1219/002/
+- https://attack.mitre.org/techniques/T1218/007/
+- https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+false_positives:
+- An authorized technician assists a user with a vendor installer downloaded for an open support ticket.
+- Desktop engineering staff validate packages manually in a support or packaging lab.
+- A user launches an installer independently while Quick Assist is open or within 10 minutes of closing
+  it.
+tuning: '- Start with the seven-day lookback. Review matched process command lines and corroborate approved
+  activity with ticket records before suppressing it.
+
+  - If routine support dominates, scope exclusions to verified support windows and exact approved package
+  hashes after resolving the MSI from file telemetry. Keep first-time and unknown packages visible.
+
+  - The default filter requires an explicit Downloads path and the same logon. Review missing SIDs, alternate
+  staging folders and installers started under another account separately.
+
+  - For Sigma, map Computer, User, LogonId, Image and CommandLine to collected Windows process creation
+  fields such as Sysmon Event ID 1. Require nonempty group keys and an ordered sliding 10-minute window
+  in the backend.'
+triage:
+- Match the endpoint and event timestamps to a help desk ticket. Confirm with the user who initiated the
+  contact and whether the support request was expected.
+- Use the installer command line and nearby DeviceFileEvents to identify the MSI, its origin and hash.
+  Check the package signature and provenance against the approved software catalog.
+- Pivot on the recorded process IDs and times to inspect follow-on process, registry and network activity.
+  Escalate unexplained activity using the incident response process.
+validated: syntax
