@@ -1,0 +1,34 @@
+title: SQL Server Spawning Encoded PowerShell
+id: 7be9f401-1df1-4f59-83ff-99aa2a81db3f
+status: experimental
+description: Detects encoded PowerShell launched directly by the Microsoft SQL Server process. Review SQL Agent jobs, database maintenance, and approved automation before attributing the activity.
+references:
+    - https://www.huntress.com/blog/detecting-artex-intrusions
+    - https://attack.mitre.org/techniques/T1059/001/
+author: Jose (R0Liii)
+date: 2026-12-14
+tags:
+    - attack.execution
+    - attack.t1059.001
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_child:
+        Image|endswith:
+            - '\\powershell.exe'
+            - '\\pwsh.exe'
+        CommandLine|re|i: '(^|[ \\t])-(encodedcommand|enc|e)[ \\t]+'
+    selection_parent:
+        ParentImage|endswith: '\\sqlservr.exe'
+    condition: selection_child and selection_parent
+fields:
+    - Computer
+    - User
+    - CommandLine
+    - ParentImage
+    - ParentCommandLine
+falsepositives:
+    - Approved SQL Server Agent jobs or database-maintenance workflows that invoke PowerShell through sqlservr.exe.
+    - DBA troubleshooting or application integrations that use encoded PowerShell to pass complex arguments.
+level: high
