@@ -1,0 +1,25 @@
+title: SystemKiller Driver Service Registry Writes
+id: e17ec8e3-fbd6-442f-99f0-ff7098158790
+status: experimental
+description: Detects a registry value-set event pointing the SystemKiller service ImagePath at KSLDriver.sys.
+references:
+    - https://www.security.com/blog-post/emperador-ransomware-pivots-affiliate
+    - https://learn.microsoft.com/en-us/windows-hardware/drivers/install/hklm-system-currentcontrolset-services-registry-tree
+author: Jose (R0Liii)
+date: 2026-12-11
+tags:
+    - attack.persistence
+    - attack.privilege_escalation
+    - attack.t1543.003
+logsource:
+    category: registry_set
+    product: windows
+    definition: Requires a full registry value path and the string data written to the value
+detection:
+    selection:
+        TargetObject|re|i: '^(?:hklm|hkey_local_machine|\\registry\\machine)\\system\\(?:currentcontrolset|controlset[0-9]{3})\\services\\systemkiller\\imagepath$'
+        Details|re|i: '(?:^\s*"?|\\)ksldriver\.sys"?\s*$'
+    condition: selection
+falsepositives:
+    - Authorized testing with the same service and driver pair
+level: high

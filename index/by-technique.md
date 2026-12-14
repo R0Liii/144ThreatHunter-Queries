@@ -49,6 +49,12 @@
 | --- | --- | --- | --- |
 | 2026-12-01 | [TH-2026-0007](../hunts/2026/2026-12-01-device-code-sign-ins-across-users-from-one-ip) | Device-code sign-ins across users from one IP | medium |
 
+## [T1543.003](https://attack.mitre.org/techniques/T1543/003/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-11 | [TH-2026-0016](../hunts/2026/2026-12-11-systemkiller-driver-service-registry-writes) | SystemKiller driver service registry writes | high |
+
 ## [T1564.008](https://attack.mitre.org/techniques/T1564/008/)
 
 | Date | ID | Hunt | Severity |
