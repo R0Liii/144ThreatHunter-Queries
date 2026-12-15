@@ -1,0 +1,49 @@
+{
+  "id": "TH-2026-0020",
+  "title": "Deutz updater writing scripts to Windows Startup",
+  "date": "2026-12-15",
+  "author": "Jose (R0Liii)",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceFileEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0002",
+      "TA0003"
+    ],
+    "techniques": [
+      "T1059.005",
+      "T1547.001"
+    ]
+  },
+  "threat": {
+    "name": "SerDia updater supply-chain attack",
+    "cves": [],
+    "actors": []
+  },
+  "summary": "Microsoft investigated a supply-chain attack in which the legitimate DeutzUpdateTool updater wrote zz9911-named script and launcher components into global Windows Startup locations. This hunt identifies the directly observable file-write behavior. A match is an investigation lead: confirm the affected updater version and release history before attributing activity to the campaign.",
+  "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+    "https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/advanced-hunting-devicefileevents-table",
+    "https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/devicefileevents",
+    "https://attack.mitre.org/techniques/T1547/001/",
+    "https://attack.mitre.org/techniques/T1059/005/"
+  ],
+  "false_positives": [
+    "A verified DeutzUpdateTool release or an approved internal deployment that intentionally writes zz9911-named components into the monitored Startup locations.",
+    "Forensic reproduction or incident-response preservation activity that deliberately restores the reported files."
+  ],
+  "tuning": "Requires Microsoft Defender for Endpoint file creation telemetry. Use the Sentinel variant only where DeviceFileEvents is ingested. Start with a 30-day lookback because the reported scripts can run at a later sign-in. Keep the initiating updater, zz9911 name prefix, and global Startup-path constraints together. Validate the updater path, signer, software-distribution record, and expected release version before allowlisting. The hunt does not find renamed components, indirect writes by another process, or execution without retained file events.",
+  "triage": [
+    "Isolate the affected device according to incident-response policy and preserve the updater, created files, hashes, and the endpoint timeline before making changes.",
+    "Verify the DeutzUpdateTool path, signature, version, and update-source history. Determine whether the device received the affected release or an internal mirror of it.",
+    "Review Startup-folder and Group Policy Startup entries, then correlate script-host, PowerShell, and outbound network activity after the file-write time. Assess credentials and sessions that were accessible on the device."
+  ],
+  "validated": "syntax"
+}

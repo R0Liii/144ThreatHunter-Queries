@@ -2,6 +2,26 @@
   "hunts": [
     {
       "cves": [],
+      "date": "2026-12-15",
+      "id": "TH-2026-0020",
+      "kql": "// TH-2026-0020 Deutz updater writing scripts to Windows Startup\n// Platform: Microsoft Defender XDR advanced hunting.\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated if the ingested table uses it.\n// MITRE ATT&CK: T1059.005, T1547.001\nlet Lookback = 30d;\nDeviceFileEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"FileCreated\"\n| where InitiatingProcessFileName =~ \"DeutzUpdateTool.exe\"\n| where FileName startswith \"zz9911\"\n| where FileName endswith \".vbs\" or FileName endswith \".ps1\" or FileName endswith \".lnk\" or FileName endswith \".exe\"\n| where FolderPath contains @\"\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\"\n    or FolderPath contains @\"\\Windows\\SysWOW64\\GroupPolicy\\Machine\\Scripts\\Startup\"\n| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,\n    InitiatingProcessFileName, InitiatingProcessFolderPath, InitiatingProcessCommandLine,\n    InitiatingProcessAccountDomain, InitiatingProcessAccountName\n| order by Timestamp desc\n",
+      "platforms": [
+        "defender-xdr",
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Microsoft investigated a supply-chain attack in which the legitimate DeutzUpdateTool updater wrote zz9911-named script and launcher components into global Windows Startup locations. This hunt identifies the directly observable file-write behavior. A match is an investigation lead: confirm the affected updater version and release history before attributing activity to the campaign.",
+      "techniques": [
+        "T1059.005",
+        "T1547.001"
+      ],
+      "title": "Deutz updater writing scripts to Windows Startup",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-15-deutz-updater-writing-startup-scripts",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
       "date": "2026-12-14",
       "id": "TH-2026-0019",
       "kql": "// TH-2026-0019 SQL Server spawning encoded PowerShell\n// Platform: Microsoft Defender XDR advanced hunting.\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated if the ingested table uses it.\n// MITRE ATT&CK: T1059.001\nlet Lookback = 7d;\nDeviceProcessEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"ProcessCreated\"\n| where FileName in~ (\"powershell.exe\", \"pwsh.exe\")\n| where InitiatingProcessFileName =~ \"sqlservr.exe\"\n| where ProcessCommandLine matches regex @\"(?i)(^|[ \\t])-(encodedcommand|enc|e)[ \\t]+\"\n| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,\n    FileName, FolderPath, ProcessId, ProcessCommandLine, InitiatingProcessFileName,\n    InitiatingProcessFolderPath, InitiatingProcessCommandLine, InitiatingProcessAccountDomain,\n    InitiatingProcessAccountName, InitiatingProcessId\n| order by Timestamp desc\n",
