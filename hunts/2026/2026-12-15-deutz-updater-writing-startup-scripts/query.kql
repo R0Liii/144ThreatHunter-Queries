@@ -1,0 +1,17 @@
+// TH-2026-0020 Deutz updater writing scripts to Windows Startup
+// Platform: Microsoft Defender XDR advanced hunting.
+// For Microsoft Sentinel, replace Timestamp with TimeGenerated if the ingested table uses it.
+// MITRE ATT&CK: T1059.005, T1547.001
+let Lookback = 30d;
+DeviceFileEvents
+| where Timestamp >= ago(Lookback)
+| where ActionType == "FileCreated"
+| where InitiatingProcessFileName =~ "DeutzUpdateTool.exe"
+| where FileName startswith "zz9911"
+| where FileName endswith ".vbs" or FileName endswith ".ps1" or FileName endswith ".lnk" or FileName endswith ".exe"
+| where FolderPath contains @"\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup"
+    or FolderPath contains @"\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup"
+| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,
+    InitiatingProcessFileName, InitiatingProcessFolderPath, InitiatingProcessCommandLine,
+    InitiatingProcessAccountDomain, InitiatingProcessAccountName
+| order by Timestamp desc
