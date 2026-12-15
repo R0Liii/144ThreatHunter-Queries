@@ -17,13 +17,13 @@ logsource:
     product: windows
 detection:
     selection_updater:
-        Image|endswith: '\\DeutzUpdateTool.exe'
+        Image|endswith: '\DeutzUpdateTool.exe'
     selection_name:
-        TargetFilename|contains: '\\zz9911'
+        TargetFilename|contains: '\zz9911'
     selection_startup:
         TargetFilename|contains:
-            - '\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\'
-            - '\\Windows\\SysWOW64\\GroupPolicy\\Machine\\Scripts\\Startup\\'
+            - '\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup\'
+            - '\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\'
     condition: all of selection_*
 fields:
     - Computer
