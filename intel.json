@@ -176,6 +176,22 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123890",
       "weight": 2.0
     },
+    "kev:CVE-2026-123903": {
+      "cves": [
+        "CVE-2026-123903"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-123903",
+      "publishable": true,
+      "published": "2026-12-15T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:26.545868+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+      "title": "CVE-2026-123903 Broadcom VMware vCenter Server: Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "weight": 2.0
+    },
     "kev:CVE-2026-125160": {
       "cves": [
         "CVE-2026-125160"
@@ -478,6 +494,22 @@
       "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
       "title": "CVE-2026-140097 Vite Vite: Vite Improper Encoding or Escaping of Output Vulnerability",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-142119": {
+      "cves": [
+        "CVE-2026-142119"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-142119",
+      "publishable": true,
+      "published": "2026-12-15T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:26.545856+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+      "title": "CVE-2026-142119 ONLYOFFICE Workspace: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
       "weight": 2.0
     },
     "kev:CVE-2026-142748": {
@@ -1441,6 +1473,20 @@
       "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
       "weight": 1.0
     },
+    "url:https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+      "publishable": true,
+      "published": "2026-12-15T18:26:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:31.155012+00:00",
+      "source": "The Record",
+      "summary": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now \u201coperational and stable.\u201d",
+      "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+      "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+      "weight": 1.0
+    },
     "url:https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool": {
       "cves": [],
       "kev": false,
@@ -1495,6 +1541,20 @@
       "summary": "Munich Re said it detected and managed cyberattacks targeting \u201cseveral group entities\u201d last week, and that it took their systems offline as a precaution. It has initiated a \"controlled restart\" this week.",
       "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
       "url": "https://therecord.media/munich-re-cyber-insurance-offline",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
+      "publishable": true,
+      "published": "2026-12-15T19:31:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:31.155004+00:00",
+      "source": "The Record",
+      "summary": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
+      "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
+      "url": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
       "weight": 1.0
     },
     "url:https://therecord.media/nasem-report-rejects-idea-cyber-force": {
@@ -1593,6 +1653,20 @@
       "summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
       "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
       "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/radnet-radiology-company-reports-cyberattacks": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+      "publishable": true,
+      "published": "2026-12-15T16:11:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:31.155015+00:00",
+      "source": "The Record",
+      "summary": "A report to the SEC by RadNet lists three incidents in October, November and December \u2014 each of which likely exposed patient data.",
+      "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+      "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
       "weight": 1.0
     },
     "url:https://therecord.media/ransomware-doj-indictment-recovery": {
@@ -1903,6 +1977,20 @@
       "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
       "weight": 1.0
     },
+    "url:https://therecord.media/ukraine-sbu-operation-against-scam-centers": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+      "publishable": true,
+      "published": "2026-12-15T14:05:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:31.155017+00:00",
+      "source": "The Record",
+      "summary": "Dozens of people were detained in Ukraine in an operation against two networks of fraudulent scam centers, as part of a wider effort that also includes accusations of corruption against public officials.",
+      "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
+      "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+      "weight": 1.0
+    },
     "url:https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees": {
       "cves": [],
       "kev": false,
@@ -1985,6 +2073,20 @@
       "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Black October and This Moment in Cybersecurity appeared first on Unit 42 .",
       "title": "Black October and This Moment in Cybersecurity",
       "url": "https://unit42.paloaltonetworks.com/black-october/",
+      "weight": 1.5
+    },
+    "url:https://unit42.paloaltonetworks.com/booba-project-extortion/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://unit42.paloaltonetworks.com/booba-project-extortion/",
+      "publishable": true,
+      "published": "2026-12-14T23:00:26+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:30.137728+00:00",
+      "source": "Unit 42",
+      "summary": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .",
+      "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+      "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
       "weight": 1.5
     },
     "url:https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/": {
@@ -2129,6 +2231,20 @@
       "summary": "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 .",
       "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
       "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+      "weight": 1.5
+    },
+    "url:https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+      "publishable": true,
+      "published": "2026-12-15T15:00:08+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:30.137719+00:00",
+      "source": "Unit 42",
+      "summary": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory. The post Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2 appeared first on Unit 42 .",
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
       "weight": 1.5
     },
     "url:https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/": {
@@ -2383,6 +2499,20 @@
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "publishable": true,
+      "published": "2026-12-15T08:47:51+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:31.090987+00:00",
+      "source": "BleepingComputer",
+      "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/": {
       "cves": [],
       "kev": false,
@@ -2437,6 +2567,20 @@
       "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
       "title": "Microsoft says December security updates may fail on some PCs",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "publishable": true,
+      "published": "2026-12-15T09:54:27+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:31.090984+00:00",
+      "source": "BleepingComputer",
+      "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/": {
@@ -2761,6 +2905,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "publishable": true,
+      "published": "2026-12-15T07:29:12+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:31.090989+00:00",
+      "source": "BleepingComputer",
+      "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/": {
       "cves": [],
       "kev": false,
@@ -2873,6 +3031,20 @@
       "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
       "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
       "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "publishable": true,
+      "published": "2026-12-15T15:01:11+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:31.090979+00:00",
+      "source": "BleepingComputer",
+      "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/": {
@@ -3397,6 +3569,22 @@
       "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/": {
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "publishable": true,
+      "published": "2026-12-15T08:55:30+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:31.090986+00:00",
+      "source": "BleepingComputer",
+      "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/": {
       "cves": [
         "CVE-2026-125812"
@@ -3469,6 +3657,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "publishable": true,
+      "published": "2026-12-14T21:56:54+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:31.090991+00:00",
+      "source": "BleepingComputer",
+      "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/": {
       "cves": [],
       "kev": false,
@@ -3537,6 +3739,20 @@
       "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
       "title": "HashiCorp GitHub breach exposes keys used to publish software",
       "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "publishable": true,
+      "published": "2026-12-15T16:18:25+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:31.090966+00:00",
+      "source": "BleepingComputer",
+      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/": {
@@ -4327,6 +4543,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "publishable": true,
+      "published": "2026-12-15T16:00:30+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:31.090976+00:00",
+      "source": "BleepingComputer",
+      "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/": {
       "cves": [],
       "kev": false,
@@ -4537,6 +4767,20 @@
       "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
       "title": "Woolworths discloses data breach affecting up to 14 million Australians",
       "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "publishable": true,
+      "published": "2026-12-15T11:14:19+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:31.090982+00:00",
+      "source": "BleepingComputer",
+      "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/": {
@@ -4925,6 +5169,23 @@
       "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 &nbsp;Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when ",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog": {
+      "cves": [
+        "CVE-2026-123903",
+        "CVE-2026-142119"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306217+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability&nbsp; These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "weight": 1.8
     },
     "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01": {
@@ -5508,6 +5769,322 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
       "weight": 1.8
     },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01": {
+      "cves": [
+        "CVE-2026-140285",
+        "CVE-2026-140286",
+        "CVE-2026-140287",
+        "CVE-2026-140288",
+        "CVE-2026-140296",
+        "CVE-2026-140305",
+        "CVE-2026-140308",
+        "CVE-2026-140309",
+        "CVE-2026-140310",
+        "CVE-2026-140311"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306241+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA Malcolm are affected: Malcolm &lt;=26.09.0 (CVE-2026-140285, CVE-2026-140286, CVE-2026-140287, CVE-2026-140288, CVE-2026-140296, CVE-2026-140305, CVE-2026-140308, CVE-2026-140309, CVE-2026-140310, CVE-2026-140311) CVSS Vendor Equipment v3 8.7 CISA Malcolm 9 Vulnerabilities Use of Hard-coded Credentials, Missing Authentication for Critical Function, Improper Link Resolution Before File Access ('Link Following'), Improper Certificate Validation, Synchronous Access of Remote Resource without Timeout, Incorrect Permission Assignment for Critical Resource, Insufficiently Protected Credentials, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'), Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') Background Critical ",
+      "title": "CISA Malcolm",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02": {
+      "cves": [
+        "CVE-2026-128787"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306242+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete protected the protected control programs information. The following versions of Mitsubishi Electric GX Works3 are affected: Mitsubishi Electric GX Works3 vers:all/* (CVE-2026-128787) CVSS Vendor Equipment v3 8.8 Mitsubishi Electric Mitsubishi Electric GX Works3 1 Vulnerability Authentication Bypass Using an Alternate Path or Channel Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Japan Vulnerabilities CVE-2026-128787 Authentication Bypass Using an Alternate Path or Channel (CWE-288) vulnerability in GX Works3 allows a local attacker to bypass Block Password",
+      "title": "Mitsubishi Electric GX Works3",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03": {
+      "cves": [
+        "CVE-2026-111497"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306224+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation of this vulnerability could allow an unauthenticated attacker to cause a denial of service, disclose sensitive information, or potentially execute arbitrary code. This could result in disruption of normal system operations, reduced product availability, or compromise of affected systems. Schneider Electric has identified potentially affected products and is providing remediation and mitigation guidance to help customers reduce their exposure. The following versions of Schneider Electric Google Brotli Decoder are affected: CIPOptimize vers:intdot/25.1|26.1 (CVE-2026-111497) Easy Modicon M310 vers:all/* (CVE-2026-111497)",
+      "title": "Schneider Electric Google Brotli Decoder",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04": {
+      "cves": [
+        "CVE-2026-127148"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306221+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system operations and compromise of the affected systems. Schneider Electric has identified potentially affected products and is providing remediation and mitigation guidance to help customers reduce their exposure. The following versions of Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System are affected: Modicon M241 vers:all/* (CVE-2026-127148) Modicon M251 vers:all/* (CVE-2026-127148) Modicon M262 vers:all/* (CVE-2026-127148) Modicon M660 vers:all/* (CVE-2026-127148) PacDrive 3 LMC Eco/Pro/Pro2 vers:all/* (CVE-2026-127148) EcoStruxure Microgrid Operations - Medium (EMO-M) System vers:all/* (CVE-",
+      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05": {
+      "cves": [
+        "CVE-2026-132613"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306213+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive data, which could result in unauthorized access to or modification of application data. The following versions of Schneider Electric PowerLogic Engineering Suite are affected: PowerLogic Engineering Suite (PLES) vers:intdot/&lt;2.36.3, 2.36.3 (CVE-2026-132613) CVSS Vendor Equipment v3 7.3 Schneider Electric PowerLogic Engineering Suite (PLES) 1 Vulnerability Insufficiently Protected Credentials Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: France Vulnerabilities CVE-2026-132613 A CWE-5",
+      "title": "Schneider Electric PowerLogic Engineering Suite",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06": {
+      "cves": [
+        "CVE-2026-101194",
+        "CVE-2026-101199"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306230+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Building X Access for Android/iOS are affected: Building X Access for Android vers:intdot/&lt;2.3.2 (CVE-2026-101194, CVE-2026-101199) Building X Access for iOS vers:intdot/&lt;2.3.2 (CVE-2026-101194, CVE-2026-101199) CVSS Vendor Equipment v3 6.5 Siemens Building X Access for Android 2 Vulnerabilities Reusing a Nonce, Key Pair in Encryption, Insertion of Sensitive Information into Log File Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-101194 Th",
+      "title": "Siemens Building X Access for Android/iOS",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07": {
+      "cves": [
+        "CVE-2026-2648",
+        "CVE-2026-4455",
+        "CVE-2026-6305",
+        "CVE-2026-6306",
+        "CVE-2026-6361"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306208+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and recommends to update to the latest version. The following versions of Siemens COMOS are affected: COMOS vers:intdot/&lt;10.6.2 (CVE-2026-2648, CVE-2026-4455, CVE-2026-6305, CVE-2026-6306, CVE-2026-6361) CVSS Vendor Equipment v3 8.8 Siemens COMOS 1 Vulnerability Heap-based Buffer Overflow Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-2648 Heap buffer overflow in PDFium in Google Chrome prior to 145.0.7632.109 allowed a remote attacker to perform an out of bounds memory write via a crafted PDF file. (Chromium security severity: High) Read More 1 Affec",
+      "title": "Siemens COMOS",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08": {
+      "cves": [
+        "CVE-2026-103861",
+        "CVE-2026-103862",
+        "CVE-2026-33859",
+        "CVE-2026-33860",
+        "CVE-2026-33861"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306197+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion are affected: Polarion V2506 vers:intdot/&lt;2506.2610, vers:intdot/&lt;2506.2512 (CVE-2026-33860, CVE-2026-103861, CVE-2026-103862, CVE-2026-33859, CVE-2026-33861) CVSS Vendor Equipment v3 8.8 Siemens Polarion V2506 4 Vulnerabilities Allocation of Resources Without Limits or Throttling, Server-Side Request Forgery (SSRF), Exposure of Sensitive Information Through Data Queries, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-33859 Affected application is vu",
+      "title": "Siemens Polarion",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09": {
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306236+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code. The following versions of Siemens Private Mendix Platform are affected: Private Mendix Platform V1.24 vers:intdot/&lt;2.8.2 (CVE-2026-114938) Private Mendix Platform V2.8.0 vers:intdot/&lt;2.8.2 (CVE-2026-114938) Private Mendix Platform V2.8.1 vers:intdot/&lt;2.8.2 (CVE-2026-114938) CVSS Vendor Equipment v3 8.1 Siemens Private Mendix Platform V1.24 1 Vulnerability Heap-based Buffer Overflow Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-202",
+      "title": "Siemens Private Mendix Platform",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10": {
+      "cves": [
+        "CVE-2026-101197",
+        "CVE-2026-101198"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306225+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware \u2264 V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SCALANCE LPE9403 and LPE9423 are affected: SCALANCE LPE9403 (6GK5998-3GS00-2AC2) vers:all/* (CVE-2026-101197, CVE-2026-101198) SCALANCE LPE9423 (6GK5998-3GS10-2AC2) vers:all/* (CVE-2026-101197, CVE-2026-101198) CVSS Vendor Equipment v3 7.1 Siemens SCALANCE LPE9403 (6GK5998-3GS00-2AC2) 2 Vulnerabilities Out-of-bounds Write, Integer Underflow (Wrap or Wraparound) Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-101197 The affected application is vulnerable to an out-of-bounds write due to insufficient validation of input",
+      "title": "Siemens SCALANCE LPE9403 and LPE9423",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11": {
+      "cves": [
+        "CVE-2026-98432"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306215+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel\u2019s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SENTRON 7KT PAC1261 Data Manager are affected: SENTRON 7KT PAC1261 Data Manager vers:all/* (CVE-2026-98432) CVSS Vendor Equipment v3 9.8 Siemens SENTRON 7KT PAC1261 Data Manager 1 Vulnerability Use After Free Background Critical Infrastructure Sectors: Energy, Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-98432 In the Linux kernel, the following vulnerability has been resolved: ipv4: free inet_opt and ireq_opt after an RCU grace period tcp_v4_syn_recv_sock() transf",
+      "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12": {
+      "cves": [
+        "CVE-2026-121879"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306239+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affected: SICAM FCM Configurator vers:all/* (CVE-2026-121879) CVSS Vendor Equipment v3 9.8 Siemens SICAM FCM Configurator 1 Vulnerability Relative Path Traversal Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-121879 Directory Path Traversal that allows an attacker to overwrite local files, which subsequently can lead to arbitrary code execution. Read More 1 Affected Product SICAM FCM Configurator Product Status: known_affected Remediations None available Currently no fix is available Additional Metrics Relevant ",
+      "title": "Siemens SICAM FCM Configurator",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13": {
+      "cves": [
+        "CVE-2026-133110",
+        "CVE-2026-135681",
+        "CVE-2026-136204"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306219+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7 PLCs Web Server are affected: SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0) vers:all/* (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204) SIMATIC Drive Controller CPU 1507D TF (6ES7615-7DF10-0AB0) vers:all/* (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ00-0AB0) vers:",
+      "title": "Siemens SIMATIC S7 PLCs Web Server",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14": {
+      "cves": [
+        "CVE-2026-64978",
+        "CVE-2026-64979"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306234+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the web server is accessed directly without an intermediate HTTP proxy are not affected. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7 PLCs Web Server are affected: SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC Drive Controller CPU 1507D TF (6ES7615-7DF10-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-649",
+      "title": "Siemens SIMATIC S7 PLCs Web Server",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15": {
+      "cves": [
+        "CVE-2026-136161",
+        "CVE-2026-136162"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306237+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7-1500 are affected: SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162) SIMATIC Drive Controller CPU 1507D TF (6ES7615-7DF10-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ00-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ01-0AB0) vers:all/* (CVE-2026-",
+      "title": "Siemens SIMATIC S7-1500",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16": {
+      "cves": [
+        "CVE-2026-121004",
+        "CVE-2026-121005"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306228+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Tecnomatix Plant Simulation are affected: Tecnomatix Plant Simulation V2504 vers:intdot/&lt;2504.0021 (CVE-2026-121004, CVE-2026-121005) Tecnomatix Plant Simulation V2606 vers:intdot/&lt;2606.0008 (CVE-2026-121004, CVE-2026-121005) CVSS Vendor Equipment v3 7.8 Siemens Tecnomatix Plant Simulation V2504 2 Vulnerabilities Integer Overflow or Wraparound, Signed to Unsigned Conversion Error Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities",
+      "title": "Siemens Tecnomatix Plant Simulation",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17": {
+      "cves": [
+        "CVE-2026-81572",
+        "CVE-2026-81573",
+        "CVE-2026-81574",
+        "CVE-2026-81575",
+        "CVE-2026-81576"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306211+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V6.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V7.0 vers:intdot/&lt;7.0.1 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC WinCC OA V3.19 vers:intdot/&lt;3.19.27 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC WinCC OA V3.20 vers:intdot/&lt;3.20.17.1 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, ",
+      "title": "Siemens WIBU CodeMeter Runtime",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18": {
+      "cves": [
+        "CVE-2026-137897"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306227+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. The following versions of Siemens debsbom are affected: debsbom vers:intdot/&lt;0.11.0 (CVE-2026-137897) CVSS Vendor Equipment v3 3.1 Siemens debsbom 1 Vulnerability Improper Validation of Integrity Check Value Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-137897 Affected versions of debsbom do not properly verify the integrity of downloaded source files. This could allow an attacker who can manipulate downloaded file contents to cause debsbom to save modified source files and incorrectly report t",
+      "title": "Siemens debsbom",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+      "weight": 1.8
+    },
     "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01": {
       "cves": [
         "CVE-2026-128050",
@@ -5559,6 +6136,22 @@
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: TE7 Max &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826) TE5 &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826) TE7 &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826) CVSS Vendor Equipment v3 7.5 Mindray TE7 Max 3 Vulnerabilities Download of Code Without Integrity Check, Cleartext Transmission of Sensitive Information, Use of Hard-coded Credentials Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities Expand All + CVE-2026-130825 The Mindray TE5, TE7, and TE7 Max includes a legacy insecure update mec",
       "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01": {
+      "cves": [
+        "CVE-2026-146700"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+      "publishable": true,
+      "published": "2026-12-15T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.306232+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3 5.3 Advance Care IP Nurse Call System (web management interface) 1 Vulnerability Missing Authorization Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Australia, New Zealand, Singapore, and Canada Company Headquarters Location: Australia Vulnerabilities CVE-2026-146700 The Advance Care IP Nurse Call System web management interface contains a missing authorization vulnerability. Certain configuration functions do not enforce authentication, which could allow an unauthenticated remote attacker to modify device settings, including the system time. Read More 1 Affected Product Advance Care IP Nurse Call System (web management i",
+      "title": "Advance Care IP Nurse Call System",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
       "weight": 1.8
     },
     "url:https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide": {
@@ -5615,6 +6208,20 @@
       "summary": "Explore Huntress CTF 2026, where competitors tackled real-world cybersecurity challenges and tested how AI can support human-led problem-solving.",
       "title": "The AI Arena: Huntress CTF 2026 Retro",
       "url": "https://www.huntress.com/blog/ai-arena-huntress-ctf-2026-retro",
+      "weight": 1.4
+    },
+    "url:https://www.huntress.com/blog/aurora-ransomware": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.huntress.com/blog/aurora-ransomware",
+      "publishable": true,
+      "published": "2026-12-14T15:00:00+00:00",
+      "ransomware": true,
+      "seen_at": "2026-12-15T19:37:30.984577+00:00",
+      "source": "Huntress Blog",
+      "summary": "Huntress traces an Aurora ransomware attack from VPN access to encrypted network shares and explains what defenders can do to reduce their risk.",
+      "title": "Aurora Ransomware: From VPN Access to Encryption",
+      "url": "https://www.huntress.com/blog/aurora-ransomware",
       "weight": 1.4
     },
     "url:https://www.huntress.com/blog/clickfix-incident-response": {
@@ -5743,6 +6350,20 @@
       "summary": "Drupal admin login led to a fake module, a webshell, and a Microsoft 365 AiTM phishing page on the victim's own site. See the chain and how to stop it.",
       "title": "Drupal Webshell Attack Builds a Microsoft 365 Phishing Page",
       "url": "https://www.huntress.com/blog/drupal-webshell-attack",
+      "weight": 1.4
+    },
+    "url:https://www.huntress.com/blog/endpoint-security-in-a-macos-world": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.huntress.com/blog/endpoint-security-in-a-macos-world",
+      "publishable": true,
+      "published": "2026-12-14T17:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:30.984574+00:00",
+      "source": "Huntress Blog",
+      "summary": "Learn about Mac Endpoint Security from Gatekeeper and XProtect to Apple\u2019s Endpoint Security API, how it works, and what business Macs need beyond built-in defenses.",
+      "title": "Mac Endpoint Security: How It Works & Its Limits",
+      "url": "https://www.huntress.com/blog/endpoint-security-in-a-macos-world",
       "weight": 1.4
     },
     "url:https://www.huntress.com/blog/eu-data-hosting": {
@@ -5941,6 +6562,20 @@
       "summary": "Shadow AI is putting your clients' data at risk. Learn how MSPs can start the AI governance conversation and become the guardrail clients need.",
       "title": "Shadow AI: How MSPs Lead the AI Security Conversation",
       "url": "https://www.huntress.com/blog/shadow-ai-msp-security-conversation",
+      "weight": 1.4
+    },
+    "url:https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion",
+      "publishable": true,
+      "published": "2026-12-15T14:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:30.984562+00:00",
+      "source": "Huntress Blog",
+      "summary": "A fake Cloudflare check led to a signed-binary sideload, SYSTEM in under two hours, and stolen registry hives. Here is how the Huntress SOC contained it.",
+      "title": "A TerminalFix Lure to Hands-on-Keyboard Intrusion",
+      "url": "https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion",
       "weight": 1.4
     },
     "url:https://www.huntress.com/blog/three-attacks-zero-exploits-microsoft-365": {
@@ -6225,7 +6860,21 @@
       "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard\u2019s .NET arsenal",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
       "weight": 1.5
+    },
+    "url:https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "publishable": true,
+      "published": "2026-12-14T18:45:07+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-15T19:37:28.613466+00:00",
+      "source": "Microsoft Security Blog",
+      "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .",
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "weight": 1.5
     }
   },
-  "updated": "2026-12-14T21:00:45.307968+00:00"
+  "updated": "2026-12-15T19:37:31.155231+00:00"
 }
