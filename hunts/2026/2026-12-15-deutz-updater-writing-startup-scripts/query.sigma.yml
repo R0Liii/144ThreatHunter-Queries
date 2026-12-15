@@ -1,0 +1,37 @@
+title: Deutz Updater Writing zz9911 Components to Windows Startup
+id: 08dfcf61-fc5c-4b14-9928-c2996b34f0f0
+status: experimental
+description: Detects the DeutzUpdateTool updater creating zz9911-named components in reported global Windows Startup locations. Review the updater version, release history, and deployment record before attributing the activity.
+references:
+    - https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/
+    - https://attack.mitre.org/techniques/T1547/001/
+author: Jose (R0Liii)
+date: 2026-12-15
+tags:
+    - attack.execution
+    - attack.persistence
+    - attack.t1059.005
+    - attack.t1547.001
+logsource:
+    category: file_event
+    product: windows
+detection:
+    selection_updater:
+        Image|endswith: '\\DeutzUpdateTool.exe'
+    selection_name:
+        TargetFilename|contains: '\\zz9911'
+    selection_startup:
+        TargetFilename|contains:
+            - '\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\'
+            - '\\Windows\\SysWOW64\\GroupPolicy\\Machine\\Scripts\\Startup\\'
+    condition: all of selection_*
+fields:
+    - Computer
+    - User
+    - Image
+    - TargetFilename
+    - Hashes
+falsepositives:
+    - A verified DeutzUpdateTool release or approved deployment that intentionally writes the reported component names into these startup locations.
+    - Forensic reproduction or incident-response preservation that deliberately restores the reported files.
+level: high
