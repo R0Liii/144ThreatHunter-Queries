@@ -38,6 +38,18 @@
 | --- | --- | --- | --- |
 | 2026-11-28 | [TH-2026-0004](../hunts/2026/2026-11-28-entra-service-principal-sign-ins-from-new-ips) | Entra service principal sign-ins from new IPs | medium |
 
+## [T1098](https://attack.mitre.org/techniques/T1098/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-16 | [TH-2026-0021](../hunts/2026/2026-12-16-vcenter-sso-directory-entry-creation) | vCenter SSO directory entries created by vmdird | high |
+
+## [T1136.003](https://attack.mitre.org/techniques/T1136/003/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-16 | [TH-2026-0021](../hunts/2026/2026-12-16-vcenter-sso-directory-entry-creation) | vCenter SSO directory entries created by vmdird | high |
+
 ## [T1218.007](https://attack.mitre.org/techniques/T1218/007/)
 
 | Date | ID | Hunt | Severity |
