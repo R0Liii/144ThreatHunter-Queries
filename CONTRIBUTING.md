@@ -1,19 +1,18 @@
 # How this repo works
 
-## Daily flow
+## Automated hunt publishing
 
-1. **Collect** (`collect.yml`, GitHub Actions, every 4 hours): polls the feeds in
-   `pipeline/feeds.yml` and stores new items on the `intel` branch. Free, no AI.
-2. **Draft** (a Claude scheduled task on Jose's Claude plan, about 4:45 AM Eastern): a Claude
-   session follows [PLAYBOOK.md](PLAYBOOK.md): lists candidates with `pipeline.triage`, picks
-   one, researches it, writes the hunt and LinkedIn draft with `pipeline.new_hunt`, and opens a
-   pull request labelled `daily-hunt`. No API key is needed.
-3. **Review** (Jose): read the PR, run the query in a real tenant if possible, edit, merge.
-   `housekeeping.yml` closes drafts nobody merged within 3 days.
-4. **Publish** (`publish.yml`, on merge): regenerates READMEs, indexes and `feed/hunts.json`,
-   and shows the LinkedIn draft in the run summary. Posting to LinkedIn is manual.
-
-`validate.yml` checks every PR. All GitHub Actions here are free on public repos.
+1. Dot checks live sources every two hours. The supplementary `intel` branch is populated
+   separately by `collect.yml`. Check current reporting even if that branch has not changed.
+2. Each new qualifying observation gets its own branch and draft against `main`. Use
+   `hunt/cloud/YYYY-MM-DD-NNNN` with the Eastern date and the four-digit hunt number.
+   The `daily-hunt` label identifies the queue. Several entries per day are allowed.
+3. GitHub validates the draft and its source links. The trusted release job accepts only
+   eligible, same-repository owner drafts and regenerates the public files. It verifies the
+   prepared revision, checks for holds, and merges each qualifying change separately.
+4. `publish.yml` updates the public feed. No social post is part of this process.
+   To stop a pending release, apply `hold` or `do-not-merge`. The existing housekeeping
+   job closes stale drafts.
 
 ## Local commands
 

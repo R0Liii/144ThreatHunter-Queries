@@ -1,6 +1,6 @@
 # 144ThreatHunter Queries
 
-A new threat hunting query, most days, for the threats that are being exploited right now.
+Defensive threat hunting queries based on public reporting and vendor research.
 
 Each hunt is written for **Microsoft Defender XDR advanced hunting and Microsoft Sentinel (KQL)**, with a
 portable **Sigma** rule where it makes sense. Every hunt includes its MITRE ATT&CK mapping, the sources
@@ -49,10 +49,11 @@ Each hunt has a `validated` level:
 
 ## How hunts are made
 
-Research agents watch CISA's Known Exploited Vulnerabilities catalog and advisories, new CVEs, vendor
-threat research and security news. Each morning they pick the threat most worth hunting and draft a
-query, which arrives here as a pull request. **Every hunt is reviewed and edited by a human before it is
-merged.** Nothing publishes automatically.
+Every two hours, Dot checks current reporting and vendor advisories for useful defensive
+observations. Each distinct hunt goes through a separate pull request. GitHub Actions checks
+sources, validates the query syntax and publishes qualifying hunts to the website feed.
+Several hunts can appear on the same day. If the evidence is insufficient, the check skips
+publication. Automatically published hunts are marked experimental and have syntax checks only.
 
 The pipeline lives in [`pipeline/`](pipeline/); see [CONTRIBUTING.md](CONTRIBUTING.md) and [PLAYBOOK.md](PLAYBOOK.md).
 

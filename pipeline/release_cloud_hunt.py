@@ -1,4 +1,4 @@
-"""Publish one eligible hosted ThreatHunter draft from a trusted runner checkout."""
+"""Publish eligible hosted ThreatHunter drafts serially from a trusted runner checkout."""
 from __future__ import annotations
 
 import json
@@ -12,7 +12,8 @@ from pipeline.common import ROOT, load_hunt
 
 REPO = "R0Liii/144ThreatHunter-Queries"
 OWNER = "R0Liii"
-BRANCH = re.compile(r"hunt/cloud/(\d{4}-\d{2}-\d{2})")
+# One branch per hunt. Date-only branches are still eligible for outstanding drafts.
+BRANCH = re.compile(r"hunt/cloud/(\d{4}-\d{2}-\d{2})(?:-([0-9]{4}))?")
 GENERATED = {"README.md", "feed/hunts.json", "index/by-platform.md", "index/by-technique.md"}
 HUNT_FILES = {"hunt.yml", "query.kql", "query.sigma.yml", "README.md"}
 FIELDS = "number,author,baseRefName,headRefName,headRefOid,isCrossRepository,isDraft,labels,reviewDecision,state,url"
@@ -34,6 +35,14 @@ def eligible(pr: dict) -> bool:
         and BRANCH.fullmatch(pr["headRefName"]) is not None and "daily-hunt" in labels
         and not labels & {"hold", "do-not-merge"} and pr["reviewDecision"] != "CHANGES_REQUESTED"
     )
+
+
+def check_identity(branch: str, meta: dict) -> None:
+    match = BRANCH.fullmatch(branch)
+    if not match or str(meta["date"]) != match[1]:
+        raise RuntimeError("Cloud branch and hunt date must match")
+    if match[2] and meta["id"] != f"TH-{match[1][:4]}-{match[2]}":
+        raise RuntimeError("Cloud branch and hunt ID must match")
 
 
 def hunt_scope(base: str, head: str, branch: str) -> str:
@@ -106,6 +115,7 @@ def prepare(pr: dict, base: str, folder: str) -> str:
             run("git", "add", "--", *conflicts)
 
     hunt = load_hunt(ROOT / folder)
+    check_identity(branch, hunt.meta)
     if (hunt.meta["status"], hunt.meta["validated"]) != ("experimental", "syntax"):
         raise RuntimeError("Cloud hunts require experimental status and syntax-only validation")
     code = validate._strip_kql(hunt.kql)
@@ -181,8 +191,9 @@ def main() -> None:
     failure = None
     for pr in queue:
         try:
-            if release(pr):
-                break
+            # Each release fetches main again and validates its own exact revision.
+            # A same-day queue can contain several independent hunts.
+            release(pr)
         except (RuntimeError, subprocess.CalledProcessError) as exc:
             print(f"Release of {pr['url']} failed: {exc}")
             failure = exc
