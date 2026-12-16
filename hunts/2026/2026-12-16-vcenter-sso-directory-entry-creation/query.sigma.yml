@@ -1,0 +1,35 @@
+title: vCenter SSO Directory Entry Creation by vmdird
+id: d61c971a-4d35-45c9-82f5-fbb0aedc01dc
+status: experimental
+description: Detects vCenter Directory Service log entries that add SSO user-directory or Administrators-group objects. Validate approved provisioning and change records before treating a result as suspicious.
+references:
+    - https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123903
+    - https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626
+    - https://cipherssecurity.com/vcenter-cve-2026-123903/
+author: Jose (R0Liii)
+date: 2026-12-16
+tags:
+    - attack.persistence
+    - attack.t1098
+    - attack.t1136.003
+logsource:
+    product: vmware
+    service: vmdird
+detection:
+    selection_process:
+        ProcessName: vmdird
+    selection_add:
+        Message|contains: 'Add Entry'
+    selection_directory:
+        Message|contains:
+            - 'cn=Users'
+            - 'cn=Administrators'
+    condition: all of selection_*
+fields:
+    - Computer
+    - ProcessName
+    - Message
+falsepositives:
+    - Approved vCenter SSO user provisioning, service-account onboarding, or administrator-group changes.
+    - Identity synchronization, migration, or recovery procedures that write directory entries through vmdird.
+level: high
