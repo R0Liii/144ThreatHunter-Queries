@@ -1,0 +1,31 @@
+title: IIS Worker Starting MSBuild
+id: 4d084a7c-eed1-4a1c-9e64-d4f908f4a26b
+status: experimental
+description: Detects MSBuild started directly by an IIS worker process. Unit 42 observed this relationship during exploitation of CVE-2026-142748. Validate approved web-application build or deployment workflows before treating a match as suspicious.
+references:
+    - https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
+    - https://attack.mitre.org/techniques/T1127/
+author: Jose (R0Liii)
+date: 2026-12-16
+tags:
+    - attack.execution
+    - attack.t1127
+logsource:
+    product: windows
+    category: process_creation
+detection:
+    selection_parent:
+        ParentImage|endswith: '\\w3wp.exe'
+    selection_child:
+        Image|endswith: '\\MSBuild.exe'
+    condition: all of selection_*
+fields:
+    - Computer
+    - Image
+    - CommandLine
+    - ParentImage
+    - ParentCommandLine
+falsepositives:
+    - Approved web-application build, deployment, or troubleshooting workflows that start MSBuild from IIS.
+    - Custom applications that compile project artifacts through an IIS worker process.
+level: high

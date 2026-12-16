@@ -4,6 +4,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-16 | [TH-2026-0022](../hunts/2026/2026-12-16-iis-worker-starting-msbuild) | IIS worker starting MSBuild | high |
 | 2026-12-15 | [TH-2026-0020](../hunts/2026/2026-12-15-deutz-updater-writing-startup-scripts) | Deutz updater writing scripts to Windows Startup | high |
 | 2026-12-14 | [TH-2026-0019](../hunts/2026/2026-12-14-sql-server-spawning-encoded-powershell) | SQL Server spawning encoded PowerShell | high |
 | 2026-12-13 | [TH-2026-0018](../hunts/2026/2026-12-13-iis-workers-creating-aspx-files-in-web-roots) | IIS workers creating ASPX files in web roots | medium |
@@ -17,6 +18,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-16 | [TH-2026-0022](../hunts/2026/2026-12-16-iis-worker-starting-msbuild) | IIS worker starting MSBuild | high |
 | 2026-12-16 | [TH-2026-0021](../hunts/2026/2026-12-16-vcenter-sso-directory-entry-creation) | vCenter SSO directory entries created by vmdird | high |
 | 2026-12-15 | [TH-2026-0020](../hunts/2026/2026-12-15-deutz-updater-writing-startup-scripts) | Deutz updater writing scripts to Windows Startup | high |
 | 2026-12-14 | [TH-2026-0019](../hunts/2026/2026-12-14-sql-server-spawning-encoded-powershell) | SQL Server spawning encoded PowerShell | high |
