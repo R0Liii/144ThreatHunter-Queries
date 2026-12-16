@@ -29,12 +29,11 @@
   },
   "summary": "CISA added CVE-2026-123903 to the Known Exploited Vulnerabilities catalog after evidence of active exploitation. The vCenter Directory Service issue can enable unauthorized privileged directory operations, including administrator account creation. This hunt surfaces vmdird directory-entry writes for review against approved SSO user and administrator-group changes.",
   "sources": [
-    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123903",
+    "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
     "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626",
     "https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/syslog",
     "https://attack.mitre.org/techniques/T1136/003/",
-    "https://attack.mitre.org/techniques/T1098/",
-    "https://cipherssecurity.com/vcenter-cve-2026-123903/"
+    "https://attack.mitre.org/techniques/T1098/"
   ],
   "false_positives": [
     "Approved vCenter SSO user provisioning, service-account onboarding, or administrator-group changes.",
