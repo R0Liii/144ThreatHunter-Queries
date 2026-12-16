@@ -44,6 +44,12 @@
 | --- | --- | --- | --- |
 | 2026-12-16 | [TH-2026-0021](../hunts/2026/2026-12-16-vcenter-sso-directory-entry-creation) | vCenter SSO directory entries created by vmdird | high |
 
+## [T1127](https://attack.mitre.org/techniques/T1127/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-16 | [TH-2026-0022](../hunts/2026/2026-12-16-iis-worker-starting-msbuild) | IIS worker starting MSBuild | high |
+
 ## [T1136.003](https://attack.mitre.org/techniques/T1136/003/)
 
 | Date | ID | Hunt | Severity |
