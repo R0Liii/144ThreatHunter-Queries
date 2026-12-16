@@ -15,6 +15,7 @@ Browse the [144 Threat Hunting library](https://144company.com/threat-hunting) f
 <!-- latest-hunts:start -->
 | Date | ID | Hunt | ATT&CK | Severity |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | [TH-2026-0021](hunts/2026/2026-12-16-vcenter-sso-directory-entry-creation) | vCenter SSO directory entries created by vmdird | T1098, T1136.003 | high |
 | 2026-12-15 | [TH-2026-0020](hunts/2026/2026-12-15-deutz-updater-writing-startup-scripts) | Deutz updater writing scripts to Windows Startup | T1059.005, T1547.001 | high |
 | 2026-12-14 | [TH-2026-0019](hunts/2026/2026-12-14-sql-server-spawning-encoded-powershell) | SQL Server spawning encoded PowerShell | T1059.001 | high |
 | 2026-12-13 | [TH-2026-0018](hunts/2026/2026-12-13-iis-workers-creating-aspx-files-in-web-roots) | IIS workers creating ASPX files in web roots | T1505.003 | medium |
@@ -24,7 +25,6 @@ Browse the [144 Threat Hunting library](https://144company.com/threat-hunting) f
 | 2026-11-30 | [TH-2026-0006](hunts/2026/2026-11-30-exchange-inbox-rules-that-mark-and-delete-mail) | Exchange inbox rules that mark and delete mail | T1564.008 | medium |
 | 2026-11-29 | [TH-2026-0005](hunts/2026/2026-11-29-rogue-screenconnect-client-services-on-windows) | Rogue ScreenConnect client services on Windows | T1219.002 | medium |
 | 2026-11-28 | [TH-2026-0004](hunts/2026/2026-11-28-entra-service-principal-sign-ins-from-new-ips) | Entra service principal sign-ins from new IPs | T1078.004 | medium |
-| 2026-11-27 | [TH-2026-0003](hunts/2026/2026-11-27-scheduled-tasks-launching-encoded-powershell) | Scheduled tasks launching encoded PowerShell | T1053.005, T1059.001 | medium |
 <!-- latest-hunts:end -->
 
 [Read TH-2026-0001 on 144company.com](https://144company.com/hunts/web-server-worker-shell-activity) for telemetry requirements and triage guidance.

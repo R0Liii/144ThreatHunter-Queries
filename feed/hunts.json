@@ -1,6 +1,27 @@
 {
   "hunts": [
     {
+      "cves": [
+        "CVE-2026-123903"
+      ],
+      "date": "2026-12-16",
+      "id": "TH-2026-0021",
+      "kql": "// TH-2026-0021 vCenter SSO directory entries created by vmdird\n// Platform: Microsoft Sentinel.\n// MITRE ATT&CK: T1098, T1136.003\nlet Lookback = 30d;\nSyslog\n| where TimeGenerated >= ago(Lookback)\n| where ProcessName =~ \"vmdird\"\n| where SyslogMessage has \"Add Entry\"\n| where SyslogMessage has_any (\"cn=Users\", \"cn=Administrators\")\n| extend ChangeScope = case(\n    SyslogMessage has \"cn=Administrators\", \"Administrator-group directory entry\",\n    \"User-directory entry\")\n| project TimeGenerated, Computer, HostName, HostIP, ProcessName, ProcessID,\n    SeverityLevel, ChangeScope, SyslogMessage\n| order by TimeGenerated desc\n",
+      "platforms": [
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "CISA added CVE-2026-123903 to the Known Exploited Vulnerabilities catalog after evidence of active exploitation. The vCenter Directory Service issue can enable unauthorized privileged directory operations, including administrator account creation. This hunt surfaces vmdird directory-entry writes for review against approved SSO user and administrator-group changes.",
+      "techniques": [
+        "T1098",
+        "T1136.003"
+      ],
+      "title": "vCenter SSO directory entries created by vmdird",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-16-vcenter-sso-directory-entry-creation",
+      "validated": "syntax"
+    },
+    {
       "cves": [],
       "date": "2026-12-15",
       "id": "TH-2026-0020",

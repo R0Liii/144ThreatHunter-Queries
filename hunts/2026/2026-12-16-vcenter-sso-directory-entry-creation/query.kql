@@ -1,0 +1,15 @@
+// TH-2026-0021 vCenter SSO directory entries created by vmdird
+// Platform: Microsoft Sentinel.
+// MITRE ATT&CK: T1098, T1136.003
+let Lookback = 30d;
+Syslog
+| where TimeGenerated >= ago(Lookback)
+| where ProcessName =~ "vmdird"
+| where SyslogMessage has "Add Entry"
+| where SyslogMessage has_any ("cn=Users", "cn=Administrators")
+| extend ChangeScope = case(
+    SyslogMessage has "cn=Administrators", "Administrator-group directory entry",
+    "User-directory entry")
+| project TimeGenerated, Computer, HostName, HostIP, ProcessName, ProcessID,
+    SeverityLevel, ChangeScope, SyslogMessage
+| order by TimeGenerated desc
