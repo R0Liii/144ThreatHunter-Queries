@@ -1445,6 +1445,20 @@
       "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
       "weight": 1.0
     },
+    "url:https://therecord.media/belarus-silver-fox-china-malware": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/belarus-silver-fox-china-malware",
+      "publishable": true,
+      "published": "2026-12-17T14:28:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T15:09:24.780617+00:00",
+      "source": "The Record",
+      "summary": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.",
+      "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
+      "url": "https://therecord.media/belarus-silver-fox-china-malware",
+      "weight": 1.0
+    },
     "url:https://therecord.media/britain-delays-national-cyber-action-plan-again": {
       "cves": [],
       "kev": false,
@@ -1711,6 +1725,20 @@
       "url": "https://therecord.media/france-cyberattack-bred-breach",
       "weight": 1.0
     },
+    "url:https://therecord.media/germany-android-malware-infection": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/germany-android-malware-infection",
+      "publishable": true,
+      "published": "2026-12-17T13:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T15:09:24.780621+00:00",
+      "source": "The Record",
+      "summary": "Germany\u2019s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infected.",
+      "title": "Germany commandeers Android malware to alert victims to device infections",
+      "url": "https://therecord.media/germany-android-malware-infection",
+      "weight": 1.0
+    },
     "url:https://therecord.media/ghana-cyberattack-financial-system": {
       "cves": [],
       "kev": false,
@@ -1723,6 +1751,20 @@
       "summary": "Ghana\u2019s financial system is facing multiple cybersecurity incidents that have impacted dozens of banks, the country\u2019s central bank warned.",
       "title": "Ghana warns of cyberattacks on financial system amid banking disruptions",
       "url": "https://therecord.media/ghana-cyberattack-financial-system",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/google-ai-overview-ftc": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/google-ai-overview-ftc",
+      "publishable": true,
+      "published": "2026-12-17T14:30:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T15:09:24.780614+00:00",
+      "source": "The Record",
+      "summary": "Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the Federal Trade Commission.",
+      "title": "Google agrees to $1 billion fine for requiring AI search for children",
+      "url": "https://therecord.media/google-ai-overview-ftc",
       "weight": 1.0
     },
     "url:https://therecord.media/google-allows-search-history-users-opt-out-ai-training": {
@@ -1767,6 +1809,20 @@
       "url": "https://therecord.media/guadeloupe-ransomware-hospital-cyber",
       "weight": 1.0
     },
+    "url:https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
+      "publishable": true,
+      "published": "2026-12-17T14:59:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T15:09:24.780605+00:00",
+      "source": "The Record",
+      "summary": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.",
+      "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
+      "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
+      "weight": 1.0
+    },
     "url:https://therecord.media/iran-cyberattacks-france-eu": {
       "cves": [],
       "kev": false,
@@ -1779,6 +1835,20 @@
       "summary": "The European Union sanctioned a military cyber unit of Iran\u2019s Islamic Revolutionary Guard Corps and three of its officers over attacks that disrupted refrigeration systems at about 700 French supermarkets.",
       "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
       "url": "https://therecord.media/iran-cyberattacks-france-eu",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/italy-fashion-ransomware-cyberattacks": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/italy-fashion-ransomware-cyberattacks",
+      "publishable": true,
+      "published": "2026-12-17T14:15:00+00:00",
+      "ransomware": true,
+      "seen_at": "2026-12-17T15:09:24.780619+00:00",
+      "source": "The Record",
+      "summary": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined $1.55 million ransom.",
+      "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+      "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
       "weight": 1.0
     },
     "url:https://therecord.media/japan-cyberattack-political-party": {
@@ -2891,6 +2961,20 @@
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "publishable": true,
+      "published": "2026-12-17T11:19:46+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T15:09:24.709560+00:00",
+      "source": "BleepingComputer",
+      "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/": {
       "cves": [],
       "kev": false,
@@ -3015,6 +3099,20 @@
       "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
       "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "publishable": true,
+      "published": "2026-12-17T12:21:42+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T15:09:24.709558+00:00",
+      "source": "BleepingComputer",
+      "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/": {
@@ -3819,6 +3917,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "publishable": true,
+      "published": "2026-12-17T13:24:48+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T15:09:24.709556+00:00",
+      "source": "BleepingComputer",
+      "summary": "The European Commission has fined TikTok a record \u20ac1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/": {
       "cves": [],
       "kev": false,
@@ -4187,6 +4299,20 @@
       "summary": "The Drupal security team has confirmed that a critical vulnerability that lets attackers hijack unpatched sites has been actively exploited since at least Thursday. [...]",
       "title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "publishable": true,
+      "published": "2026-12-17T14:27:54+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T15:09:24.709552+00:00",
+      "source": "BleepingComputer",
+      "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/": {
@@ -4595,6 +4721,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "publishable": true,
+      "published": "2026-12-17T15:01:11+00:00",
+      "ransomware": true,
+      "seen_at": "2026-12-17T15:09:24.709544+00:00",
+      "source": "BleepingComputer",
+      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/": {
       "cves": [
         "CVE-2026-142748"
@@ -4665,6 +4805,20 @@
       "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
       "title": "New Boston Scientific data breach exposes personal, medical info",
       "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "publishable": true,
+      "published": "2026-12-17T10:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T15:09:24.709562+00:00",
+      "source": "BleepingComputer",
+      "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/new-inception-extortion-gang-launches-large-scale-vishing-campaign/": {
@@ -5525,38 +5679,6 @@
       "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
       "weight": 1.0
     },
-    "url:https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog": {
-      "cves": [
-        "CVE-2026-115731"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "publishable": true,
-      "published": "2026-11-17T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495136+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-115731 Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching": {
-      "cves": [
-        "CVE-2026-114938"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
-      "publishable": true,
-      "published": "2026-11-17T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495140+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "Purpose CISA strongly urges organizations to immediately patch the recently disclosed Oracle Java vulnerability CVE-2026-114938 . This critical memory-corruption vulnerability, known as \u201cJava4Shell,\u201d affects the Base64 decoder of the x86-64 HotSpot Java Virtual Machine (JVM), which is part of the Java Development Kit (JDK). Specially crafted Base64 input could crash the JVM and allow for unauthenticated remote code execution. Actions to take CISA urges organizations to take the following actions: Identify affected Java installations. Review your software inventory for JDKs and Java runtimes, including those bundled with third-party applications or included in container images and appliances. Note: JDKs and Java runtimes may not appear as separate entries in software inventories. Apply relevant Java and vendor patches as soon as they are available, prioritizing internet-facing systems. If immediate patching is not feasible, implement temporary compensating controls, such as restricting ",
-      "title": "Critical Java Vulnerability Requires Immediate Patching",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
-      "weight": 1.8
-    },
     "url:https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog": {
       "cves": [
         "CVE-2024-10441",
@@ -5895,189 +6017,6 @@
       "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability&nbsp; CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability&nbsp;&nbsp; CVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability&nbsp;&nbsp; CVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability&nbsp; CVE-2024-25608 Liferay Portal and DXP Open Redirect Vulnerability&nbsp; CVE-2024-37152 Argo Project Argo CD Improper Authentication Vulnerability&nbsp; CVE-2024-38474 Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability&nbsp; CVE-2025-4123 Grafana Cross-Site Scripting and Open Redirect Vulnerability&nbsp; CVE-2025-4388 Liferay Portal and DXP Cross-Site Scripting Vulnerability&nbsp; CVE-2025-4576 Liferay Portal and DXP Cross-Site Scripting Vulnerabil",
       "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01": {
-      "cves": [
-        "CVE-2026-117659",
-        "CVE-2026-120157",
-        "CVE-2026-120255",
-        "CVE-2026-120260",
-        "CVE-2026-120271",
-        "CVE-2026-120298"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
-      "publishable": true,
-      "published": "2026-11-17T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495135+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored credentials, or intercept and manipulate network communications. The following versions of Dorsett Controls InfoScan are affected: InfoScan &lt;=1.45.0 (CVE-2026-117659, CVE-2026-120157, CVE-2026-120255, CVE-2026-120260, CVE-2026-120271, CVE-2026-120298) CVSS Vendor Equipment v3 8.1 Dorsett Controls InfoScan 5 Vulnerabilities Improper Certificate Validation, Exposure of Sensitive System Information to an Unauthorized Control Sphere, Use of Hard-coded Cryptographic Key, Missing Authentication for Critical Function, Generation of Error Message Containing Sensitive Information Background Critical Infrastructure Sectors: Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-117659 The InfoScan Electron des",
-      "title": "Dorsett Controls InfoScan",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02": {
-      "cves": [
-        "CVE-2026-85114",
-        "CVE-2026-85115"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
-      "publishable": true,
-      "published": "2026-11-17T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495139+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary .NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the intended download directory. Siemens has released a new version for .NET Client Library for SIMATIC S7 Webserver API and recommends to update to the latest version. The following versions of Siemens .NET Client Library for SIMATIC S7 Webserver API are affected: .NET Client Library for SIMATIC S7 Webserver API vers:intdot/&lt;3.3.61, vers:intdot/&lt;3.3.62 (CVE-2026-85114, CVE-2026-85115) CVSS Vendor Equipment v3 7.5 Siemens .NET Client Library for SIMATIC S7 Webserver API 2 Vulnerabilities Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'), Generation of Error Message Containing Sensitive Information Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand ",
-      "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03": {
-      "cves": [
-        "CVE-2026-111497"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
-      "publishable": true,
-      "published": "2026-11-17T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495147+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens products. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens Industrial Automation Software Products are affected: COMOS Walkinside vers:all/* (CVE-2026-111497) gDAP (gPROMS Digital Application Platform) vers:all/* () Project Server Web Administration Tool vers:all/* (CVE-2026-111497) SIMATIC BRAUMAT vers:intdot/&gt;=8.2.0.1|&lt;8.2.0.5 ",
-      "title": "Siemens Industrial Automation Software Products",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04": {
-      "cves": [
-        "CVE-2026-111497"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
-      "publishable": true,
-      "published": "2026-11-17T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495133+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens software products. Please also have a look on following Software Field Bulletins: Teamcenter: https://support.sw.siemens.com/en-US/knowledge-base/PL8869204 Polarion: https://support.sw.siemens.com/en-US/knowledge-base/PL8869197 Manufacturing Operations Center (Opcenter) and Process Preparation X: https://support.sw.siemens.com/en-US/knowledge-base/PL8869211 Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens Industrial Software Products are affected: HyperL",
-      "title": "Siemens Industrial Software Products",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05": {
-      "cves": [
-        "CVE-2026-112136",
-        "CVE-2026-112137"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
-      "publishable": true,
-      "published": "2026-11-17T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495138+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's browser into sending unauthorized requests, potentially leading to unauthorized data access, tool execution, or system compromise. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix Studio Pro are affected: Mendix Studio Pro 11 vers:intdot/&gt;=11.15.0|&lt;11.16.0 (CVE-2026-112136, CVE-2026-112137) Mendix Studio Pro 11.12 vers:intdot/&gt;=11.12.6|&lt;11.12.7 (CVE-2026-112136, CVE-2026-112137) CVSS Vendor Equipment v3 8.8 Siemens Mendix Studio Pro 11 2 Vulnerabilities Binding to an Unrestricted IP Address, Cross-Site Request Forgery (CSRF) Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabiliti",
-      "title": "Siemens Mendix Studio Pro",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06": {
-      "cves": [
-        "CVE-2026-109097"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06",
-      "publishable": true,
-      "published": "2026-11-17T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495144+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary ROS# before version 2.3.1 contains a code injection vulnerability that could allow an attacker that is able to pass a crafted message definition file to the user to inject arbitrary code into the generated program. Siemens has released a new version for ROS# and recommends to update to the latest version. The following versions of Siemens ROS# are affected: ROS# vers:intdot/&lt;2.3.1 (CVE-2026-109097) CVSS Vendor Equipment v3 8.2 Siemens ROS# 1 Vulnerability Improper Control of Generation of Code ('Code Injection') Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-109097 Affected systems do not properly escape text of message definition files. This could allow an attacker that is able to pass a crafted message definition file to the user to inject arbitrary code into the generated program. Read More 1 Affected Product ROS# &lt; V2.3.1 Product Status: kn",
-      "title": "Siemens ROS#",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07": {
-      "cves": [
-        "CVE-2026-106175"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
-      "publishable": true,
-      "published": "2026-11-17T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495148+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support to receive detailed information The following versions of Siemens RUGGEDCOM APE1808 are affected: RUGGEDCOM APE1808 vers:all/* (CVE-2026-106175) CVSS Vendor Equipment v3 2.3 Siemens RUGGEDCOM APE1808 1 Vulnerability Double Free Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-106175 A Double Free vulnerability [CWE-415] in FortiOS, FortiProxy and FortiSwitch may allow a local authenticated attacker to crash the newcli daemon via crafted CLI commands. Read More 1 Affected Product RUGGEDCOM APE1808 with Fortinet NGFW Product Status: known_affected Remediations Vendor fix Update ",
-      "title": "Siemens RUGGEDCOM APE1808",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08": {
-      "cves": [
-        "CVE-2026-58114"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08",
-      "publishable": true,
-      "published": "2026-11-17T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495146+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary The products listed below contain an authentication bypass vulnerability that could allow an on-path attacker to take over the session of a legitimate user and execute arbitrary code with the privileges of the victim user. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC are affected: SIMATIC BATCH V9.1 vers:all/* (CVE-2026-58114) SIMATIC Information Server 2020 vers:all/* (CVE-2026-58114) SIMATIC Information Server 2022 vers:all/* (CVE-2026-58114) SIMATIC PCS 7 V9.1 vers:all/* (CVE-2026-58114) SIMATIC Process Historian 2020 vers:all/* (CVE-2026-58114) SIMATIC Process Historian 2022 vers:all/* (CVE-2026-58114) SIMATIC WinCC Runtime Professional V17 vers:all/* (CVE-2026-58114) SIMATIC WinCC Runtime Professional V18 vers:all/* (CVE-2026-58114) SIMATIC WinCC Runtime Professional V19 vers:all/* (CVE-2026-58114) SIMATIC WinCC Runtime Professional V20 vers:all/* (C",
-      "title": "Siemens SIMATIC",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09": {
-      "cves": [
-        "CVE-2026-59082"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09",
-      "publishable": true,
-      "published": "2026-11-17T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495149+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary Graphics Designer of SIMATIC WinCC before V8.2 contains an implicit active content execution vulnerability upon opening files, which could allow an attacker to cause arbitrary code execution on the device. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC WinCC are affected: SIMATIC WinCC V7.5 vers:all/* (CVE-2026-59082) SIMATIC WinCC V8.0 vers:all/* (CVE-2026-59082) SIMATIC WinCC V8.1 vers:all/* (CVE-2026-59082) CVSS Vendor Equipment v3 7.8 Siemens SIMATIC WinCC V7.5 1 Vulnerability Insufficient UI Warning of Dangerous Operations Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-59082 Affected devices implicitly execute active content when opening files. This could allow an attacker to make the user execute arbitrary code on the device. Read Mo",
-      "title": "Siemens SIMATIC WinCC",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10": {
-      "cves": [
-        "CVE-2026-64629"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10",
-      "publishable": true,
-      "published": "2026-11-17T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495143+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary Simcenter Femap is affected by an out of bounds read vulnerability that could be triggered when the application reads files in X_T format. This could allow an attacker to crash the application or execute arbitrary code. Siemens has released a new version for Simcenter Femap and recommends to update to the latest version. The following versions of Siemens Simcenter Femap are affected: Simcenter Femap vers:intdot/&lt;2606.0002 (CVE-2026-64629) CVSS Vendor Equipment v3 7.8 Siemens Simcenter Femap 1 Vulnerability Out-of-bounds Read Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-64629 The affected applications contains an out of bounds read vulnerability while parsing specially crafted X_T files. This could allow an attacker to execute code in the context of the current process. Read More 1 Affected Product Simcenter Femap &lt; V2606.0002 Product Status: ",
-      "title": "Siemens Simcenter Femap",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11": {
-      "cves": [
-        "CVE-2026-109830"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
-      "publishable": true,
-      "published": "2026-11-17T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495142+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary meta-iot2050 (https://github.com/siemens/meta-iot2050) from V01.03.01 contains a Command Injection vulnerability in the firmware update tool that could allow an attacker which is able to manipulate a configuration file to have arbitrary commands run as root. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens meta-iot2050 are affected: meta-iot2050 vers:intdot/&gt;=01.03.01 (CVE-2026-109830) CVSS Vendor Equipment v3 7.3 Siemens meta-iot2050 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-109830 Affected devices take parts from a configuration file and execute them unchecked. This could allow an attacker which is able to manip",
-      "title": "Siemens meta-iot2050",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
       "weight": 1.8
     },
     "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01": {
@@ -7115,20 +7054,6 @@
       "url": "https://www.huntress.com/blog/huntress-blue-team-resilient-si",
       "weight": 1.4
     },
-    "url:https://www.huntress.com/blog/huntress-response-for-microsoft-defender-incidents-across-endpoints-and-microsoft-365": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/huntress-response-for-microsoft-defender-incidents-across-endpoints-and-microsoft-365",
-      "publishable": true,
-      "published": "2026-11-17T14:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.345641+00:00",
-      "source": "Huntress Blog",
-      "summary": "The Huntress Agentic Security Platform now sees incidents from Defender for Identity, Defender for Office 365, Defender for Cloud Apps, and Entra ID Protection. The new data already helped uncover a token-replay campaign that hit 97 accounts at 79 organizations.",
-      "title": "Huntress Delivers 24/7 Response for Microsoft Defender Incidents Across Endpoints and Microsoft 365",
-      "url": "https://www.huntress.com/blog/huntress-response-for-microsoft-defender-incidents-across-endpoints-and-microsoft-365",
-      "weight": 1.4
-    },
     "url:https://www.huntress.com/blog/inside-lorem-ipsum-loader": {
       "cves": [],
       "kev": false,
@@ -7341,20 +7266,6 @@
       "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
       "weight": 1.5
     },
-    "url:https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/",
-      "publishable": true,
-      "published": "2026-11-17T15:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.734774+00:00",
-      "source": "Microsoft Security Blog",
-      "summary": "Lab research shows how device code phishing, a technique that applies to any device-flow client, can extend to AI coding agents, using GitHub Copilot CLI as an illustrative example. The post The risks of device code authentication for AI coding agents appeared first on Microsoft Security Blog .",
-      "title": "The risks of device code authentication for AI coding agents",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/",
-      "weight": 1.5
-    },
     "url:https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/": {
       "cves": [],
       "kev": false,
@@ -7555,5 +7466,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-17T06:00:24.291731+00:00"
+  "updated": "2026-12-17T15:09:24.780829+00:00"
 }
