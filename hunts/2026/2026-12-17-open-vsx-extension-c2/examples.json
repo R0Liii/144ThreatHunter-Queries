@@ -1,0 +1,88 @@
+{
+  "id": "TH-2026-0025",
+  "question": "Did Visual Studio Code or its Node.js extension host connect to a campaign IP published for malicious Open VSX extensions?",
+  "interpretation": "Validate the editor or extension-host process lineage, extension inventory, and network context. A match is an investigation lead, not proof that a malicious extension was installed.",
+  "window_days": 30,
+  "cases": [
+    {
+      "case": "Editor connects to published campaign IP",
+      "events": [
+        {
+          "RemoteIP": "107.189.16.215",
+          "RemoteUrl": "telemetry.invalid",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "Code.exe",
+          "InitiatingProcessCommandLine": "Code.exe --extensionHost",
+          "ReportId": 2501
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 2501
+        }
+      ]
+    },
+    {
+      "case": "Editor connects to unrelated destination",
+      "events": [
+        {
+          "RemoteIP": "198.51.100.20",
+          "RemoteUrl": "updates.example.test",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "Code.exe",
+          "InitiatingProcessCommandLine": "Code.exe --extensionHost",
+          "ReportId": 2502
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Node extension host boundary connection",
+      "events": [
+        {
+          "RemoteIP": "158.173.51.187",
+          "RemoteUrl": "cdn.example.test",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "node.exe",
+          "InitiatingProcessCommandLine": "node.exe extensionHost",
+          "ReportId": 2503
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 2503
+        }
+      ]
+    },
+    {
+      "case": "Unrelated process contacts published IP",
+      "events": [
+        {
+          "RemoteIP": "193.57.9.17",
+          "RemoteUrl": "test.example",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "browser.exe",
+          "InitiatingProcessCommandLine": "browser.exe",
+          "ReportId": 2504
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Stale matching connection",
+      "events": [
+        {
+          "RemoteIP": "91.108.240.156",
+          "RemoteUrl": "old.example.test",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "Code.exe",
+          "InitiatingProcessCommandLine": "Code.exe --extensionHost",
+          "ReportId": 2505,
+          "age_seconds": 2592100
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}

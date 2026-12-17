@@ -1,0 +1,44 @@
+{
+  "id": "TH-2026-0025",
+  "title": "Developer editor connections to Open VSX campaign C2",
+  "date": "2026-12-17",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr"
+  ],
+  "tables": [
+    "DeviceNetworkEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0011"
+    ],
+    "techniques": [
+      "T1071.001"
+    ]
+  },
+  "threat": {
+    "name": "Malicious Open VSX Solidity extensions",
+    "cves": [],
+    "actors": []
+  },
+  "summary": "Unit 42 identified malicious, typosquatted Open VSX Solidity extensions that established persistence and contacted campaign infrastructure after installation. This hunt identifies outbound connections from Visual Studio Code or its Node.js extension host to the vendor-published campaign IP addresses. A match is an investigation lead: confirm the installed extensions and process lineage before attributing activity.",
+  "sources": [
+    "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicenetworkevents-table",
+    "https://attack.mitre.org/techniques/T1071/001/"
+  ],
+  "false_positives": [
+    "Developer tooling or test systems deliberately connecting to an IP that has since been reassigned.",
+    "Security testing or incident-response activity that intentionally reproduces an indicator check."
+  ],
+  "tuning": "Requires Defender for Endpoint network-connection telemetry with RemoteIP and initiating-process fields. Keep the published IP and editor-or-extension-host process conditions together. Start with a 30-day lookback, then validate the device owner, installed Open VSX extensions, parent process, and proxy or firewall records before allowlisting. Do not treat a destination IP alone as proof of extension compromise.",
+  "triage": [
+    "Confirm whether Visual Studio Code or a Node.js extension host initiated the connection, and identify the signed-in developer and project context.",
+    "Inspect installed editor extensions and extension directories for the malicious Open VSX identifiers published by Unit 42; compare against approved developer-tool inventory.",
+    "Review nearby process, file, persistence, and network events for the affected device. If suspicious, follow incident-response procedures and rotate developer credentials or tokens that may have been accessible."
+  ],
+  "validated": "syntax"
+}
