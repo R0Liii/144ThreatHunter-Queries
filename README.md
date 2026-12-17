@@ -28,6 +28,7 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 <!-- latest-hunts:start -->
 | Date | ID | Hunt | ATT&CK | Severity |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | [TH-2026-0024](hunts/2026/2026-12-17-application-runtime-credential-file-discovery) | Application runtime reading credential files on Linux | T1552.001, T1552.004 | high |
 | 2026-12-17 | [TH-2026-0023](hunts/2026/2026-12-17-startup-vbscript-zz9911) | Startup VBScript with zz9911 campaign naming | T1059.005, T1547.001 | high |
 | 2026-12-16 | [TH-2026-0022](hunts/2026/2026-12-16-iis-worker-starting-msbuild) | IIS worker starting MSBuild | T1127 | high |
 | 2026-12-16 | [TH-2026-0021](hunts/2026/2026-12-16-vcenter-sso-directory-entry-creation) | vCenter SSO directory entries created by vmdird | T1098, T1136.003 | high |
@@ -37,7 +38,6 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 | 2026-12-12 | [TH-2026-0017](hunts/2026/2026-12-12-quick-assist-followed-by-msi-from-downloads) | Quick Assist followed by MSI from Downloads | T1219.002, T1218.007 | medium |
 | 2026-12-11 | [TH-2026-0016](hunts/2026/2026-12-11-systemkiller-driver-service-registry-writes) | SystemKiller driver service registry writes | T1543.003 | high |
 | 2026-12-01 | [TH-2026-0007](hunts/2026/2026-12-01-device-code-sign-ins-across-users-from-one-ip) | Device-code sign-ins across users from one IP | T1528 | medium |
-| 2026-11-30 | [TH-2026-0006](hunts/2026/2026-11-30-exchange-inbox-rules-that-mark-and-delete-mail) | Exchange inbox rules that mark and delete mail | T1564.008 | medium |
 <!-- latest-hunts:end -->
 
 ## Use a hunt

@@ -1,0 +1,83 @@
+{
+  "id": "TH-2026-0024",
+  "question": "Did an application runtime launch a utility that references credential or key artifacts on Linux?",
+  "interpretation": "Review the application service account, command arguments, and target path. A match requires the observed runtime, utility, and artifact conditions; it is not proof of credential theft.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "PHP runtime reads application credentials",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "php-fpm",
+          "FileName": "grep",
+          "ProcessCommandLine": "grep DB_PASSWORD /srv/app/.env",
+          "ReportId": 2401
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 2401
+        }
+      ]
+    },
+    {
+      "case": "Interactive shell reads credential file",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "sshd",
+          "FileName": "cat",
+          "ProcessCommandLine": "cat /home/admin/.netrc",
+          "ReportId": 2402
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Node boundary uses private key name",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "node",
+          "FileName": "find",
+          "ProcessCommandLine": "find /srv/app -name id_rsa",
+          "ReportId": 2403
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 2403
+        }
+      ]
+    },
+    {
+      "case": "Application runtime runs unrelated command",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "java",
+          "FileName": "grep",
+          "ProcessCommandLine": "grep health /srv/app/status.log",
+          "ReportId": 2404
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Stale matching process event",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "php-fpm",
+          "FileName": "grep",
+          "ProcessCommandLine": "grep DB_PASSWORD /srv/app/.env",
+          "ReportId": 2405,
+          "age_seconds": 605000
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}

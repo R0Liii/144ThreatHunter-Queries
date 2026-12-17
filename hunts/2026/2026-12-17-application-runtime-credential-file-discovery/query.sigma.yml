@@ -1,0 +1,66 @@
+title: Application Runtime Reading Credential Files on Linux
+id: 8bca4e2b-78fd-4f63-bfa2-969f8c8ee5c2
+status: experimental
+description: Detects file-reading or search utilities launched by Linux application runtimes with command lines referencing credential or key artifacts. Validate application maintenance and approved automation before attributing activity.
+references:
+    - https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/
+    - https://attack.mitre.org/techniques/T1552/001/
+    - https://attack.mitre.org/techniques/T1552/004/
+author: Jose (R0Liii)
+date: 2026-12-17
+tags:
+    - attack.credential_access
+    - attack.t1552.001
+    - attack.t1552.004
+logsource:
+    category: process_creation
+    product: linux
+detection:
+    selection_utility:
+        Image|endswith:
+            - '/cat'
+            - '/grep'
+            - '/find'
+            - '/head'
+            - '/tar'
+            - '\\cat'
+            - '\\grep'
+            - '\\find'
+            - '\\head'
+            - '\\tar'
+    selection_runtime:
+        ParentImage|endswith:
+            - '/php-fpm'
+            - '/php-cgi'
+            - '/java'
+            - '/node'
+            - '/sh'
+            - '/bash'
+            - '\\php-fpm'
+            - '\\php-cgi'
+            - '\\java'
+            - '\\node'
+            - '\\sh'
+            - '\\bash'
+    selection_artifact:
+        CommandLine|contains:
+            - '.env'
+            - 'db.inc'
+            - 'credentials.php'
+            - 'wp-config.php'
+            - 'authorized_keys'
+            - 'id_rsa'
+            - '.netrc'
+            - 'DB_PASSWORD'
+            - 'mysql.sql-auth.json'
+    condition: selection_utility and selection_runtime and selection_artifact
+fields:
+    - Computer
+    - User
+    - CommandLine
+    - ParentImage
+    - ParentCommandLine
+falsepositives:
+    - Application maintenance, backup, migration, or troubleshooting scripts that legitimately inspect configuration or key material.
+    - Security-scanning, compliance, or incident-response utilities launched through an application or service wrapper.
+level: high

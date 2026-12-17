@@ -1,0 +1,47 @@
+{
+  "id": "TH-2026-0024",
+  "title": "Application runtime reading credential files on Linux",
+  "date": "2026-12-17",
+  "author": "Jose (R0Liii)",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceProcessEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0006"
+    ],
+    "techniques": [
+      "T1552.001",
+      "T1552.004"
+    ]
+  },
+  "threat": {
+    "name": "CyberStrikeAI-linked Linux intrusions",
+    "cves": [],
+    "actors": []
+  },
+  "summary": "Microsoft observed Linux application contexts initiating command-line searches for configuration, credential, and key files during an intrusion linked to a CyberStrikeAI instance. This hunt identifies file-reading or search utilities launched by application runtimes with references to high-value credential material. A match is an investigation lead: validate the application role and approved maintenance before attributing activity.",
+  "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table",
+    "https://attack.mitre.org/techniques/T1552/001/",
+    "https://attack.mitre.org/techniques/T1552/004/"
+  ],
+  "false_positives": [
+    "Application maintenance, backup, migration, or troubleshooting scripts that legitimately inspect configuration or key material.",
+    "Security-scanning, compliance, or incident-response utilities launched through an application or service wrapper."
+  ],
+  "tuning": "Requires Defender for Endpoint process creation telemetry from Linux devices. Keep the application-runtime, utility, and credential-artifact conditions together. Start with a 7-day lookback and validate the application owner, change record, service account, command arguments, and target path before allowlisting. This hunt does not identify direct file access without a recorded process command line.",
+  "triage": [
+    "Confirm the application runtime and service account that initiated the utility, then determine whether the command and target file are expected for the workload.",
+    "Review surrounding process, file, network, and authentication activity on the host and related application servers for web-shell execution, internal probing, or credential use.",
+    "If suspicious, preserve the command line and application logs, contain the affected host under the incident-response process, and rotate credentials or keys that may have been exposed."
+  ],
+  "validated": "syntax"
+}

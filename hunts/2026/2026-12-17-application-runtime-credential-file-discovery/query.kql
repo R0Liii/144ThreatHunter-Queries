@@ -1,0 +1,17 @@
+// TH-2026-0024 Application runtime reading credential files on Linux
+// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.
+// MITRE ATT&CK: T1552.001, T1552.004
+let Lookback = 7d;
+DeviceProcessEvents
+| where Timestamp >= ago(Lookback)
+| where ActionType == "ProcessCreated"
+| where FileName in~ ("cat", "grep", "find", "head", "tar")
+| where InitiatingProcessFileName startswith "php"
+    or InitiatingProcessFileName in~ ("java", "node", "sh", "bash")
+| where ProcessCommandLine has_any (".env", "db.inc", "credentials.php", "wp-config.php",
+    "authorized_keys", "id_rsa", ".netrc", "DB_PASSWORD", "mysql.sql-auth.json")
+| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,
+    ProcessCommandLine, ProcessId, AccountDomain, AccountName, InitiatingProcessFileName,
+    InitiatingProcessFolderPath, InitiatingProcessCommandLine, InitiatingProcessId,
+    InitiatingProcessAccountDomain, InitiatingProcessAccountName, InitiatingProcessIntegrityLevel
+| order by Timestamp desc
