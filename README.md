@@ -21,6 +21,8 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 
 **[Eight differences a syntax check missed](research/2026-12-17-hunt-validation.md)** describes what happened when 144 Cybersecurity replayed 90 KQL cases and 64 Sigma checks against two revisions. All data in the experiment is synthetic. [Reproduce the results](tests/kql/README.md).
 
+**[Why 529 Threat Map queries returned no rows](research/2026-12-17-map-coverage.md)** explains the inventory checks, host and cloud searches, and intentionally empty starters behind 2,539 saved map entries. [Try six synthetic query pairs](tests/kql/map_templates.json).
+
 ## Latest hunts
 
 <!-- latest-hunts:start -->
