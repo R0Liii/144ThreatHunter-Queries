@@ -1,0 +1,104 @@
+{
+  "id": "TH-2026-0003",
+  "question": "Which PowerShell starts use an encoded argument under the scheduled-task engine or Schedule service?",
+  "interpretation": "Inspect the task definition, owner and parent service for each process start. A switch in a command line cannot establish what the script did.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "Task engine and a mixed-case switch",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "taskeng.exe",
+          "FileName": "powershell.exe",
+          "ProcessCommandLine": "fixture -Enc [redacted]",
+          "DeviceName": "lab-01",
+          "ReportId": 15
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 15
+        }
+      ]
+    },
+    {
+      "case": "An unrelated service",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "svchost.exe",
+          "FileName": "powershell.exe",
+          "ProcessCommandLine": "fixture -Enc [redacted]",
+          "DeviceName": "lab-01",
+          "ReportId": 15,
+          "InitiatingProcessCommandLine": "fixture -s other"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Schedule service and long switch",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "svchost.exe",
+          "FileName": "pwsh.exe",
+          "ProcessCommandLine": "fixture -encodedcommand [redacted]",
+          "DeviceName": "lab-01",
+          "ReportId": 15,
+          "InitiatingProcessCommandLine": "fixture -s Schedule"
+        }
+      ],
+      "expect": [
+        {
+          "FileName": "pwsh.exe"
+        }
+      ]
+    },
+    {
+      "case": "Plain text task",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "taskeng.exe",
+          "FileName": "powershell.exe",
+          "ProcessCommandLine": "fixture -file demo",
+          "DeviceName": "lab-01",
+          "ReportId": 15
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Child other than PowerShell",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "taskeng.exe",
+          "FileName": "other.exe",
+          "ProcessCommandLine": "fixture -Enc [redacted]",
+          "DeviceName": "lab-01",
+          "ReportId": 15
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Outside the 7-day scan",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "taskeng.exe",
+          "FileName": "powershell.exe",
+          "ProcessCommandLine": "fixture -Enc [redacted]",
+          "DeviceName": "lab-01",
+          "ReportId": 15,
+          "age_seconds": 777660
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}

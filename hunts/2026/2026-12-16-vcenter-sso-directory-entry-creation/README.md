@@ -1,10 +1,17 @@
-# TH-2026-0021: vCenter SSO directory entries created by vmdird
+[144 Cybersecurity](https://144company.com/cyber) · [Hunt library](https://144company.com/threat-hunting#hunt-th-2026-0021) · [Cyber Threat Map](https://144company.com/cyber-map)
 
-**Date:** 2026-12-16 · **Severity:** high · **Status:** experimental · **Validated:** syntax
+# TH-2026-0021 · vCenter SSO directory entries created by vmdird
 
-**Platforms:** Microsoft Sentinel · **Tables:** `Syslog`
+2026-12-16 · High severity · Experimental
 
-**MITRE ATT&CK:** [T1098](https://attack.mitre.org/techniques/T1098/), [T1136.003](https://attack.mitre.org/techniques/T1136/003/)
+| Requirement | Details |
+| --- | --- |
+| Platform | Microsoft Sentinel |
+| Telemetry | [`Syslog`](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/syslog) |
+| Time field in this query | `TimeGenerated` |
+| MITRE ATT&CK | [T1098](https://attack.mitre.org/techniques/T1098/), [T1136.003](https://attack.mitre.org/techniques/T1136/003/) |
+
+Check the table and field names in your workspace before use. Sentinel requires the relevant connector and populated logs.
 
 ## Why hunt for this
 
@@ -12,10 +19,33 @@ CISA added CVE-2026-123903 to the Known Exploited Vulnerabilities catalog after 
 
 ## Threat
 
-- **Name:** VMware vCenter Directory Service authentication bypass exploitation
-- **CVEs:** CVE-2026-123903
+- VMware vCenter Directory Service authentication bypass exploitation
+- **CVEs** · CVE-2026-123903
+
+## Investigation question
+
+Which vCenter directory service entries were added under Users or Administrators?
+
+The scope label describes the directory text. Verify the change record, actor and final membership independently. This does not detect all modifications to existing entries.
+
+## Reproduce the checks
+
+The [synthetic events](examples.json) cover a 30-day scan. See the [test method](../../../tests/kql/README.md) for field mappings and limitations.
+
+| Synthetic input | Expected KQL rows | Expected Sigma result |
+| --- | ---: | --- |
+| User directory | 1 | Match |
+| Different service | 0 | No match |
+| Administrator directory | 1 | Match |
+| A read operation | 0 | No match |
+| Unrelated directory | 0 | No match |
+| Outside the 30-day scan | 0 | — |
+
+A dash means this example has no Sigma assertion.
 
 ## Query (KQL)
+
+[Open query.kql](query.kql)
 
 ```kql
 // TH-2026-0021 vCenter SSO directory entries created by vmdird
@@ -37,7 +67,7 @@ Syslog
 
 A portable [Sigma version](query.sigma.yml) is included for other SIEMs.
 
-## When it fires
+## Investigate a match
 
 1. Identify the affected vCenter appliance and compare the entry timestamp with approved SSO account, group-membership, migration, or recovery changes.
 2. Review the created or modified SSO object and its effective privileges. Disable or remove unauthorized administrator access according to incident-response procedures while preserving relevant logs.
@@ -61,4 +91,5 @@ Requires vCenter Server Appliance vmdir logs forwarded into the Microsoft Sentin
 - <https://attack.mitre.org/techniques/T1098/>
 
 ---
-*Validation level `syntax`: `syntax` means the query passed automated checks but has not been run against live data. Test in your own environment before relying on it.*
+
+Validation level · `syntax`. Offline tests cannot establish live alert volume or coverage in your environment. [Validation history](https://github.com/R0Liii/144ThreatHunter-Queries/actions/workflows/validate.yml)

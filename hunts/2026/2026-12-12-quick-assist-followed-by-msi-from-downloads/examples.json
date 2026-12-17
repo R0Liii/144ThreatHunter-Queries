@@ -1,0 +1,290 @@
+{
+  "id": "TH-2026-0017",
+  "question": "Did an installer reference an MSI in Downloads within ten minutes after Quick Assist in the same Windows logon?",
+  "interpretation": "Each returned installer is paired with its most recent qualifying support start. Temporal proximity is only a lead. Confirm the support ticket and the installer origin.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "Most recent support start wins",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "QuickAssist.exe",
+          "ProcessCommandLine": "test",
+          "DeviceId": "device-1",
+          "DeviceName": "lab-device",
+          "AccountSid": "identity-1",
+          "LogonId": 18,
+          "age_seconds": 600,
+          "FolderPath": "earlier"
+        },
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "QuickAssist.exe",
+          "ProcessCommandLine": "test",
+          "DeviceId": "device-1",
+          "DeviceName": "lab-device",
+          "AccountSid": "identity-1",
+          "LogonId": 18,
+          "age_seconds": 120,
+          "FolderPath": "latest"
+        },
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "msiexec.exe",
+          "ProcessCommandLine": "fixture \"C:\\Lab\\Downloads\\sample.msi\"",
+          "DeviceId": "device-1",
+          "DeviceName": "lab-device",
+          "AccountSid": "identity-1",
+          "LogonId": 18,
+          "age_seconds": 60,
+          "FolderPath": "earlier",
+          "ReportId": 47
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 47,
+          "QuickAssistPath": "latest"
+        }
+      ]
+    },
+    {
+      "case": "Another logon",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "QuickAssist.exe",
+          "ProcessCommandLine": "test",
+          "DeviceId": "device-1",
+          "DeviceName": "lab-device",
+          "AccountSid": "identity-1",
+          "LogonId": 18,
+          "age_seconds": 600,
+          "FolderPath": "earlier"
+        },
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "msiexec.exe",
+          "ProcessCommandLine": "fixture \"C:\\Lab\\Downloads\\sample.msi\"",
+          "DeviceId": "device-1",
+          "DeviceName": "lab-device",
+          "AccountSid": "identity-1",
+          "LogonId": 19,
+          "age_seconds": 60,
+          "FolderPath": "earlier",
+          "ReportId": 47
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Another host",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "QuickAssist.exe",
+          "ProcessCommandLine": "test",
+          "DeviceId": "device-1",
+          "DeviceName": "lab-device",
+          "AccountSid": "identity-1",
+          "LogonId": 18,
+          "age_seconds": 600,
+          "FolderPath": "earlier"
+        },
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "msiexec.exe",
+          "ProcessCommandLine": "fixture \"C:\\Lab\\Downloads\\sample.msi\"",
+          "DeviceId": "other",
+          "DeviceName": "another",
+          "AccountSid": "identity-1",
+          "LogonId": 18,
+          "age_seconds": 60,
+          "FolderPath": "earlier",
+          "ReportId": 47
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Exactly ten minutes",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "QuickAssist.exe",
+          "ProcessCommandLine": "test",
+          "DeviceId": "device-1",
+          "DeviceName": "lab-device",
+          "AccountSid": "identity-1",
+          "LogonId": 18,
+          "age_seconds": 660,
+          "FolderPath": "earlier"
+        },
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "msiexec.exe",
+          "ProcessCommandLine": "fixture \"C:\\Lab\\Downloads\\sample.msi\"",
+          "DeviceId": "device-1",
+          "DeviceName": "lab-device",
+          "AccountSid": "identity-1",
+          "LogonId": 18,
+          "age_seconds": 60,
+          "FolderPath": "earlier",
+          "ReportId": 47
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 47
+        }
+      ]
+    },
+    {
+      "case": "One second late",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "QuickAssist.exe",
+          "ProcessCommandLine": "test",
+          "DeviceId": "device-1",
+          "DeviceName": "lab-device",
+          "AccountSid": "identity-1",
+          "LogonId": 18,
+          "age_seconds": 661,
+          "FolderPath": "earlier"
+        },
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "msiexec.exe",
+          "ProcessCommandLine": "fixture \"C:\\Lab\\Downloads\\sample.msi\"",
+          "DeviceId": "device-1",
+          "DeviceName": "lab-device",
+          "AccountSid": "identity-1",
+          "LogonId": 18,
+          "age_seconds": 60,
+          "FolderPath": "earlier",
+          "ReportId": 47
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Installer first",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "QuickAssist.exe",
+          "ProcessCommandLine": "test",
+          "DeviceId": "device-1",
+          "DeviceName": "lab-device",
+          "AccountSid": "identity-1",
+          "LogonId": 18,
+          "age_seconds": 600,
+          "FolderPath": "earlier"
+        },
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "msiexec.exe",
+          "ProcessCommandLine": "fixture \"C:\\Lab\\Downloads\\sample.msi\"",
+          "DeviceId": "device-1",
+          "DeviceName": "lab-device",
+          "AccountSid": "identity-1",
+          "LogonId": 18,
+          "age_seconds": 620,
+          "FolderPath": "earlier",
+          "ReportId": 47
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Not an MSI",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "QuickAssist.exe",
+          "ProcessCommandLine": "test",
+          "DeviceId": "device-1",
+          "DeviceName": "lab-device",
+          "AccountSid": "identity-1",
+          "LogonId": 18,
+          "age_seconds": 600,
+          "FolderPath": "earlier"
+        },
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "msiexec.exe",
+          "ProcessCommandLine": "fixture C:\\Lab\\Downloads\\sample.txt",
+          "DeviceId": "device-1",
+          "DeviceName": "lab-device",
+          "AccountSid": "identity-1",
+          "LogonId": 18,
+          "age_seconds": 60,
+          "FolderPath": "earlier",
+          "ReportId": 47
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Outside the 7-day scan",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "QuickAssist.exe",
+          "ProcessCommandLine": "test",
+          "DeviceId": "device-1",
+          "DeviceName": "lab-device",
+          "AccountSid": "identity-1",
+          "LogonId": 18,
+          "age_seconds": 778200,
+          "FolderPath": "earlier"
+        },
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "QuickAssist.exe",
+          "ProcessCommandLine": "test",
+          "DeviceId": "device-1",
+          "DeviceName": "lab-device",
+          "AccountSid": "identity-1",
+          "LogonId": 18,
+          "age_seconds": 777720,
+          "FolderPath": "latest"
+        },
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "msiexec.exe",
+          "ProcessCommandLine": "fixture \"C:\\Lab\\Downloads\\sample.msi\"",
+          "DeviceId": "device-1",
+          "DeviceName": "lab-device",
+          "AccountSid": "identity-1",
+          "LogonId": 18,
+          "age_seconds": 777660,
+          "FolderPath": "earlier",
+          "ReportId": 47
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}

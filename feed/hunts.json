@@ -5,6 +5,11 @@
         "CVE-2026-142748"
       ],
       "date": "2026-12-16",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 5,
+        "sigma": 4
+      },
       "id": "TH-2026-0022",
       "kql": "// TH-2026-0022 IIS worker starting MSBuild\n// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.\n// MITRE ATT&CK: T1127\nlet Lookback = 7d;\nDeviceProcessEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"ProcessCreated\"\n| where FileName =~ \"MSBuild.exe\"\n| where InitiatingProcessFileName =~ \"w3wp.exe\"\n| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,\n    ProcessCommandLine, ProcessId, AccountDomain, AccountName, InitiatingProcessFileName,\n    InitiatingProcessFolderPath, InitiatingProcessCommandLine, InitiatingProcessId,\n    InitiatingProcessAccountDomain, InitiatingProcessAccountName,\n    InitiatingProcessIntegrityLevel\n| order by Timestamp desc\n",
       "platforms": [
@@ -26,6 +31,11 @@
         "CVE-2026-123903"
       ],
       "date": "2026-12-16",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 6,
+        "sigma": 5
+      },
       "id": "TH-2026-0021",
       "kql": "// TH-2026-0021 vCenter SSO directory entries created by vmdird\n// Platform: Microsoft Sentinel.\n// MITRE ATT&CK: T1098, T1136.003\nlet Lookback = 30d;\nSyslog\n| where TimeGenerated >= ago(Lookback)\n| where ProcessName =~ \"vmdird\"\n| where SyslogMessage has \"Add Entry\"\n| where SyslogMessage has_any (\"cn=Users\", \"cn=Administrators\")\n| extend ChangeScope = case(\n    SyslogMessage has \"cn=Administrators\", \"Administrator-group directory entry\",\n    \"User-directory entry\")\n| project TimeGenerated, Computer, HostName, HostIP, ProcessName, ProcessID,\n    SeverityLevel, ChangeScope, SyslogMessage\n| order by TimeGenerated desc\n",
       "platforms": [
@@ -45,8 +55,13 @@
     {
       "cves": [],
       "date": "2026-12-15",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 9,
+        "sigma": 8
+      },
       "id": "TH-2026-0020",
-      "kql": "// TH-2026-0020 Deutz updater writing scripts to Windows Startup\n// Platform: Microsoft Defender XDR advanced hunting.\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated if the ingested table uses it.\n// MITRE ATT&CK: T1059.005, T1547.001\nlet Lookback = 30d;\nDeviceFileEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"FileCreated\"\n| where InitiatingProcessFileName =~ \"DeutzUpdateTool.exe\"\n| where FileName startswith \"zz9911\"\n| where FileName endswith \".vbs\" or FileName endswith \".ps1\" or FileName endswith \".lnk\" or FileName endswith \".exe\"\n| where FolderPath contains @\"\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\"\n    or FolderPath contains @\"\\Windows\\SysWOW64\\GroupPolicy\\Machine\\Scripts\\Startup\"\n| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,\n    InitiatingProcessFileName, InitiatingProcessFolderPath, InitiatingProcessCommandLine,\n    InitiatingProcessAccountDomain, InitiatingProcessAccountName\n| order by Timestamp desc\n",
+      "kql": "// TH-2026-0020 Deutz updater writing scripts to Windows Startup\n// Platform: Microsoft Defender XDR advanced hunting.\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated if the ingested table uses it.\n// MITRE ATT&CK: T1059.005, T1547.001\nlet Lookback = 30d;\nDeviceFileEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"FileCreated\"\n| where InitiatingProcessFileName =~ \"DeutzUpdateTool.exe\"\n| where FileName startswith \"zz9911\"\n| where FileName endswith \".vbs\" or FileName endswith \".ps1\" or FileName endswith \".lnk\" or FileName endswith \".exe\"\n| where FolderPath endswith @\"\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\"\n    or FolderPath contains @\"\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\\"\n    or FolderPath endswith @\"\\Windows\\SysWOW64\\GroupPolicy\\Machine\\Scripts\\Startup\"\n    or FolderPath contains @\"\\Windows\\SysWOW64\\GroupPolicy\\Machine\\Scripts\\Startup\\\"\n| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,\n    InitiatingProcessFileName, InitiatingProcessFolderPath, InitiatingProcessCommandLine,\n    InitiatingProcessAccountDomain, InitiatingProcessAccountName\n| order by Timestamp desc\n",
       "platforms": [
         "defender-xdr",
         "sentinel"
@@ -65,6 +80,11 @@
     {
       "cves": [],
       "date": "2026-12-14",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 6,
+        "sigma": 5
+      },
       "id": "TH-2026-0019",
       "kql": "// TH-2026-0019 SQL Server spawning encoded PowerShell\n// Platform: Microsoft Defender XDR advanced hunting.\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated if the ingested table uses it.\n// MITRE ATT&CK: T1059.001\nlet Lookback = 7d;\nDeviceProcessEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"ProcessCreated\"\n| where FileName in~ (\"powershell.exe\", \"pwsh.exe\")\n| where InitiatingProcessFileName =~ \"sqlservr.exe\"\n| where ProcessCommandLine matches regex @\"(?i)(^|[ \\t])-(encodedcommand|enc|e)[ \\t]+\"\n| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,\n    FileName, FolderPath, ProcessId, ProcessCommandLine, InitiatingProcessFileName,\n    InitiatingProcessFolderPath, InitiatingProcessCommandLine, InitiatingProcessAccountDomain,\n    InitiatingProcessAccountName, InitiatingProcessId\n| order by Timestamp desc\n",
       "platforms": [
@@ -86,6 +106,11 @@
         "CVE-2026-142748"
       ],
       "date": "2026-12-13",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 6,
+        "sigma": 5
+      },
       "id": "TH-2026-0018",
       "kql": "// TH-2026-0018 IIS workers creating ASPX files in web roots\n// Platform: Microsoft Defender XDR advanced hunting.\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated if the ingested table uses it.\n// MITRE ATT&CK: T1505.003\nlet Lookback = 7d;\nDeviceFileEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"FileCreated\"\n| where InitiatingProcessFileName =~ \"w3wp.exe\" and FileName endswith \".aspx\"\n// Add your site's physical root if it differs from the default.\n| where FolderPath endswith @\"\\inetpub\\wwwroot\" or FolderPath contains @\"\\inetpub\\wwwroot\\\"\n| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,\n          InitiatingProcessAccountDomain, InitiatingProcessAccountName,\n          InitiatingProcessFolderPath, InitiatingProcessCommandLine, InitiatingProcessId\n| order by Timestamp desc\n",
       "platforms": [
@@ -104,6 +129,11 @@
     {
       "cves": [],
       "date": "2026-12-12",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 8,
+        "sigma": 7
+      },
       "id": "TH-2026-0017",
       "kql": "// TH-2026-0017 Quick Assist followed by MSI from Downloads\n// Microsoft Defender XDR (Defender for Endpoint advanced hunting).\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated.\n// MITRE ATT&CK: T1219.002, T1218.007\nlet Lookback = 7d;\nlet FollowUpWindow = 10m;\nlet QuickAssistStarts =\n    DeviceProcessEvents\n    | where Timestamp >= ago(Lookback + FollowUpWindow)\n    | where ActionType == \"ProcessCreated\" and FileName =~ \"QuickAssist.exe\"\n    | where isnotempty(DeviceId) and isnotempty(AccountSid) and LogonId > 0\n    | project DeviceId, AccountSid, LogonId, QuickAssistTime = Timestamp,\n              QuickAssistPath = FolderPath;\nDeviceProcessEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"ProcessCreated\" and FileName =~ \"msiexec.exe\"\n| where ProcessCommandLine contains @\"\\Downloads\\\"\n| where ProcessCommandLine matches regex @'(?i)\\\\downloads\\\\[^\"\\r\\n]*?\\.msi(?:[\"\\s]|$)'\n| where isnotempty(DeviceId) and isnotempty(AccountSid) and LogonId > 0\n| project Timestamp, DeviceId, DeviceName, ReportId, AccountSid, AccountName,\n          AccountUpn, LogonId, ProcessCommandLine, InitiatingProcessFileName,\n          InitiatingProcessCommandLine, ProcessUniqueId\n| join kind=inner (QuickAssistStarts) on DeviceId, AccountSid, LogonId\n| where Timestamp > QuickAssistTime and Timestamp <= QuickAssistTime + FollowUpWindow\n| summarize arg_max(QuickAssistTime, *) by DeviceId, DeviceName, Timestamp, ReportId\n| project Timestamp, DeviceId, DeviceName, ReportId, AccountSid, AccountName,\n          AccountUpn, LogonId, QuickAssistTime, QuickAssistPath,\n          TimeSinceQuickAssist = Timestamp - QuickAssistTime, ProcessCommandLine,\n          InitiatingProcessFileName, InitiatingProcessCommandLine, ProcessUniqueId\n| order by Timestamp desc\n",
       "platforms": [
@@ -123,6 +153,11 @@
     {
       "cves": [],
       "date": "2026-12-11",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 6,
+        "sigma": 5
+      },
       "id": "TH-2026-0016",
       "kql": "// TH-2026-0016 SystemKiller driver service registry writes\n// Platform: Microsoft Defender XDR\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated if your connected table uses it.\n// MITRE ATT&CK: T1543.003\nlet lookback = 7d;\nlet serviceKeyPattern = @\"^(?:hklm|hkey_local_machine|\\\\registry\\\\machine)\\\\system\\\\(?:currentcontrolset|controlset[0-9]{3})\\\\services\\\\systemkiller$\";\nlet driverPathPattern = @\"(?:^\\s*\"\"?|\\\\)ksldriver\\.sys\"\"?\\s*$\";\nDeviceRegistryEvents\n| where Timestamp >= ago(lookback)\n| where ActionType == \"RegistryValueSet\" and RegistryValueName =~ \"ImagePath\"\n| where tolower(RegistryKey) matches regex serviceKeyPattern\n| where tolower(RegistryValueData) matches regex driverPathPattern\n| project Timestamp, DeviceId, DeviceName, RegistryKey, RegistryValueName, RegistryValueData,\n          PreviousRegistryValueData, InitiatingProcessFileName, InitiatingProcessCommandLine,\n          InitiatingProcessAccountName, InitiatingProcessSHA1, ReportId\n",
       "platforms": [
@@ -141,6 +176,11 @@
     {
       "cves": [],
       "date": "2026-12-01",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 7,
+        "sigma": 6
+      },
       "id": "TH-2026-0007",
       "kql": "// TH-2026-0007 Device-code sign-ins across users from one IP\n// Platform: Microsoft Sentinel, using Microsoft Entra SigninLogs.\n// MITRE ATT&CK: T1528\nlet MinimumUsers = 3;\nSigninLogs\n| where TimeGenerated >= ago(24h)\n| where AuthenticationProtocol =~ \"deviceCode\" and ResultType == \"0\"\n| where isnotempty(AADTenantId) and isnotempty(IPAddress) and isnotempty(UserId)\n| summarize DistinctUsers = dcount(UserId), SignIns = count(),\n    FirstSeen = min(TimeGenerated), LastSeen = max(TimeGenerated),\n    UserNames = make_set_if(UserPrincipalName, isnotempty(UserPrincipalName), 20),\n    AppIds = make_set_if(AppId, isnotempty(AppId), 20),\n    AutonomousSystems = make_set_if(AutonomousSystemNumber, isnotempty(AutonomousSystemNumber), 5)\n    by AADTenantId, IPAddress\n| where DistinctUsers >= MinimumUsers\n| order by DistinctUsers desc, LastSeen desc\n",
       "platforms": [
@@ -159,6 +199,11 @@
     {
       "cves": [],
       "date": "2026-11-30",
+      "examples": {
+        "exchangeAdapter": true,
+        "kql": 7,
+        "sigma": 0
+      },
       "id": "TH-2026-0006",
       "kql": "// TH-2026-0006 Exchange inbox rules that mark and delete mail\n// Platform: Microsoft Sentinel, using Exchange audit events from OfficeActivity.\n// MITRE ATT&CK: T1564.008\nOfficeActivity\n| where TimeGenerated >= ago(7d)\n| where OfficeWorkload =~ \"Exchange\"\n| where Operation in~ (\"New-InboxRule\", \"Set-InboxRule\")\n| where ResultStatus in~ (\"True\", \"Success\", \"Succeeded\")\n| where Parameters has_all (\"MarkAsRead\", \"DeleteMessage\")\n| mv-apply Parameter = parse_json(Parameters) on (\n    extend ParameterName = tostring(Parameter.Name), ParameterValue = tostring(Parameter.Value)\n    | summarize ReadActionCount = countif(ParameterName =~ \"MarkAsRead\" and ParameterValue =~ \"True\"),\n        DeleteActionCount = countif(ParameterName =~ \"DeleteMessage\" and ParameterValue =~ \"True\"),\n        RuleNames = make_set_if(ParameterValue, ParameterName in~ (\"Name\", \"Identity\") and isnotempty(ParameterValue), 8),\n        Mailboxes = make_set_if(ParameterValue, ParameterName =~ \"Mailbox\" and isnotempty(ParameterValue), 8)\n)\n| where ReadActionCount > 0 and DeleteActionCount > 0\n| project TimeGenerated, OrganizationId, OfficeId, Operation, UserId,\n    MailboxOwnerUPN, Mailboxes, RuleNames, ClientIP, ResultStatus\n| order by TimeGenerated desc\n",
       "platforms": [
@@ -177,6 +222,11 @@
     {
       "cves": [],
       "date": "2026-11-29",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 5,
+        "sigma": 4
+      },
       "id": "TH-2026-0005",
       "kql": "// TH-2026-0005 Rogue ScreenConnect client services on Windows\n// Platform: Microsoft Defender XDR\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated.\n// MITRE ATT&CK: T1219.002\nDeviceProcessEvents\n| where Timestamp >= ago(7d)\n| where ActionType == \"ProcessCreated\"\n| where FileName =~ \"UpdateConnect.ClientService.exe\"\n    or (FileName endswith \".ClientService.exe\"\n        and (FolderPath endswith @\"\\ProgramData\\Windows Update Agent\"\n             or FolderPath contains \"\\\\ProgramData\\\\Windows Update Agent\\\\\"\n             or FolderPath contains @\"\\ProgramData\\Windows Update Agent (\"))\n| project Timestamp, DeviceId, DeviceName, ReportId, AccountName, FileName, FolderPath,\n    SHA1, InitiatingProcessFileName, ProcessVersionInfoCompanyName\n| order by Timestamp desc\n",
       "platforms": [
@@ -196,6 +246,11 @@
     {
       "cves": [],
       "date": "2026-11-28",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 8,
+        "sigma": 0
+      },
       "id": "TH-2026-0004",
       "kql": "// TH-2026-0004 Entra service principal sign-ins from new IPs\n// Platform: Microsoft Sentinel / Azure Monitor Logs using TimeGenerated.\n// MITRE ATT&CK: T1078.004\nlet HuntStart = ago(1d);\nlet BaselineStart = HuntStart - 14d;\nlet PriorSources =\n    AADServicePrincipalSignInLogs\n    | where TimeGenerated >= BaselineStart and TimeGenerated < HuntStart\n    | where ResultType in~ (\"0\", \"Success\")\n    | where isnotempty(AADTenantId) and isnotempty(ServicePrincipalId)\n    | extend SourceKey = parse_ipv6(IPAddress)\n    | where isnotempty(SourceKey)\n    | distinct AADTenantId, ServicePrincipalId, SourceKey;\nlet RecentSources =\n    AADServicePrincipalSignInLogs\n    | where TimeGenerated >= HuntStart\n    | where ResultType in~ (\"0\", \"Success\")\n    | where isnotempty(AADTenantId) and isnotempty(ServicePrincipalId)\n    | extend SourceKey = parse_ipv6(IPAddress)\n    | where isnotempty(SourceKey)\n    | summarize FirstSeen=min(TimeGenerated), SignIns=count(),\n        arg_max(TimeGenerated, IPAddress, ServicePrincipalName, AppId,\n            ResourceDisplayName, ServicePrincipalCredentialKeyId, CorrelationId)\n        by AADTenantId, ServicePrincipalId, SourceKey;\nRecentSources\n| join kind=leftanti (PriorSources) on AADTenantId, ServicePrincipalId, SourceKey\n| join kind=inner (\n    PriorSources\n    | summarize BaselineSourceCount=count() by AADTenantId, ServicePrincipalId\n    ) on AADTenantId, ServicePrincipalId\n| project FirstSeen, LastSeen=TimeGenerated, SignIns, IPAddress, BaselineSourceCount,\n    AADTenantId, ServicePrincipalId, ServicePrincipalName, AppId,\n    ResourceDisplayName, ServicePrincipalCredentialKeyId, CorrelationId\n| order by LastSeen desc\n",
       "platforms": [
@@ -214,6 +269,11 @@
     {
       "cves": [],
       "date": "2026-11-27",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 6,
+        "sigma": 5
+      },
       "id": "TH-2026-0003",
       "kql": "// TH-2026-0003 Scheduled tasks launching encoded PowerShell\n// Platform: Microsoft Defender XDR\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated.\n// MITRE ATT&CK: T1053.005, T1059.001\nDeviceProcessEvents\n| where Timestamp >= ago(7d)\n| where ActionType == \"ProcessCreated\"\n| where FileName in~ (\"powershell.exe\", \"pwsh.exe\")\n| where InitiatingProcessFileName =~ \"taskeng.exe\"\n    or (InitiatingProcessFileName =~ \"svchost.exe\"\n        and InitiatingProcessCommandLine matches regex @\"(?i)(^|[ \\t])-s[ \\t]+schedule($|[ \\t])\")\n| where ProcessCommandLine matches regex @\"(?i)(^|[ \\t])-(encodedcommand|enc|e)[ \\t]+\"\n| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,\n    FileName, FolderPath, ProcessId, ProcessCommandLine, InitiatingProcessFileName,\n    InitiatingProcessId, InitiatingProcessCommandLine\n| order by Timestamp desc\n",
       "platforms": [
@@ -234,6 +294,11 @@
     {
       "cves": [],
       "date": "2026-11-26",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 11,
+        "sigma": 10
+      },
       "id": "TH-2026-0001",
       "kql": "// TH-2026-0001 Web server worker processes spawning shells and recon tools\n// Platform: Microsoft Defender XDR advanced hunting.\n// For Microsoft Sentinel, replace Timestamp with TimeGenerated.\n// MITRE ATT&CK: T1505.003, T1059.001, T1059.003, T1033\nlet lookback = 7d;\nlet WebWorkers = dynamic([\"w3wp.exe\", \"httpd.exe\", \"nginx.exe\", \"tomcat.exe\", \"tomcat8.exe\", \"tomcat9.exe\", \"php-cgi.exe\", \"UMWorkerProcess.exe\"]);\nlet SuspiciousChildren = dynamic([\"cmd.exe\", \"powershell.exe\", \"pwsh.exe\", \"whoami.exe\", \"net.exe\", \"net1.exe\", \"nltest.exe\", \"systeminfo.exe\", \"ipconfig.exe\", \"quser.exe\", \"tasklist.exe\", \"certutil.exe\", \"bitsadmin.exe\", \"curl.exe\", \"wget.exe\", \"rundll32.exe\", \"regsvr32.exe\", \"mshta.exe\", \"wmic.exe\", \"reg.exe\", \"schtasks.exe\"]);\nDeviceProcessEvents\n| where Timestamp > ago(lookback)\n| where InitiatingProcessFileName in~ (WebWorkers)\n| where FileName in~ (SuspiciousChildren)\n// ASP.NET compilation noise is csc.exe/cvtres.exe, which are not in the child list.\n// Add known-good parent command lines here after baselining:\n| where not(InitiatingProcessCommandLine has_any (\"<known-good-app-pool>\"))\n| summarize\n    FirstSeen = min(Timestamp),\n    LastSeen = max(Timestamp),\n    Executions = count(),\n    Children = make_set(FileName, 20),\n    SampleCommands = make_set(ProcessCommandLine, 10)\n    by DeviceName, InitiatingProcessFileName, InitiatingProcessCommandLine, AccountName\n| order by Executions desc\n",
       "platforms": [

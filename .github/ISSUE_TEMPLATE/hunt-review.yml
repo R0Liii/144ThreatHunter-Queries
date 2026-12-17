@@ -1,0 +1,32 @@
+name: Reproduce or correct a hunt
+description: Share a synthetic test or a documentation correction with 144 Cybersecurity.
+title: "[Hunt review] "
+body:
+  - type: markdown
+    attributes:
+      value: This report will be public. Use invented examples. Leave out raw logs, credentials, personal details, customer names and live infrastructure.
+  - type: input
+    id: hunt
+    attributes:
+      label: Hunt ID and revision
+      placeholder: TH-2026-0020 and the short commit ID
+    validations:
+      required: true
+  - type: dropdown
+    id: method
+    attributes:
+      label: Method
+      options:
+        - Local synthetic replay
+        - Authorized Defender XDR or Sentinel lab
+        - Sigma backend
+        - Documentation review
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What did you expect and what happened?
+      description: Include relevant field names, a synthetic example and the observed result. Name your engine and version if relevant.
+    validations:
+      required: true

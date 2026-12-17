@@ -1,0 +1,83 @@
+{
+  "id": "TH-2026-0022",
+  "question": "Did an IIS worker start MSBuild as its immediate child?",
+  "interpretation": "Review parent lineage, build inputs and deployment records. This process relationship is independent of a specific vulnerability and can occur in authorized builds.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "IIS direct parent",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "MSBuild.exe",
+          "ProcessCommandLine": "test",
+          "ReportId": 22
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 22
+        }
+      ]
+    },
+    {
+      "case": "Build agent parent",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "build-agent.exe",
+          "FileName": "MSBuild.exe",
+          "ProcessCommandLine": "test",
+          "ReportId": 22
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Mixed case names",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "W3WP.EXE",
+          "FileName": "msbuild.EXE",
+          "ProcessCommandLine": "test",
+          "ReportId": 22
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 22
+        }
+      ]
+    },
+    {
+      "case": "Similar executable name",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "MSBuild.exe.old",
+          "ProcessCommandLine": "test",
+          "ReportId": 22
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Outside the 7-day scan",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "MSBuild.exe",
+          "ProcessCommandLine": "test",
+          "ReportId": 22,
+          "age_seconds": 777660
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}

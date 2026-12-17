@@ -1,10 +1,17 @@
-# TH-2026-0022: IIS worker starting MSBuild
+[144 Cybersecurity](https://144company.com/cyber) · [Hunt library](https://144company.com/threat-hunting#hunt-th-2026-0022) · [Cyber Threat Map](https://144company.com/cyber-map)
 
-**Date:** 2026-12-16 · **Severity:** high · **Status:** experimental · **Validated:** syntax
+# TH-2026-0022 · IIS worker starting MSBuild
 
-**Platforms:** Microsoft Defender XDR, Microsoft Sentinel · **Tables:** `DeviceProcessEvents`
+2026-12-16 · High severity · Experimental
 
-**MITRE ATT&CK:** [T1127](https://attack.mitre.org/techniques/T1127/)
+| Requirement | Details |
+| --- | --- |
+| Platform | Microsoft Defender XDR, Microsoft Sentinel |
+| Telemetry | [`DeviceProcessEvents`](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table) |
+| Time field in this query | `Timestamp` |
+| MITRE ATT&CK | [T1127](https://attack.mitre.org/techniques/T1127/) |
+
+Check the table and field names in your workspace before use. Sentinel requires the relevant connector and populated logs.
 
 ## Why hunt for this
 
@@ -12,10 +19,32 @@ Unit 42 observed NemesIIS exploitation that used an IIS worker process to start 
 
 ## Threat
 
-- **Name:** NemesIIS exploitation
-- **CVEs:** CVE-2026-142748
+- NemesIIS exploitation
+- **CVEs** · CVE-2026-142748
+
+## Investigation question
+
+Did an IIS worker start MSBuild as its immediate child?
+
+Review parent lineage, build inputs and deployment records. This process relationship is independent of a specific vulnerability and can occur in authorized builds.
+
+## Reproduce the checks
+
+The [synthetic events](examples.json) cover a 7-day scan. See the [test method](../../../tests/kql/README.md) for field mappings and limitations.
+
+| Synthetic input | Expected KQL rows | Expected Sigma result |
+| --- | ---: | --- |
+| IIS direct parent | 1 | Match |
+| Build agent parent | 0 | No match |
+| Mixed case names | 1 | Match |
+| Similar executable name | 0 | No match |
+| Outside the 7-day scan | 0 | — |
+
+A dash means this example has no Sigma assertion.
 
 ## Query (KQL)
+
+[Open query.kql](query.kql)
 
 ```kql
 // TH-2026-0022 IIS worker starting MSBuild
@@ -37,7 +66,7 @@ DeviceProcessEvents
 
 A portable [Sigma version](query.sigma.yml) is included for other SIEMs.
 
-## When it fires
+## Investigate a match
 
 1. Confirm the device is an IIS or Exchange server, its patch state, exposed application inventory, and the legitimacy of the IIS application pool involved.
 2. Review the MSBuild command line, project path, created child processes, network activity, and nearby web-server or endpoint alerts for unauthorized execution.
@@ -59,4 +88,5 @@ Scope to known IIS or Exchange servers, retain the direct w3wp.exe parent predic
 - <https://attack.mitre.org/techniques/T1127/>
 
 ---
-*Validation level `syntax`: `syntax` means the query passed automated checks but has not been run against live data. Test in your own environment before relying on it.*
+
+Validation level · `syntax`. Offline tests cannot establish live alert volume or coverage in your environment. [Validation history](https://github.com/R0Liii/144ThreatHunter-Queries/actions/workflows/validate.yml)

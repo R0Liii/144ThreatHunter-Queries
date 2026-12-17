@@ -1,0 +1,232 @@
+{
+  "id": "TH-2026-0001",
+  "question": "Which web worker and account started the selected child processes?",
+  "interpretation": "One group represents a device, worker, command line and account. Count executions separately from distinct child names. The initial filter includes common administration tools.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "Two child executions in one web pool",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "cmd.exe",
+          "ProcessCommandLine": "test",
+          "DeviceName": "lab-web",
+          "AccountName": "web-pool"
+        },
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "whoami.exe",
+          "ProcessCommandLine": "test",
+          "DeviceName": "lab-web",
+          "AccountName": "web-pool",
+          "age_seconds": 120
+        }
+      ],
+      "expect": [
+        {
+          "DeviceName": "lab-web",
+          "Executions": 2,
+          "Children": [
+            "cmd.exe",
+            "whoami.exe"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "Ordinary compiler child",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "csc.exe",
+          "ProcessCommandLine": "test",
+          "DeviceName": "lab-web",
+          "AccountName": "web-pool"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Same child outside the web pool",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "explorer.exe",
+          "FileName": "cmd.exe",
+          "ProcessCommandLine": "test",
+          "DeviceName": "lab-web",
+          "AccountName": "web-pool"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Mixed case Apache worker",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "HTTPD.EXE",
+          "FileName": "PwSh.ExE",
+          "ProcessCommandLine": "test",
+          "DeviceName": "lab-web",
+          "AccountName": "web-pool"
+        }
+      ],
+      "expect": [
+        {
+          "Executions": 1
+        }
+      ]
+    },
+    {
+      "case": "Only the configured worker command is excluded",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "cmd.exe",
+          "ProcessCommandLine": "test",
+          "DeviceName": "lab-web",
+          "AccountName": "web-pool",
+          "InitiatingProcessCommandLine": "<known-good-app-pool>"
+        }
+      ],
+      "expect": [],
+      "sigma": true
+    },
+    {
+      "case": "Listed child ipconfig.exe",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "ipconfig.exe",
+          "ProcessCommandLine": "test",
+          "DeviceName": "lab-web",
+          "AccountName": "web-pool"
+        }
+      ],
+      "expect": [
+        {
+          "Executions": 1,
+          "Children": [
+            "ipconfig.exe"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "Listed child quser.exe",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "quser.exe",
+          "ProcessCommandLine": "test",
+          "DeviceName": "lab-web",
+          "AccountName": "web-pool"
+        }
+      ],
+      "expect": [
+        {
+          "Executions": 1,
+          "Children": [
+            "quser.exe"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "Listed child tasklist.exe",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "tasklist.exe",
+          "ProcessCommandLine": "test",
+          "DeviceName": "lab-web",
+          "AccountName": "web-pool"
+        }
+      ],
+      "expect": [
+        {
+          "Executions": 1,
+          "Children": [
+            "tasklist.exe"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "Listed child wget.exe",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "wget.exe",
+          "ProcessCommandLine": "test",
+          "DeviceName": "lab-web",
+          "AccountName": "web-pool"
+        }
+      ],
+      "expect": [
+        {
+          "Executions": 1,
+          "Children": [
+            "wget.exe"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "Listed child reg.exe",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "reg.exe",
+          "ProcessCommandLine": "test",
+          "DeviceName": "lab-web",
+          "AccountName": "web-pool"
+        }
+      ],
+      "expect": [
+        {
+          "Executions": 1,
+          "Children": [
+            "reg.exe"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "Outside the 7-day scan",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "cmd.exe",
+          "ProcessCommandLine": "test",
+          "DeviceName": "lab-web",
+          "AccountName": "web-pool",
+          "age_seconds": 777660
+        },
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "whoami.exe",
+          "ProcessCommandLine": "test",
+          "DeviceName": "lab-web",
+          "AccountName": "web-pool",
+          "age_seconds": 777720
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}

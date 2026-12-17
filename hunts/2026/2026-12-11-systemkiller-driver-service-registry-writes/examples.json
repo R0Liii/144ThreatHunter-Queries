@@ -1,0 +1,96 @@
+{
+  "id": "TH-2026-0016",
+  "question": "Which service image-path writes pair the specified service with the reported driver file?",
+  "interpretation": "A registry value change identifies configuration activity. Verify the signer, source process and independent driver load records before concluding that a driver ran.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "Current control set",
+      "events": [
+        {
+          "ActionType": "RegistryValueSet",
+          "RegistryKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\SystemKiller",
+          "RegistryValueName": "ImagePath",
+          "RegistryValueData": "C:\\Lab\\ksldriver.sys",
+          "ReportId": 71
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 71
+        }
+      ]
+    },
+    {
+      "case": "Different service",
+      "events": [
+        {
+          "ActionType": "RegistryValueSet",
+          "RegistryKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\SystemKillerCopy",
+          "RegistryValueName": "ImagePath",
+          "RegistryValueData": "C:\\Lab\\ksldriver.sys",
+          "ReportId": 71
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Numbered control set and quoted path",
+      "events": [
+        {
+          "ActionType": "RegistryValueSet",
+          "RegistryKey": "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet002\\Services\\SystemKiller",
+          "RegistryValueName": "ImagePath",
+          "RegistryValueData": "\"C:\\Lab\\ksldriver.sys\"",
+          "ReportId": 71
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 71
+        }
+      ]
+    },
+    {
+      "case": "Different driver",
+      "events": [
+        {
+          "ActionType": "RegistryValueSet",
+          "RegistryKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\SystemKiller",
+          "RegistryValueName": "ImagePath",
+          "RegistryValueData": "another.sys",
+          "ReportId": 71
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Other registry value",
+      "events": [
+        {
+          "ActionType": "RegistryValueSet",
+          "RegistryKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\SystemKiller",
+          "RegistryValueName": "DisplayName",
+          "RegistryValueData": "C:\\Lab\\ksldriver.sys",
+          "ReportId": 71
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Outside the 7-day scan",
+      "events": [
+        {
+          "ActionType": "RegistryValueSet",
+          "RegistryKey": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\SystemKiller",
+          "RegistryValueName": "ImagePath",
+          "RegistryValueData": "C:\\Lab\\ksldriver.sys",
+          "ReportId": 71,
+          "age_seconds": 777660
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}

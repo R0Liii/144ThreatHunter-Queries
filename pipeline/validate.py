@@ -7,9 +7,10 @@ Usage:
 
 Exit code 1 when any hunt has an error. Warnings never fail the run.
 
-The KQL check is a lint, not a full parser: it catches unbalanced brackets, unknown
-tables, a missing time filter and a header that doesn't match the metadata. Testing in a
-real Sentinel or Defender tenant is still the reviewer's job before merge.
+The preliminary KQL lint catches unbalanced brackets, unknown
+tables, a missing time filter and a header that doesn't match the metadata.
+The tests/kql suite also checks schemas and synthetic events.
+Production use requires local review.
 """
 from __future__ import annotations
 

@@ -19,7 +19,7 @@ detection:
     selection_updater:
         Image|endswith: '\DeutzUpdateTool.exe'
     selection_name:
-        TargetFilename|contains: '\zz9911'
+        TargetFilename|re|i: '\\zz9911[^\\]*\.(vbs|ps1|lnk|exe)$'
     selection_startup:
         TargetFilename|contains:
             - '\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup\'

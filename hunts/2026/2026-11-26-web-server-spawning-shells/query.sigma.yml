@@ -41,13 +41,18 @@ detection:
       - '\net1.exe'
       - '\nltest.exe'
       - '\systeminfo.exe'
+      - '\ipconfig.exe'
+      - '\quser.exe'
+      - '\tasklist.exe'
       - '\certutil.exe'
       - '\bitsadmin.exe'
       - '\curl.exe'
+      - '\wget.exe'
       - '\rundll32.exe'
       - '\regsvr32.exe'
       - '\mshta.exe'
       - '\wmic.exe'
+      - '\reg.exe'
       - '\schtasks.exe'
   condition: selection_parent and selection_child
 falsepositives:

@@ -1,0 +1,83 @@
+{
+  "id": "TH-2026-0005",
+  "question": "Where is a remote support client service starting under a lookalike name or path?",
+  "interpretation": "Use the full path and file hash to compare the installation with your approved support inventory. Both a specific product name and an alternate location are covered.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "Observed name",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "services.exe",
+          "FileName": "UpdateConnect.ClientService.exe",
+          "ProcessCommandLine": "test",
+          "FolderPath": "C:\\Lab"
+        }
+      ],
+      "expect": [
+        {
+          "FileName": "UpdateConnect.ClientService.exe"
+        }
+      ]
+    },
+    {
+      "case": "Unrelated client in approved folder",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "services.exe",
+          "FileName": "Example.ClientService.exe",
+          "ProcessCommandLine": "test",
+          "FolderPath": "C:\\Lab"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Client in alternate directory",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "services.exe",
+          "FileName": "Example.ClientService.exe",
+          "ProcessCommandLine": "test",
+          "FolderPath": "C:\\ProgramData\\Windows Update Agent (sample)"
+        }
+      ],
+      "expect": [
+        {
+          "FileName": "Example.ClientService.exe"
+        }
+      ]
+    },
+    {
+      "case": "Non-service file in same directory",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "services.exe",
+          "FileName": "readme.txt",
+          "ProcessCommandLine": "test",
+          "FolderPath": "C:\\ProgramData\\Windows Update Agent (sample)"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Outside the 7-day scan",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "services.exe",
+          "FileName": "UpdateConnect.ClientService.exe",
+          "ProcessCommandLine": "test",
+          "FolderPath": "C:\\Lab",
+          "age_seconds": 777660
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}

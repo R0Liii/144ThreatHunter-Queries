@@ -1,0 +1,90 @@
+{
+  "id": "TH-2026-0018",
+  "question": "Did an IIS worker create an ASPX file under the default web root?",
+  "interpretation": "Compare the file hash, content owner and creation time to the deployment manifest. A file event alone does not establish web execution.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "ASPX in root",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "example.aspx",
+          "FolderPath": "C:\\inetpub\\wwwroot"
+        }
+      ],
+      "expect": [
+        {
+          "FileName": "example.aspx"
+        }
+      ]
+    },
+    {
+      "case": "Different extension",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "example.txt",
+          "FolderPath": "C:\\inetpub\\wwwroot"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Nested directory and uppercase extension",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "Example.ASPX",
+          "FolderPath": "C:\\inetpub\\wwwroot\\site"
+        }
+      ],
+      "expect": [
+        {
+          "FileName": "Example.ASPX"
+        }
+      ]
+    },
+    {
+      "case": "Similarly named directory",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "example.aspx",
+          "FolderPath": "C:\\inetpub\\wwwroot-backup"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Deployment tool",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "InitiatingProcessFileName": "deploy.exe",
+          "FileName": "example.aspx",
+          "FolderPath": "C:\\inetpub\\wwwroot"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Outside the 7-day scan",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "example.aspx",
+          "FolderPath": "C:\\inetpub\\wwwroot",
+          "age_seconds": 777660
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}

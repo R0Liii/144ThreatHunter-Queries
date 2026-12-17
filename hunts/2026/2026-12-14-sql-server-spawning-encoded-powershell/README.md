@@ -1,16 +1,46 @@
-# TH-2026-0019: SQL Server spawning encoded PowerShell
+[144 Cybersecurity](https://144company.com/cyber) · [Hunt library](https://144company.com/threat-hunting#hunt-th-2026-0019) · [Cyber Threat Map](https://144company.com/cyber-map)
 
-**Date:** 2026-12-14 · **Severity:** high · **Status:** experimental · **Validated:** syntax
+# TH-2026-0019 · SQL Server spawning encoded PowerShell
 
-**Platforms:** Microsoft Defender XDR, Microsoft Sentinel · **Tables:** `DeviceProcessEvents`
+2026-12-14 · High severity · Experimental
 
-**MITRE ATT&CK:** [T1059.001](https://attack.mitre.org/techniques/T1059/001/)
+| Requirement | Details |
+| --- | --- |
+| Platform | Microsoft Defender XDR, Microsoft Sentinel |
+| Telemetry | [`DeviceProcessEvents`](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table) |
+| Time field in this query | `Timestamp` |
+| MITRE ATT&CK | [T1059.001](https://attack.mitre.org/techniques/T1059/001/) |
+
+Check the table and field names in your workspace before use. Sentinel requires the relevant connector and populated logs.
 
 ## Why hunt for this
 
 Huntress observed ARTEX-linked activity in which the Microsoft SQL Server process spawned Command Prompt and encoded PowerShell as SYSTEM. This hunt finds the directly observable portion of that behavior: encoded PowerShell launched by sqlservr.exe. Treat a match as an investigation lead; validate SQL Agent jobs, database maintenance, and approved automation before attributing it to malicious activity.
 
+## Investigation question
+
+Which encoded-argument PowerShell processes started directly under SQL Server?
+
+One result is one child process. Review job ownership, database audit records and approved maintenance windows. This check does not inspect script contents.
+
+## Reproduce the checks
+
+The [synthetic events](examples.json) cover a 7-day scan. See the [test method](../../../tests/kql/README.md) for field mappings and limitations.
+
+| Synthetic input | Expected KQL rows | Expected Sigma result |
+| --- | ---: | --- |
+| SQL parent with abbreviated switch | 1 | Match |
+| Other parent | 0 | No match |
+| pwsh with long switch | 1 | Match |
+| No encoded switch | 0 | No match |
+| Switch inside a word | 0 | No match |
+| Outside the 7-day scan | 0 | — |
+
+A dash means this example has no Sigma assertion.
+
 ## Query (KQL)
+
+[Open query.kql](query.kql)
 
 ```kql
 // TH-2026-0019 SQL Server spawning encoded PowerShell
@@ -33,7 +63,7 @@ DeviceProcessEvents
 
 A portable [Sigma version](query.sigma.yml) is included for other SIEMs.
 
-## When it fires
+## Investigate a match
 
 1. Verify whether the SQL Server instance, service account, and timestamp align with an approved SQL Agent job or DBA maintenance record.
 2. Review the complete parent and child command lines, the child account, and nearby process activity on the host. Preserve unexplained commands for incident response.
@@ -56,4 +86,5 @@ Requires Microsoft Defender for Endpoint process creation telemetry. Use the Sen
 - <https://attack.mitre.org/techniques/T1059/001/>
 
 ---
-*Validation level `syntax`: `syntax` means the query passed automated checks but has not been run against live data. Test in your own environment before relying on it.*
+
+Validation level · `syntax`. Offline tests cannot establish live alert volume or coverage in your environment. [Validation history](https://github.com/R0Liii/144ThreatHunter-Queries/actions/workflows/validate.yml)

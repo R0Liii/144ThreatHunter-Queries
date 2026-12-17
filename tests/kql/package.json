@@ -1,0 +1,9 @@
+{
+  "name": "144-cybersecurity-kql-checks",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Offline Kusto schema validation for 144 Cybersecurity",
+  "dependencies": {
+    "@kusto/language-service-next": "12.4.1"
+  }
+}

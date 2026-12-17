@@ -1,0 +1,4 @@
+-r ../../requirements.txt
+duckdb-kql[duckdb]==1.1.4
+duckdb==2.0.1
+pysigma==2.5.0

@@ -1,0 +1,84 @@
+{
+  "id": "TH-2026-0021",
+  "question": "Which vCenter directory service entries were added under Users or Administrators?",
+  "interpretation": "The scope label describes the directory text. Verify the change record, actor and final membership independently. This does not detect all modifications to existing entries.",
+  "window_days": 30,
+  "cases": [
+    {
+      "case": "User directory",
+      "events": [
+        {
+          "ProcessName": "vmdird",
+          "SyslogMessage": "Add Entry cn=test,cn=Users,dc=example,dc=org",
+          "Computer": "lab-server"
+        }
+      ],
+      "expect": [
+        {
+          "ChangeScope": "User-directory entry"
+        }
+      ]
+    },
+    {
+      "case": "Different service",
+      "events": [
+        {
+          "ProcessName": "other",
+          "SyslogMessage": "Add Entry cn=test,cn=Users,dc=example,dc=org",
+          "Computer": "lab-server"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Administrator directory",
+      "events": [
+        {
+          "ProcessName": "vmdird",
+          "SyslogMessage": "Add Entry cn=Administrators,dc=example,dc=org",
+          "Computer": "lab-server"
+        }
+      ],
+      "expect": [
+        {
+          "ChangeScope": "Administrator-group directory entry"
+        }
+      ]
+    },
+    {
+      "case": "A read operation",
+      "events": [
+        {
+          "ProcessName": "vmdird",
+          "SyslogMessage": "Read Entry cn=Users",
+          "Computer": "lab-server"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Unrelated directory",
+      "events": [
+        {
+          "ProcessName": "vmdird",
+          "SyslogMessage": "Add Entry cn=Groups",
+          "Computer": "lab-server"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Outside the 30-day scan",
+      "events": [
+        {
+          "ProcessName": "vmdird",
+          "SyslogMessage": "Add Entry cn=test,cn=Users,dc=example,dc=org",
+          "Computer": "lab-server",
+          "age_seconds": 2764860
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}
