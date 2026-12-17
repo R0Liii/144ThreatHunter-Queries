@@ -352,22 +352,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
       "weight": 2.0
     },
-    "kev:CVE-2026-115731": {
-      "cves": [
-        "CVE-2026-115731"
-      ],
-      "kev": true,
-      "key": "kev:CVE-2026-115731",
-      "publishable": true,
-      "published": "2026-11-17T00:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.265794+00:00",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "summary": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet\u2019s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code on the Puppet Server as the service user by submitting a report containing a crafted rich-data type through a PUT request. If the certificate authority automatically signs requests without strong verification, an unauthenticated network attacker can obtain a valid certificate and exploit the vulnerability.",
-      "title": "CVE-2026-115731 Perforce Puppet Enterprise: Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115731",
-      "weight": 2.0
-    },
     "kev:CVE-2026-120017": {
       "cves": [
         "CVE-2026-120017"
@@ -830,6 +814,22 @@
       "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
       "title": "CVE-2026-145693 Microsoft Exchange Server: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-145705": {
+      "cves": [
+        "CVE-2026-145705"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-145705",
+      "publishable": true,
+      "published": "2026-12-16T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T06:00:19.707492+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+      "title": "CVE-2026-145705 Microsoft Windows: Microsoft Windows Out-of-bounds Read Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
       "weight": 2.0
     },
     "kev:CVE-2026-145717": {
@@ -2551,20 +2551,6 @@
       "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
       "weight": 1.5
     },
-    "url:https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/",
-      "publishable": true,
-      "published": "2026-11-16T23:00:55+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:04.696315+00:00",
-      "source": "Unit 42",
-      "summary": "We uncover a Southeast Asian cyberespionage campaign deploying PerfectPioneer RAT, modular KUKURAT and stealth HTTP/3 C2 communication channels. The post QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments appeared first on Unit 42 .",
-      "title": "QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments",
-      "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/",
-      "weight": 1.5
-    },
     "url:https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/": {
       "cves": [
         "CVE-2026-123633"
@@ -2593,6 +2579,20 @@
       "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
       "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
       "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+      "weight": 1.5
+    },
+    "url:https://unit42.paloaltonetworks.com/future-of-oauth-threats/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+      "publishable": true,
+      "published": "2026-12-16T23:00:45+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T06:00:23.313205+00:00",
+      "source": "Unit 42",
+      "summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42\u2019s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .",
+      "title": "The Future of OAuth Threats",
+      "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
       "weight": 1.5
     },
     "url:https://unit42.paloaltonetworks.com/incident-response-tipping-point/": {
@@ -4287,6 +4287,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "publishable": true,
+      "published": "2026-12-16T21:37:40+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T06:00:24.076803+00:00",
+      "source": "BleepingComputer",
+      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/": {
       "cves": [],
       "kev": false,
@@ -4439,6 +4453,20 @@
       "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
       "title": "Liberty Mutual investigates data breach after hackers email customers",
       "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "publishable": true,
+      "published": "2026-12-16T22:32:21+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T06:00:24.076800+00:00",
+      "source": "BleepingComputer",
+      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/": {
@@ -5271,6 +5299,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "publishable": true,
+      "published": "2026-12-17T01:34:34+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T06:00:24.076792+00:00",
+      "source": "BleepingComputer",
+      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/": {
       "cves": [],
       "kev": false,
@@ -5816,6 +5858,43 @@
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability&nbsp; These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while",
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog": {
+      "cves": [
+        "CVE-2022-0342",
+        "CVE-2022-26771",
+        "CVE-2022-32793",
+        "CVE-2023-45648",
+        "CVE-2024-25608",
+        "CVE-2024-3157",
+        "CVE-2024-37152",
+        "CVE-2024-38474",
+        "CVE-2025-29927",
+        "CVE-2025-4123",
+        "CVE-2025-4388",
+        "CVE-2025-4576",
+        "CVE-2025-46337",
+        "CVE-2025-54249",
+        "CVE-2026-120017",
+        "CVE-2026-131524",
+        "CVE-2026-142383",
+        "CVE-2026-145705",
+        "CVE-2026-41225",
+        "CVE-2026-58072",
+        "CVE-2026-58073",
+        "CVE-2026-86934"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "publishable": true,
+      "published": "2026-12-16T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T06:00:21.789967+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability&nbsp; CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability&nbsp;&nbsp; CVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability&nbsp;&nbsp; CVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability&nbsp; CVE-2024-25608 Liferay Portal and DXP Open Redirect Vulnerability&nbsp; CVE-2024-37152 Argo Project Argo CD Improper Authentication Vulnerability&nbsp; CVE-2024-38474 Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability&nbsp; CVE-2025-4123 Grafana Cross-Site Scripting and Open Redirect Vulnerability&nbsp; CVE-2025-4388 Liferay Portal and DXP Cross-Site Scripting Vulnerability&nbsp; CVE-2025-4576 Liferay Portal and DXP Cross-Site Scripting Vulnerabil",
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
       "weight": 1.8
     },
     "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01": {
@@ -7248,20 +7327,6 @@
       "url": "https://www.huntress.com/blog/why-resilience-has-to-come-first",
       "weight": 1.4
     },
-    "url:https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
-      "publishable": true,
-      "published": "2026-11-17T00:08:41+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.734775+00:00",
-      "source": "Microsoft Security Blog",
-      "summary": "Microsoft Threat Intelligence observed a high-volume phishing campaign using Microsoft 365 outage-themed lures to target organizations across multiple sectors worldwide. The post High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors appeared first on Microsoft Security Blog .",
-      "title": "High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
-      "weight": 1.5
-    },
     "url:https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/": {
       "cves": [],
       "kev": false,
@@ -7490,5 +7555,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-16T21:10:31.975748+00:00"
+  "updated": "2026-12-17T06:00:24.291731+00:00"
 }
