@@ -23,6 +23,11 @@ detection:
             - '/find'
             - '/head'
             - '/tar'
+            - '\\cat'
+            - '\\grep'
+            - '\\find'
+            - '\\head'
+            - '\\tar'
     selection_runtime:
         ParentImage|endswith:
             - '/php-fpm'
@@ -31,6 +36,12 @@ detection:
             - '/node'
             - '/sh'
             - '/bash'
+            - '\\php-fpm'
+            - '\\php-cgi'
+            - '\\java'
+            - '\\node'
+            - '\\sh'
+            - '\\bash'
     selection_artifact:
         CommandLine|contains:
             - '.env'
