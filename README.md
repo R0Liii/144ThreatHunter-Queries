@@ -28,6 +28,7 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 <!-- latest-hunts:start -->
 | Date | ID | Hunt | ATT&CK | Severity |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | [TH-2026-0023](hunts/2026/2026-12-17-startup-vbscript-zz9911) | Startup VBScript with zz9911 campaign naming | T1059.005, T1547.001 | high |
 | 2026-12-16 | [TH-2026-0022](hunts/2026/2026-12-16-iis-worker-starting-msbuild) | IIS worker starting MSBuild | T1127 | high |
 | 2026-12-16 | [TH-2026-0021](hunts/2026/2026-12-16-vcenter-sso-directory-entry-creation) | vCenter SSO directory entries created by vmdird | T1098, T1136.003 | high |
 | 2026-12-15 | [TH-2026-0020](hunts/2026/2026-12-15-deutz-updater-writing-startup-scripts) | Deutz updater writing scripts to Windows Startup | T1059.005, T1547.001 | high |
@@ -37,7 +38,6 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 | 2026-12-11 | [TH-2026-0016](hunts/2026/2026-12-11-systemkiller-driver-service-registry-writes) | SystemKiller driver service registry writes | T1543.003 | high |
 | 2026-12-01 | [TH-2026-0007](hunts/2026/2026-12-01-device-code-sign-ins-across-users-from-one-ip) | Device-code sign-ins across users from one IP | T1528 | medium |
 | 2026-11-30 | [TH-2026-0006](hunts/2026/2026-11-30-exchange-inbox-rules-that-mark-and-delete-mail) | Exchange inbox rules that mark and delete mail | T1564.008 | medium |
-| 2026-11-29 | [TH-2026-0005](hunts/2026/2026-11-29-rogue-screenconnect-client-services-on-windows) | Rogue ScreenConnect client services on Windows | T1219.002 | medium |
 <!-- latest-hunts:end -->
 
 ## Use a hunt

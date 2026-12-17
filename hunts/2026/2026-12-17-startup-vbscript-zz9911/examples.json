@@ -1,0 +1,78 @@
+{
+  "id": "TH-2026-0023",
+  "question": "Did Windows Script Host launch a zz9911-named script from the all-users Startup folder?",
+  "interpretation": "A match is the campaign-specific Startup execution pattern reported by Microsoft. Validate the exact script, updater release history, and approved startup automation; the fixtures exercise direct script-host execution only.",
+  "window_days": 30,
+  "cases": [
+    {
+      "case": "Matching Windows Script Host startup execution",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "wscript.exe",
+          "ProcessCommandLine": "wscript.exe C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\zz9911v10.vbs",
+          "ReportId": 2301
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 2301
+        }
+      ]
+    },
+    {
+      "case": "Startup script without campaign name",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "wscript.exe",
+          "ProcessCommandLine": "wscript.exe C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\maintenance.vbs",
+          "ReportId": 2302
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Case-insensitive cscript boundary",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "CSCRIPT.EXE",
+          "ProcessCommandLine": "CSCRIPT.EXE C:\\PROGRAMDATA\\MICROSOFT\\WINDOWS\\START MENU\\PROGRAMS\\STARTUP\\ZZ9911_BEACON.VBS",
+          "ReportId": 2303
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 2303
+        }
+      ]
+    },
+    {
+      "case": "Campaign name outside Startup",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "wscript.exe",
+          "ProcessCommandLine": "wscript.exe C:\\Temp\\zz9911v10.vbs",
+          "ReportId": 2304
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Stale matching event",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "wscript.exe",
+          "ProcessCommandLine": "wscript.exe C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\zz9911v10.vbs",
+          "ReportId": 2305,
+          "age_seconds": 2592060
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "TH-2026-0023",
+  "title": "Startup VBScript with zz9911 campaign naming",
+  "date": "2026-12-17",
+  "author": "Jose (R0Liii)",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceProcessEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0002",
+      "TA0003"
+    ],
+    "techniques": [
+      "T1059.005",
+      "T1547.001"
+    ]
+  },
+  "threat": {
+    "name": "SerDia updater supply-chain attack",
+    "cves": [],
+    "actors": []
+  },
+  "summary": "Microsoft observed the SerDia supply-chain attack use Windows Script Host to launch zz9911-named VBScript payloads from the all-users Startup folder at sign-in. This hunt identifies that specific execution pattern in endpoint process telemetry. A match is an investigation lead: validate the script path, updater history, and approved startup automation before attributing it to the campaign.",
+  "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table",
+    "https://attack.mitre.org/techniques/T1059/005/",
+    "https://attack.mitre.org/techniques/T1547/001/"
+  ],
+  "false_positives": [
+    "Authorized Windows Script Host automation that intentionally runs a zz9911-named script from the all-users Startup folder.",
+    "Forensic or incident-response activity that recreates the reported startup-script path for evidence preservation or testing."
+  ],
+  "tuning": "Requires Microsoft Defender for Endpoint process creation telemetry. Use the Sentinel variant only where DeviceProcessEvents is ingested. Retain the Windows Script Host image, all-users Startup-path, and zz9911-name constraints together. Start with a 30-day lookback because the reported payloads can execute at a later sign-in. Validate the script contents, software-distribution history, and approved automation before allowlisting. This hunt does not detect renamed payloads or execution when process telemetry is unavailable.",
+  "triage": [
+    "Confirm the process command line and script path, preserve the script and endpoint timeline, and determine whether the device received the affected Deutz update or an internal mirror.",
+    "Review the Startup folder, Group Policy Startup scripts, and nearby wscript.exe, cscript.exe, PowerShell, rundll32, file, and network events for related activity.",
+    "Assess credentials and sessions available on the device, follow the incident-response process to contain confirmed malicious execution, and validate approved startup automation with the system owner."
+  ],
+  "validated": "syntax"
+}
