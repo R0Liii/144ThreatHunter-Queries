@@ -12,6 +12,8 @@ python -m unittest discover -s tests
 python tests/kql/replay.py --require-all
 ```
 
+Run `python tests/kql/map_examples.py` separately to check six frozen Cyber Threat Map templates. The [coverage report](../../research/2026-12-17-map-coverage.md) separates the saved map audit from ongoing checks. CQL patterns and guards are checked in isolation.
+
 ## What the checks mean
 
 - **Tables and types.** [check.cjs](check.cjs) uses [Microsoft's Kusto language service](https://www.npmjs.com/package/@kusto/language-service-next) to parse each original query using only its declared tables and a [field subset](schemas.json). A broken statement and an unknown column must both fail. The subset contains the fields needed by the tests. Check the linked Microsoft table references in each hunt before extending it.

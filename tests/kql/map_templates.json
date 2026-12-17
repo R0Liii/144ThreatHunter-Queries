@@ -1,0 +1,32 @@
+[
+  {
+    "id": "inventory",
+    "kql": "DeviceTvmSoftwareVulnerabilities\n| where CveId == \"CVE-2099-99999\"\n| project DeviceId, DeviceName, OSPlatform, SoftwareVendor, SoftwareName, SoftwareVersion, CveId, VulnerabilitySeverityLevel\n| take 500",
+    "cql": "#event_simpleName=ProcessRollup2\n| test(1 == 0)\n| table([@timestamp, aid, ComputerName, ImageFileName, CommandLine], limit=500)"
+  },
+  {
+    "id": "report",
+    "kql": "let IndicatorDomains = dynamic([]);\nlet Lookback = 7d;\nDeviceNetworkEvents\n| where Timestamp > ago(Lookback)\n| where array_length(IndicatorDomains) > 0\n| extend ObservedHost = tolower(tostring(parse_url(iff(RemoteUrl startswith \"http\", RemoteUrl, strcat(\"https://\", RemoteUrl))).Host))\n| where ObservedHost in~ (IndicatorDomains)\n| project Timestamp, DeviceId, DeviceName, RemoteUrl, RemoteIP, RemotePort, InitiatingProcessFileName, InitiatingProcessCommandLine, ReportId\n| take 500",
+    "cql": "#event_simpleName=ProcessRollup2\n| test(1 == 0)\n| table([@timestamp, aid, ComputerName, ImageFileName, CommandLine], limit=500)"
+  },
+  {
+    "id": "outage",
+    "kql": "let IndicatorDomains = dynamic([]);\nlet Lookback = 7d;\nDeviceNetworkEvents\n| where Timestamp > ago(Lookback)\n| where array_length(IndicatorDomains) > 0\n| extend ObservedHost = tolower(tostring(parse_url(iff(RemoteUrl startswith \"http\", RemoteUrl, strcat(\"https://\", RemoteUrl))).Host))\n| where ObservedHost in~ (IndicatorDomains)\n| project Timestamp, DeviceId, DeviceName, RemoteUrl, RemoteIP, RemotePort, InitiatingProcessFileName, InitiatingProcessCommandLine, ReportId\n| take 500",
+    "cql": "#event_simpleName=ProcessRollup2\n| test(1 == 0)\n| table([@timestamp, aid, ComputerName, ImageFileName, CommandLine], limit=500)"
+  },
+  {
+    "id": "file",
+    "kql": "union\n (DeviceProcessEvents | where Timestamp > ago(7d) | extend ObservableText = strcat(ProcessCommandLine, \" \", FolderPath, \" \", FileName)),\n (DeviceFileEvents | where Timestamp > ago(7d) | extend ObservableText = strcat(FolderPath, \" \", FileName))\n| where ObservableText contains \"example.lab.txt\"\n| project Timestamp, DeviceId, DeviceName, ActionType, FileName, FolderPath, SHA256, ObservableText, InitiatingProcessFileName, InitiatingProcessCommandLine, ReportId\n| take 500",
+    "cql": "#event_simpleName=ProcessRollup2\n| (CommandLine=/(example\\.lab\\.txt)/i OR ImageFileName=/(example\\.lab\\.txt)/i)\n| table([@timestamp, aid, ComputerName, ImageFileName, CommandLine, SHA256HashData], limit=500)"
+  },
+  {
+    "id": "hash",
+    "kql": "union\n (DeviceProcessEvents | where Timestamp > ago(7d) | extend ObservableText = strcat(ProcessCommandLine, \" \", FolderPath, \" \", FileName)),\n (DeviceFileEvents | where Timestamp > ago(7d) | extend ObservableText = strcat(FolderPath, \" \", FileName))\n| where SHA256 in~ (\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\")\n| project Timestamp, DeviceId, DeviceName, ActionType, FileName, FolderPath, SHA256, ObservableText, InitiatingProcessFileName, InitiatingProcessCommandLine, ReportId\n| take 500",
+    "cql": "#event_simpleName=ProcessRollup2\n| (SHA256HashData=/^(aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa)$/i)\n| table([@timestamp, aid, ComputerName, ImageFileName, CommandLine, SHA256HashData], limit=500)"
+  },
+  {
+    "id": "agent",
+    "kql": "AWSCloudTrail\n| where TimeGenerated > ago(7d)\n| where UserAgent in~ (\"lab-client/1\")\n| project TimeGenerated, EventName, EventSource, SourceIpAddress, UserAgent\n| take 500",
+    "cql": "userAgent=/^(lab-client\\/1)$/i\n| table([@timestamp, eventName, eventSource, sourceIPAddress, userAgent], limit=500)"
+  }
+]
