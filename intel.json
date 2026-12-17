@@ -544,6 +544,22 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
       "weight": 2.0
     },
+    "kev:CVE-2026-133146": {
+      "cves": [
+        "CVE-2026-133146"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-133146",
+      "publishable": true,
+      "published": "2026-12-17T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:14.444961+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+      "title": "CVE-2026-133146 Ping Identity PingAM: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "weight": 2.0
+    },
     "kev:CVE-2026-133275": {
       "cves": [
         "CVE-2026-133275"
@@ -862,6 +878,38 @@
       "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
       "title": "CVE-2026-147577 Fortinet FortiAnalyzer and FortiManager: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-151754": {
+      "cves": [
+        "CVE-2026-151754"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-151754",
+      "publishable": true,
+      "published": "2026-12-17T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:14.444944+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "title": "CVE-2026-151754 Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-154269": {
+      "cves": [
+        "CVE-2026-154269"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-154269",
+      "publishable": true,
+      "published": "2026-12-17T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:14.444957+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "title": "CVE-2026-154269 Drupal Core: Drupal Core Missing Authorization Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
       "weight": 2.0
     },
     "kev:CVE-2026-23871": {
@@ -1207,6 +1255,20 @@
       "url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
       "weight": 1.5
     },
+    "url:https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "publishable": true,
+      "published": "2026-12-17T19:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:18.221993+00:00",
+      "source": "Cisco Talos",
+      "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
+      "title": "Pour one out for our incident response friends",
+      "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "weight": 1.5
+    },
     "url:https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/": {
       "cves": [],
       "kev": false,
@@ -1485,6 +1547,20 @@
       "summary": "The bill, released at the start of the state\u2019s new legislative session, mandates that AI developers publish periodic reports documenting how much time they spend on model safety efforts and retain independent third-parties to assess them.",
       "title": "California lawmakers push aggressive new AI safety legislation",
       "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/canada-alberta-cyberattack-data": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/canada-alberta-cyberattack-data",
+      "publishable": true,
+      "published": "2026-12-17T17:45:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:19.533810+00:00",
+      "source": "The Record",
+      "summary": "More than five million residents of Canada\u2019s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
+      "title": "Canada\u2019s Alberta province says citizen data stolen during cyberattack",
+      "url": "https://therecord.media/canada-alberta-cyberattack-data",
       "weight": 1.0
     },
     "url:https://therecord.media/china-anthropic-mythos-kimi": {
@@ -2311,6 +2387,20 @@
       "summary": "Transnet Port Terminals (TPT) said in a statement that malicious software discovered on Friday prompted them to take the NAVIS terminal operating system offline.",
       "title": "South Africa port operator declares Force Majeure after cyberattack",
       "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+      "publishable": true,
+      "published": "2026-12-17T19:33:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:19.533799+00:00",
+      "source": "The Record",
+      "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
+      "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+      "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
       "weight": 1.0
     },
     "url:https://therecord.media/spyware-pegasus-poland-israel": {
@@ -3493,6 +3583,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "publishable": true,
+      "published": "2026-12-17T20:19:23+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:19.407645+00:00",
+      "source": "BleepingComputer",
+      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/": {
       "cves": [],
       "kev": false,
@@ -4101,6 +4205,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "publishable": true,
+      "published": "2026-12-17T15:29:51+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:19.407663+00:00",
+      "source": "BleepingComputer",
+      "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+      "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy",
+      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/": {
       "cves": [],
       "kev": false,
@@ -4113,6 +4231,20 @@
       "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
       "title": "German drugstore dm discloses Bazaarvoice customer data breach",
       "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "publishable": true,
+      "published": "2026-12-17T17:32:37+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:19.407659+00:00",
+      "source": "BleepingComputer",
+      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/": {
@@ -5033,6 +5165,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "publishable": true,
+      "published": "2026-12-17T16:38:25+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:19.407661+00:00",
+      "source": "BleepingComputer",
+      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/": {
       "cves": [],
       "kev": false,
@@ -5129,6 +5275,20 @@
       "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
       "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
       "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "publishable": true,
+      "published": "2026-12-17T19:24:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:19.407656+00:00",
+      "source": "BleepingComputer",
+      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/": {
@@ -6733,6 +6893,171 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
       "weight": 1.8
     },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01": {
+      "cves": [
+        "CVE-2026-147536"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+      "publishable": true,
+      "published": "2026-12-17T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:16.246495+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password Recovery Mechanism for Forgotten Password Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: India Vulnerabilities CVE-2026-147536 In all versions of Crebri ERP, an unauthenticated attacker can access the password reset token for any user allowing them to reset the password and takeover accounts. Read More 1 Affected Product Crebri Technologies ERP vers:all/* Product Status: known_affected Remediations No fix planned Crebri Technologies has not responded to requests to work with CISA to mitigate this vulnerability. Users of affected versions of ERP are invited to contact Crebri Technologies custome",
+      "title": "Crebri Technologies ERP",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02": {
+      "cves": [
+        "CVE-2026-134590",
+        "CVE-2026-134906",
+        "CVE-2026-134911",
+        "CVE-2026-140328",
+        "CVE-2026-140438",
+        "CVE-2026-140439",
+        "CVE-2026-141678",
+        "CVE-2026-144494",
+        "CVE-2026-144495",
+        "CVE-2026-146742",
+        "CVE-2026-146745",
+        "CVE-2026-146852",
+        "CVE-2026-147462",
+        "CVE-2026-147468",
+        "CVE-2026-147469",
+        "CVE-2026-149190"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+      "publishable": true,
+      "published": "2026-12-17T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:16.246493+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469, CVE-2026-149190) CVSS Vendor Equipment v3 9.8 DPS Telecom NetGuardian832-G5 12 Vulnerabilities Stack-based Buffer Overflow, Plaintext Storage of a Password, Authentication Bypass by Spoofing, Out-of-bounds Write, Missing Authentication for Critical Function, Integer Overflow or Wraparound, Cleartext Transmission of Sensitive Information, Out-of-bounds Read, Use of a Broken or Risky Cryptographic Algorithm, Use of Hard-coded Cryptographic Key, Allocation of Resources Without Limits or Throttling, I",
+      "title": "DPS Telecom NetGuardian832-G5",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03": {
+      "cves": [
+        "CVE-2026-146833"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+      "publishable": true,
+      "published": "2026-12-17T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:16.246477+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway &gt;=8.3.0|&lt;=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-146833 Ignition does not correctly enforce the Legacy Database Access client permission on certain database operations. An authenticated Vision client user who lacks this permission could perform unauthorized database operations, including writes, on database connections available to the project. Read More 1 Affected Product Inductive Automation Ignition Gateway &gt;=8.3.0|&lt;=8.3.10 Product Status:",
+      "title": "Inductive Automation Ignition",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04": {
+      "cves": [
+        "CVE-2026-123793"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+      "publishable": true,
+      "published": "2026-12-17T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:16.246510+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1 Vulnerability Exposed Dangerous Method or Function Background Critical Infrastructure Sectors: Critical Manufacturing, Chemical Countries/Areas Deployed: Worldwide Company Headquarters Location: Australia Vulnerabilities CVE-2026-123793 An unauthenticated attacker can fully view and modify the device's network and Modbus configuration through unprotected web-based interfaces. Read More 1 Affected Product LPD-MAX LPD-503 vers:all/* Product Status: known_affected Remediations None available LPD-MAX has not responded to requests to work with CISA to mitigate this vulnerability. Users of affected versions of LPD-503 are invited to contact LPD-MAX customer support for additional informa",
+      "title": "LPD-MAX LPD-503",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05": {
+      "cves": [
+        "CVE-2026-147700"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+      "publishable": true,
+      "published": "2026-12-17T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:16.246491+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware &lt;2.3.0.1R1 (CVE-2026-147700) CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Server Firmware 1 Vulnerability Improper Link Resolution Before File Access ('Link Following') Background Critical Infrastructure Sectors: Communications, Critical Manufacturing, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-147700 The dsrcts_server service listens on TCP port 8887 without authentication. It accepts a port number and data from network requests and uses them to create files under /var/run/. The service runs with root privileges and does not validate existing symbolic links before writing to files. Co",
+      "title": "Lantronix Inc. EDS5000",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06": {
+      "cves": [
+        "CVE-2026-144285"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+      "publishable": true,
+      "published": "2026-12-17T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:16.246506+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router &lt;=V1.0.1.7563 (CVE-2026-144285) CVSS Vendor Equipment v3 10 Netis Systems MW5360 Router 1 Vulnerability Hidden Functionality Background Critical Infrastructure Sectors: Commercial Facilities, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities CVE-2026-144285 The affected product contains a hidden, undocumented function in its web management interface, which could allow an unauthenticated remote attacker to gain full administrative control of the device, execute arbitrary commands, and disrupt network connectivity. Read More 1 Affected Product Netis Systems MW5360 Router &lt;=V1.0.1.7563 Product Status: known_affected Remediations None available N",
+      "title": "Netis Systems MW5360",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07": {
+      "cves": [
+        "CVE-2026-134905",
+        "CVE-2026-146410"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+      "publishable": true,
+      "published": "2026-12-17T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:16.246498+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT &lt;=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410) CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT 2 Vulnerabilities Use of Hard-coded Credentials, Hidden Functionality Background Critical Infrastructure Sectors: Communications, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities Expand All + CVE-2026-134905 The affected product ships with hard-coded default credentials for the administrative interface, including the super-user credential and the administrator credential. An attacker who knows or guesses these credentials can authenticate to the web management interface, or use the de",
+      "title": "Tenda Technology Co. HG15",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08": {
+      "cves": [
+        "CVE-2026-147761"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+      "publishable": true,
+      "published": "2026-12-17T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:16.246500+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router &lt;=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') Background Critical Infrastructure Sectors: Communications, Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities CVE-2026-147761 The Tozed ZLT X300 5G CPE router contains an OS command injection vulnerability in the TR-069/CWMP client daemon. A specified parameter is passed unsanitized, which constructs a shell command. An attacker operating a rogue LTE base station using SDR hardware can impersonate the carrier's Auto Configuration Server (ACS) and inject arb",
+      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09": {
+      "cves": [
+        "CVE-2026-149932",
+        "CVE-2026-149933",
+        "CVE-2026-149934",
+        "CVE-2026-149935",
+        "CVE-2026-149936",
+        "CVE-2026-149937"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "publishable": true,
+      "published": "2026-12-17T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:16.246502+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) &gt;=All versions|&lt;3.2.0 () CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentication for Critical Function, Improper Verification of Cryptographic Signature, Use of Hard-coded Credentials, Cross-Site Request Forgery (CSRF), Use of Hard-coded Cryptographic Key Background Critical Infrastructure Sectors: Communications, Energy, Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-149932 TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authenti",
+      "title": "Tycon Systems TPDIN-SC48-20",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "weight": 1.8
+    },
     "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01": {
       "cves": [
         "CVE-2026-128050",
@@ -6800,6 +7125,40 @@
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3 5.3 Advance Care IP Nurse Call System (web management interface) 1 Vulnerability Missing Authorization Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Australia, New Zealand, Singapore, and Canada Company Headquarters Location: Australia Vulnerabilities CVE-2026-146700 The Advance Care IP Nurse Call System web management interface contains a missing authorization vulnerability. Certain configuration functions do not enforce authentication, which could allow an unauthenticated remote attacker to modify device settings, including the system time. Read More 1 Affected Product Advance Care IP Nurse Call System (web management i",
       "title": "Advance Care IP Nurse Call System",
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01": {
+      "cves": [
+        "CVE-2026-125131",
+        "CVE-2026-44031"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+      "publishable": true,
+      "published": "2026-12-17T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:16.246504+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit &lt;3.6.9, &lt;3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 Vulnerabilities Out-of-bounds Read, Allocation of Resources Without Limits or Throttling Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-125131 Affected versions of DCMTK do not release previously allocated memory when an A-ASSOCIATE request contains duplicate User-Identity Negotiation sub-items. Because this data is processed before the association is accepted, a remote, unauthenticated attacker could trigger a memory leak during association parsing. Repeated requests could contribute to gradual memor",
+      "title": "OFFIS DCMTK",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02": {
+      "cves": [
+        "CVE-2026-1234",
+        "CVE-2026-12345"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+      "publishable": true,
+      "published": "2026-12-17T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-17T20:37:16.246508+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer &lt;=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All + CVE-2026-1234 A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file. Read More 1 Affected Product Oxford Instruments Imaris Viewer &lt;=11.01 Product Status: known_af",
+      "title": "Oxford Instruments Imaris Viewer",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
       "weight": 1.8
     },
     "url:https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide": {
@@ -7252,20 +7611,6 @@
       "url": "https://www.huntress.com/blog/why-resilience-has-to-come-first",
       "weight": 1.4
     },
-    "url:https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
-      "publishable": true,
-      "published": "2026-11-17T18:14:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.734772+00:00",
-      "source": "Microsoft Security Blog",
-      "summary": "Read about updates to Microsoft Perception and the new Microsoft Security cyber stack to defend against threats, secure agents, and protect your digital estate. The post Security for the agentic era, powered by Microsoft Perception appeared first on Microsoft Security Blog .",
-      "title": "Security for the agentic era, powered by Microsoft Perception",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
-      "weight": 1.5
-    },
     "url:https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/": {
       "cves": [],
       "kev": false,
@@ -7466,5 +7811,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-17T15:09:24.780829+00:00"
+  "updated": "2026-12-17T20:37:19.534031+00:00"
 }
