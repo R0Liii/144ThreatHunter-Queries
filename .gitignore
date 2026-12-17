@@ -5,3 +5,5 @@ pick.json
 pr_body.md
 intel/
 validation.json
+
+/tests/kql/node_modules/

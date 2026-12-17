@@ -48,6 +48,10 @@ folder under `hunts/YYYY/YYYY-MM-DD-slug/`. The date and ID must match the branc
 
 - Add `hunt.yml` using the repository schema and `query.kql` for a bounded read-only log query.
   Include source citations, false positives, tuning and triage. Use `experimental` and `syntax`.
+- Write `examples.json` alongside each query. Follow [the fixture guide](tests/kql/README.md)
+  and use only invented events. Supply a matching case, realistic near miss, time or grouping boundary
+  and stale case. Check the declared table fields against `tests/kql/schemas.json`. Report missing
+  schema coverage separately. Keep it outside a cloud hunt draft.
 - Include `query.sigma.yml` only when it represents the same logic.
 - Leave generated files to the release workflow. Do not add social content or edit other hunts.
 

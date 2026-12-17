@@ -1,0 +1,102 @@
+{
+  "id": "TH-2026-0019",
+  "question": "Which encoded-argument PowerShell processes started directly under SQL Server?",
+  "interpretation": "One result is one child process. Review job ownership, database audit records and approved maintenance windows. This check does not inspect script contents.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "SQL parent with abbreviated switch",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "sqlservr.exe",
+          "FileName": "powershell.exe",
+          "ProcessCommandLine": "fixture -Enc [redacted]",
+          "DeviceName": "lab-01",
+          "ReportId": 15
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 15
+        }
+      ]
+    },
+    {
+      "case": "Other parent",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "other.exe",
+          "FileName": "powershell.exe",
+          "ProcessCommandLine": "fixture -Enc [redacted]",
+          "DeviceName": "lab-01",
+          "ReportId": 15
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "pwsh with long switch",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "sqlservr.exe",
+          "FileName": "pwsh.exe",
+          "ProcessCommandLine": "fixture -EncodedCommand [redacted]",
+          "DeviceName": "lab-01",
+          "ReportId": 15
+        }
+      ],
+      "expect": [
+        {
+          "FileName": "pwsh.exe"
+        }
+      ]
+    },
+    {
+      "case": "No encoded switch",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "sqlservr.exe",
+          "FileName": "powershell.exe",
+          "ProcessCommandLine": "fixture -file demo",
+          "DeviceName": "lab-01",
+          "ReportId": 15
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Switch inside a word",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "sqlservr.exe",
+          "FileName": "powershell.exe",
+          "ProcessCommandLine": "fixture test-enc demo",
+          "DeviceName": "lab-01",
+          "ReportId": 15
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Outside the 7-day scan",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "sqlservr.exe",
+          "FileName": "powershell.exe",
+          "ProcessCommandLine": "fixture -Enc [redacted]",
+          "DeviceName": "lab-01",
+          "ReportId": 15,
+          "age_seconds": 777660
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}

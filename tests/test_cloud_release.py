@@ -26,6 +26,20 @@ class CloudQueueTests(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 release.check_identity(pr["headRefName"], dict(meta, date="2026-12-17"))
 
+    @patch.object(release, "run")
+    def test_only_one_hunt_with_examples_can_ship(self, command):
+        branch = draft(23)["headRefName"]
+        folder = "hunts/2026/2026-12-16-test"
+        def diff(files):
+            return "".join(f"A\0{folder}/{filename}\0" for filename in files)
+        required = ["query.kql", "hunt.yml", "examples.json"]
+        command.side_effect = [diff(required)] + ["100644 blob hash"] * 3
+        self.assertEqual(release.hunt_scope("base", "head", branch), folder)
+        for names in [required[:2], required + ["code.py"]]:
+            command.side_effect = [diff(names)] + ["100644 blob hash"] * len(names)
+            with self.assertRaises(RuntimeError):
+                release.hunt_scope("base", "head", branch)
+
     def test_ineligible_pull_requests(self):
         for change in [
             dict(headRefName="hunt/cloud/2026-12-16-extra"),

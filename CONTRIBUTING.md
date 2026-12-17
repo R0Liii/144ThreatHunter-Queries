@@ -17,7 +17,9 @@
 ## Local commands
 
 ```bash
-pip install -r requirements.txt
+pip install -r tests/kql/requirements.txt
+npm ci --prefix tests/kql --ignore-scripts
+python tests/kql/replay.py --require-all
 python -m pipeline.validate            # check every hunt
 python -m pipeline.validate --check-links hunts/2026/<folder>
 python -m pipeline.render              # rebuild READMEs, indexes, feed
@@ -29,8 +31,8 @@ python -m pipeline.new_hunt spec.json  # create a hunt from a JSON spec
 ## Writing a hunt by hand
 
 Copy an existing folder under `hunts/<year>/`, rename it `YYYY-MM-DD-short-name`, edit
-`hunt.yml` (see `schema/hunt.schema.json`), `query.kql` and optionally `query.sigma.yml`,
-then run `python -m pipeline.validate` and `python -m pipeline.render`.
+`hunt.yml` (see `schema/hunt.schema.json`), `query.kql`, [examples.json](tests/kql/README.md) and optionally `query.sigma.yml`,
+then run validation, replay and rendering as described above.
 
 ## Source policy
 

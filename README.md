@@ -1,14 +1,25 @@
-# 144ThreatHunter Queries
+# 144 Cybersecurity · Threat hunting queries
 
-Defensive threat hunting queries based on public reporting and vendor research.
+[![Check the queries](https://github.com/R0Liii/144ThreatHunter-Queries/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/R0Liii/144ThreatHunter-Queries/actions/workflows/validate.yml)
 
-Each hunt is written for **Microsoft Defender XDR advanced hunting and Microsoft Sentinel (KQL)**, with a
-portable **Sigma** rule where it makes sense. Every hunt includes its MITRE ATT&CK mapping, the sources
-it was built from, known false positives, tuning advice and triage steps for when it fires.
+Use these defensive KQL queries to investigate endpoint, identity, email and infrastructure events in **Microsoft Defender XDR** and **Microsoft Sentinel**. Each hunt explains the evidence it needs, what a match means and how to check a plausible benign cause.
 
-Maintained by Jose ([@R0Liii](https://github.com/R0Liii)) · [144 Cybersecurity](https://144company.com/cyber)
+[Search the hunt library](https://144company.com/threat-hunting#library) · [Explore the Cyber Threat Map](https://144company.com/cyber-map) · [Daily Brief](https://144company.com/brief)
 
-Browse the [144 Threat Hunting library](https://144company.com/threat-hunting) for defensive hunt notes and queries.
+## Start with your evidence
+
+| Question | Data to check | Worked example |
+| --- | --- | --- |
+| Did support activity precede an installer in the same logon? | `DeviceProcessEvents` | [Quick Assist and Windows Installer](hunts/2026/2026-12-12-quick-assist-followed-by-msi-from-downloads) |
+| Did an established workload sign in from a new IP? | `AADServicePrincipalSignInLogs` | [A tenant-specific 14-day baseline](hunts/2026/2026-11-28-entra-service-principal-sign-ins-from-new-ips) |
+| Did one inbox rule enable two mail actions? | `OfficeActivity` | [Check both flags within one event](hunts/2026/2026-11-30-exchange-inbox-rules-that-mark-and-delete-mail) |
+| Which processes are web workers starting? | `DeviceProcessEvents` | [Review the parent and child together](hunts/2026/2026-11-26-web-server-spawning-shells) |
+
+Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK technique](index/by-technique.md). The [JSON feed](feed/hunts.json) includes the query text and links to the evidence for each hunt.
+
+## Research and testing
+
+**[Eight differences a syntax check missed](research/2026-12-17-hunt-validation.md)** describes what happened when 144 Cybersecurity replayed 90 KQL cases and 64 Sigma checks against two revisions. All data in the experiment is synthetic. [Reproduce the results](tests/kql/README.md).
 
 ## Latest hunts
 
@@ -27,41 +38,21 @@ Browse the [144 Threat Hunting library](https://144company.com/threat-hunting) f
 | 2026-11-29 | [TH-2026-0005](hunts/2026/2026-11-29-rogue-screenconnect-client-services-on-windows) | Rogue ScreenConnect client services on Windows | T1219.002 | medium |
 <!-- latest-hunts:end -->
 
-[Read TH-2026-0001 on 144company.com](https://144company.com/hunts/web-server-worker-shell-activity) for telemetry requirements and triage guidance.
+## Use a hunt
 
-Browse everything: [by ATT&CK technique](index/by-technique.md) · [by platform](index/by-platform.md) ·
-[JSON feed](feed/hunts.json)
+1. Check the platform, table, time field and retention in the hunt folder. An identity or audit query built for Sentinel requires those logs. A Defender table also needs the appropriate connector if used in Sentinel.
+2. Review the sample matches and near misses. Read `query.kql` and compare its projected fields with a permitted test workspace. Some folders also include a [Sigma](https://sigmahq.io/) companion.
+3. Start with a bounded search in an authorized environment. Preserve any required baseline. Confirm that expected events arrive before interpreting a quiet result.
+4. Review potential matches with the system owner and record expected activity before tuning. A hit alone cannot establish compromise.
 
-## Using a hunt
+### Reading the evidence
 
-1. Open the hunt folder and read its README: why it matters, what it looks for, and what to do when it fires.
-2. Copy `query.kql` into Defender XDR advanced hunting. In Sentinel, replace `Timestamp` with `TimeGenerated`.
-3. Run it over 7 to 30 days to baseline, then add your known-good exclusions from the Tuning section.
-4. Not on Microsoft? Convert `query.sigma.yml` with [sigma-cli](https://github.com/SigmaHQ/sigma-cli) for your SIEM.
+`experimental` describes the hunt's maturity. The `validated` field stays at `syntax` until a tenant test is documented. Local replay tests query behavior on synthetic rows. It cannot establish performance, coverage or false-positive rates in your environment. `lab` requires a documented lab tenant run. `production` requires deployment evidence.
 
-Each hunt has a `validated` level:
+## Review and contribute
 
-| Level | Meaning |
-| --- | --- |
-| `syntax` | Passed automated checks (schema, KQL lint, Sigma parse). Not yet run against live data. |
-| `lab` | Run against a lab tenant with simulated activity. |
-| `production` | Run in a production environment; false positive notes reflect real data. |
+[Report a reproducible result](https://github.com/R0Liii/144ThreatHunter-Queries/issues/new?template=hunt-review.yml) using invented events and expected output. Keep real logs, credentials, identifiers and customer details private. Independent reproductions and corrections are welcome.
 
-## How hunts are made
+Dot checks public reporting every two hours. Qualifying drafts must pass source checks, schema checks and offline tests before automatic publication. See the [contribution guide](CONTRIBUTING.md) and [hunt playbook](PLAYBOOK.md).
 
-Every two hours, Dot checks current reporting and vendor advisories for useful defensive
-observations. Each distinct hunt goes through a separate pull request. GitHub Actions checks
-sources, validates the query syntax and publishes qualifying hunts to the website feed.
-Several hunts can appear on the same day. If the evidence is insufficient, the check skips
-publication. Automatically published hunts are marked experimental and have syntax checks only.
-
-The pipeline lives in [`pipeline/`](pipeline/); see [CONTRIBUTING.md](CONTRIBUTING.md) and [PLAYBOOK.md](PLAYBOOK.md).
-
-## Disclaimer
-
-These queries are provided as-is for defensive use. Test them in your own environment before relying on
-them. Sources are linked in every hunt; all credit for the underlying research goes to their authors.
-
-## License
-
-[MIT](LICENSE) for queries, write-ups and pipeline code.
+Published by [144 Cybersecurity](https://144company.com/cyber) · Maintained by [@R0Liii](https://github.com/R0Liii) · [MIT license](LICENSE)

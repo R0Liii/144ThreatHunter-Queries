@@ -1,10 +1,17 @@
-# TH-2026-0016: SystemKiller driver service registry writes
+[144 Cybersecurity](https://144company.com/cyber) · [Hunt library](https://144company.com/threat-hunting#hunt-th-2026-0016) · [Cyber Threat Map](https://144company.com/cyber-map)
 
-**Date:** 2026-12-11 · **Severity:** high · **Status:** experimental · **Validated:** syntax
+# TH-2026-0016 · SystemKiller driver service registry writes
 
-**Platforms:** Microsoft Defender XDR · **Tables:** `DeviceRegistryEvents`
+2026-12-11 · High severity · Experimental
 
-**MITRE ATT&CK:** [T1543.003](https://attack.mitre.org/techniques/T1543/003/)
+| Requirement | Details |
+| --- | --- |
+| Platform | Microsoft Defender XDR |
+| Telemetry | [`DeviceRegistryEvents`](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceregistryevents-table) |
+| Time field in this query | `Timestamp` |
+| MITRE ATT&CK | [T1543.003](https://attack.mitre.org/techniques/T1543/003/) |
+
+Check the table and field names in your workspace before use. Sentinel requires the relevant connector and populated logs.
 
 ## Why hunt for this
 
@@ -12,10 +19,33 @@ Symantec reported that Emperador ransomware operators registered a driver named 
 
 ## Threat
 
-- **Name:** Emperador ransomware
-- **Actors:** Imperialis (Symantec)
+- Emperador ransomware
+- **Actors** · Imperialis (Symantec)
+
+## Investigation question
+
+Which service image-path writes pair the specified service with the reported driver file?
+
+A registry value change identifies configuration activity. Verify the signer, source process and independent driver load records before concluding that a driver ran.
+
+## Reproduce the checks
+
+The [synthetic events](examples.json) cover a 7-day scan. See the [test method](../../../tests/kql/README.md) for field mappings and limitations.
+
+| Synthetic input | Expected KQL rows | Expected Sigma result |
+| --- | ---: | --- |
+| Current control set | 1 | Match |
+| Different service | 0 | No match |
+| Numbered control set and quoted path | 1 | Match |
+| Different driver | 0 | No match |
+| Other registry value | 0 | No match |
+| Outside the 7-day scan | 0 | — |
+
+A dash means this example has no Sigma assertion.
 
 ## Query (KQL)
+
+[Open query.kql](query.kql)
 
 ```kql
 // TH-2026-0016 SystemKiller driver service registry writes
@@ -37,7 +67,7 @@ DeviceRegistryEvents
 
 A portable [Sigma version](query.sigma.yml) is included for other SIEMs.
 
-## When it fires
+## Investigate a match
 
 1. Review the initiating process, account, device timeline, and full stored driver path. Check for an approved change on the host.
 2. Use driver-load and service-installation telemetry, if collected, to confirm whether the configuration was used. Compare the observed driver hash and signer with the vendor report and the approved software inventory.
@@ -61,4 +91,5 @@ Start with seven days of DeviceRegistryEvents on onboarded Windows endpoints. Th
 - <https://sigmahq.io/sigma-specification/specification/sigma-appendix-modifiers.html>
 
 ---
-*Validation level `syntax`: `syntax` means the query passed automated checks but has not been run against live data. Test in your own environment before relying on it.*
+
+Validation level · `syntax`. Offline tests cannot establish live alert volume or coverage in your environment. [Validation history](https://github.com/R0Liii/144ThreatHunter-Queries/actions/workflows/validate.yml)

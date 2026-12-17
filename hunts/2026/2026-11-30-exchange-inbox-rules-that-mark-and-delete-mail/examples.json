@@ -1,0 +1,118 @@
+{
+  "id": "TH-2026-0006",
+  "question": "Did a single successful inbox-rule change enable both read and delete actions?",
+  "interpretation": "Inspect the actor, mailbox, client IP and exact rule. The two enabled values have to come from the same audit event. A partial update can omit an existing action.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "One rule enables both actions",
+      "events": [
+        {
+          "OfficeWorkload": "Exchange",
+          "Operation": "New-InboxRule",
+          "ResultStatus": "True",
+          "OfficeId": "audit-1",
+          "Parameters": "[{\"Name\": \"MarkAsRead\", \"Value\": \"True\"}, {\"Name\": \"DeleteMessage\", \"Value\": \"True\"}, {\"Name\": \"Name\", \"Value\": \"Test rule\"}]"
+        }
+      ],
+      "expect": [
+        {
+          "OfficeId": "audit-1",
+          "RuleNames": [
+            "Test rule"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "Delete explicitly disabled",
+      "events": [
+        {
+          "OfficeWorkload": "Exchange",
+          "Operation": "New-InboxRule",
+          "ResultStatus": "True",
+          "OfficeId": "audit-1",
+          "Parameters": "[{\"Name\": \"MarkAsRead\", \"Value\": \"True\"}, {\"Name\": \"DeleteMessage\", \"Value\": \"False\"}, {\"Name\": \"Name\", \"Value\": \"Test rule\"}]"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Split actions in separate events",
+      "events": [
+        {
+          "OfficeWorkload": "Exchange",
+          "Operation": "New-InboxRule",
+          "ResultStatus": "True",
+          "OfficeId": "audit-1",
+          "Parameters": "[{\"Name\": \"MarkAsRead\", \"Value\": \"False\"}, {\"Name\": \"DeleteMessage\", \"Value\": \"True\"}, {\"Name\": \"Name\", \"Value\": \"Test rule\"}]"
+        },
+        {
+          "OfficeWorkload": "Exchange",
+          "Operation": "New-InboxRule",
+          "ResultStatus": "True",
+          "OfficeId": "audit-2",
+          "Parameters": "[{\"Name\": \"MarkAsRead\", \"Value\": \"True\"}, {\"Name\": \"DeleteMessage\", \"Value\": \"False\"}, {\"Name\": \"Name\", \"Value\": \"Test rule\"}]"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Failed operation",
+      "events": [
+        {
+          "OfficeWorkload": "Exchange",
+          "Operation": "New-InboxRule",
+          "ResultStatus": "False",
+          "OfficeId": "audit-1",
+          "Parameters": "[{\"Name\": \"MarkAsRead\", \"Value\": \"True\"}, {\"Name\": \"DeleteMessage\", \"Value\": \"True\"}, {\"Name\": \"Name\", \"Value\": \"Test rule\"}]"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Successful update",
+      "events": [
+        {
+          "OfficeWorkload": "Exchange",
+          "Operation": "Set-InboxRule",
+          "ResultStatus": "Succeeded",
+          "OfficeId": "audit-1",
+          "Parameters": "[{\"Name\": \"MarkAsRead\", \"Value\": \"True\"}, {\"Name\": \"DeleteMessage\", \"Value\": \"True\"}, {\"Name\": \"Name\", \"Value\": \"Test rule\"}]"
+        }
+      ],
+      "expect": [
+        {
+          "Operation": "Set-InboxRule"
+        }
+      ]
+    },
+    {
+      "case": "Unparseable parameters",
+      "events": [
+        {
+          "OfficeWorkload": "Exchange",
+          "Operation": "New-InboxRule",
+          "ResultStatus": "True",
+          "OfficeId": "audit-1",
+          "Parameters": "MarkAsRead DeleteMessage"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Outside the 7-day scan",
+      "events": [
+        {
+          "OfficeWorkload": "Exchange",
+          "Operation": "New-InboxRule",
+          "ResultStatus": "True",
+          "OfficeId": "audit-1",
+          "Parameters": "[{\"Name\": \"MarkAsRead\", \"Value\": \"True\"}, {\"Name\": \"DeleteMessage\", \"Value\": \"True\"}, {\"Name\": \"Name\", \"Value\": \"Test rule\"}]",
+          "age_seconds": 777660
+        }
+      ],
+      "expect": []
+    }
+  ]
+}

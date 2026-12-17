@@ -1,16 +1,49 @@
-# TH-2026-0020: Deutz updater writing scripts to Windows Startup
+[144 Cybersecurity](https://144company.com/cyber) · [Hunt library](https://144company.com/threat-hunting#hunt-th-2026-0020) · [Cyber Threat Map](https://144company.com/cyber-map)
 
-**Date:** 2026-12-15 · **Severity:** high · **Status:** experimental · **Validated:** syntax
+# TH-2026-0020 · Deutz updater writing scripts to Windows Startup
 
-**Platforms:** Microsoft Defender XDR, Microsoft Sentinel · **Tables:** `DeviceFileEvents`
+2026-12-15 · High severity · Experimental
 
-**MITRE ATT&CK:** [T1059.005](https://attack.mitre.org/techniques/T1059/005/), [T1547.001](https://attack.mitre.org/techniques/T1547/001/)
+| Requirement | Details |
+| --- | --- |
+| Platform | Microsoft Defender XDR, Microsoft Sentinel |
+| Telemetry | [`DeviceFileEvents`](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicefileevents-table) |
+| Time field in this query | `Timestamp` |
+| MITRE ATT&CK | [T1059.005](https://attack.mitre.org/techniques/T1059/005/), [T1547.001](https://attack.mitre.org/techniques/T1547/001/) |
+
+Check the table and field names in your workspace before use. Sentinel requires the relevant connector and populated logs.
 
 ## Why hunt for this
 
 Microsoft investigated a supply-chain attack in which the legitimate DeutzUpdateTool updater wrote zz9911-named script and launcher components into global Windows Startup locations. This hunt identifies the directly observable file-write behavior. A match is an investigation lead: confirm the affected updater version and release history before attributing activity to the campaign.
 
+## Investigation question
+
+Which updater writes put matching file names in a global Startup location?
+
+Check both the updater release and the created file. Review deployment records and signatures. The query covers four extensions and two Windows paths.
+
+## Reproduce the checks
+
+The [synthetic events](examples.json) cover a 30-day scan. See the [test method](../../../tests/kql/README.md) for field mappings and limitations.
+
+| Synthetic input | Expected KQL rows | Expected Sigma result |
+| --- | ---: | --- |
+| Matching script in Startup | 1 | Match |
+| Wrong directory | 0 | No match |
+| Policy Startup shortcut | 1 | Match |
+| Wrong filename prefix | 0 | No match |
+| Different updater | 0 | No match |
+| Unsupported file type | 0 | No match |
+| Similarly named folder | 0 | No match |
+| Prefix belongs to a directory | 0 | No match |
+| Outside the 30-day scan | 0 | — |
+
+A dash means this example has no Sigma assertion.
+
 ## Query (KQL)
+
+[Open query.kql](query.kql)
 
 ```kql
 // TH-2026-0020 Deutz updater writing scripts to Windows Startup
@@ -24,8 +57,10 @@ DeviceFileEvents
 | where InitiatingProcessFileName =~ "DeutzUpdateTool.exe"
 | where FileName startswith "zz9911"
 | where FileName endswith ".vbs" or FileName endswith ".ps1" or FileName endswith ".lnk" or FileName endswith ".exe"
-| where FolderPath contains @"\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup"
-    or FolderPath contains @"\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup"
+| where FolderPath endswith @"\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup"
+    or FolderPath contains @"\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup\"
+    or FolderPath endswith @"\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup"
+    or FolderPath contains @"\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\"
 | project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,
     InitiatingProcessFileName, InitiatingProcessFolderPath, InitiatingProcessCommandLine,
     InitiatingProcessAccountDomain, InitiatingProcessAccountName
@@ -34,7 +69,7 @@ DeviceFileEvents
 
 A portable [Sigma version](query.sigma.yml) is included for other SIEMs.
 
-## When it fires
+## Investigate a match
 
 1. Isolate the affected device according to incident-response policy and preserve the updater, created files, hashes, and the endpoint timeline before making changes.
 2. Verify the DeutzUpdateTool path, signature, version, and update-source history. Determine whether the device received the affected release or an internal mirror of it.
@@ -58,4 +93,5 @@ Requires Microsoft Defender for Endpoint file creation telemetry. Use the Sentin
 - <https://attack.mitre.org/techniques/T1059/005/>
 
 ---
-*Validation level `syntax`: `syntax` means the query passed automated checks but has not been run against live data. Test in your own environment before relying on it.*
+
+Validation level · `syntax`. Offline tests cannot establish live alert volume or coverage in your environment. [Validation history](https://github.com/R0Liii/144ThreatHunter-Queries/actions/workflows/validate.yml)

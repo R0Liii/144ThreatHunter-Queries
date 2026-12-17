@@ -1,16 +1,46 @@
-# TH-2026-0003: Scheduled tasks launching encoded PowerShell
+[144 Cybersecurity](https://144company.com/cyber) · [Hunt library](https://144company.com/threat-hunting#hunt-th-2026-0003) · [Cyber Threat Map](https://144company.com/cyber-map)
 
-**Date:** 2026-11-27 · **Severity:** medium · **Status:** experimental · **Validated:** syntax
+# TH-2026-0003 · Scheduled tasks launching encoded PowerShell
 
-**Platforms:** Microsoft Defender XDR, Microsoft Sentinel · **Tables:** `DeviceProcessEvents`
+2026-11-27 · Medium severity · Experimental
 
-**MITRE ATT&CK:** [T1053.005](https://attack.mitre.org/techniques/T1053/005/), [T1059.001](https://attack.mitre.org/techniques/T1059/001/)
+| Requirement | Details |
+| --- | --- |
+| Platform | Microsoft Defender XDR, Microsoft Sentinel |
+| Telemetry | [`DeviceProcessEvents`](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table) |
+| Time field in this query | `Timestamp` |
+| MITRE ATT&CK | [T1053.005](https://attack.mitre.org/techniques/T1053/005/), [T1059.001](https://attack.mitre.org/techniques/T1059/001/) |
+
+Check the table and field names in your workspace before use. Sentinel requires the relevant connector and populated logs.
 
 ## Why hunt for this
 
 eSentire observed Vinci RAT persist through a scheduled task that ran obfuscated PowerShell. The hunt looks for a related behavior: Windows Task Scheduler directly launching PowerShell with an encoded-command switch. A match is a lead for investigating the task and its origin. The query covers a subset of scheduled PowerShell activity and has no campaign-specific indicators.
 
+## Investigation question
+
+Which PowerShell starts use an encoded argument under the scheduled-task engine or Schedule service?
+
+Inspect the task definition, owner and parent service for each process start. A switch in a command line cannot establish what the script did.
+
+## Reproduce the checks
+
+The [synthetic events](examples.json) cover a 7-day scan. See the [test method](../../../tests/kql/README.md) for field mappings and limitations.
+
+| Synthetic input | Expected KQL rows | Expected Sigma result |
+| --- | ---: | --- |
+| Task engine and a mixed-case switch | 1 | Match |
+| An unrelated service | 0 | No match |
+| Schedule service and long switch | 1 | Match |
+| Plain text task | 0 | No match |
+| Child other than PowerShell | 0 | No match |
+| Outside the 7-day scan | 0 | — |
+
+A dash means this example has no Sigma assertion.
+
 ## Query (KQL)
+
+[Open query.kql](query.kql)
 
 ```kql
 // TH-2026-0003 Scheduled tasks launching encoded PowerShell
@@ -33,7 +63,7 @@ DeviceProcessEvents
 
 A portable [Sigma version](query.sigma.yml) is included for other SIEMs.
 
-## When it fires
+## Investigate a match
 
 1. Match the time and process on the device to the Task Scheduler Operational log. Review the task name, action, principal and trigger.
 2. If Security event auditing is enabled, inspect 4698 and 4702 to establish when the task was created or changed and by which account.
@@ -57,4 +87,5 @@ Requires Defender for Endpoint process creation telemetry. Use the Sentinel vers
 - <https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/deviceprocessevents>
 
 ---
-*Validation level `syntax`: `syntax` means the query passed automated checks but has not been run against live data. Test in your own environment before relying on it.*
+
+Validation level · `syntax`. Offline tests cannot establish live alert volume or coverage in your environment. [Validation history](https://github.com/R0Liii/144ThreatHunter-Queries/actions/workflows/validate.yml)

@@ -15,7 +15,7 @@ OWNER = "R0Liii"
 # One branch per hunt. Date-only branches are still eligible for outstanding drafts.
 BRANCH = re.compile(r"hunt/cloud/(\d{4}-\d{2}-\d{2})(?:-([0-9]{4}))?")
 GENERATED = {"README.md", "feed/hunts.json", "index/by-platform.md", "index/by-technique.md"}
-HUNT_FILES = {"hunt.yml", "query.kql", "query.sigma.yml", "README.md"}
+HUNT_FILES = {"examples.json", "hunt.yml", "query.kql", "query.sigma.yml", "README.md"}
 FIELDS = "number,author,baseRefName,headRefName,headRefOid,isCrossRepository,isDraft,labels,reviewDecision,state,url"
 
 
@@ -64,8 +64,8 @@ def hunt_scope(base: str, head: str, branch: str) -> str:
             raise RuntimeError(f"Expected a regular hunt file: {path}")
         folders.add(match[1])
         files.add(match[2])
-    if len(folders) != 1 or not {"hunt.yml", "query.kql"} <= files:
-        raise RuntimeError("A cloud PR must add one hunt with metadata and a KQL query")
+    if len(folders) != 1 or not {"hunt.yml", "query.kql", "examples.json"} <= files:
+        raise RuntimeError("A cloud PR must add one hunt with metadata, KQL and synthetic examples")
     return folders.pop()
 
 
@@ -117,7 +117,7 @@ def prepare(pr: dict, base: str, folder: str) -> str:
     hunt = load_hunt(ROOT / folder)
     check_identity(branch, hunt.meta)
     if (hunt.meta["status"], hunt.meta["validated"]) != ("experimental", "syntax"):
-        raise RuntimeError("Cloud hunts require experimental status and syntax-only validation")
+        raise RuntimeError("Cloud hunts require experimental status and syntax validation metadata")
     code = validate._strip_kql(hunt.kql)
     if not validate.TIME_FILTER.search(code) or re.search(
         r"(^|;)\s*\.|\b(externaldata|evaluate|execute|http_request|getsecret)\b", code, re.I

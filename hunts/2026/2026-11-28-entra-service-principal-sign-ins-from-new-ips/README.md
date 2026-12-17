@@ -1,16 +1,48 @@
-# TH-2026-0004: Entra service principal sign-ins from new IPs
+[144 Cybersecurity](https://144company.com/cyber) · [Hunt library](https://144company.com/threat-hunting#hunt-th-2026-0004) · [Cyber Threat Map](https://144company.com/cyber-map)
 
-**Date:** 2026-11-28 · **Severity:** medium · **Status:** experimental · **Validated:** syntax
+# TH-2026-0004 · Entra service principal sign-ins from new IPs
 
-**Platforms:** Microsoft Sentinel · **Tables:** `AADServicePrincipalSignInLogs`
+2026-11-28 · Medium severity · Experimental
 
-**MITRE ATT&CK:** [T1078.004](https://attack.mitre.org/techniques/T1078/004/)
+| Requirement | Details |
+| --- | --- |
+| Platform | Microsoft Sentinel |
+| Telemetry | [`AADServicePrincipalSignInLogs`](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/aadserviceprincipalsigninlogs) |
+| Time field in this query | `TimeGenerated` |
+| MITRE ATT&CK | [T1078.004](https://attack.mitre.org/techniques/T1078/004/) |
+
+Check the table and field names in your workspace before use. Sentinel requires the relevant connector and populated logs.
 
 ## Why hunt for this
 
 Todyl investigated unauthorized Microsoft Entra application sign-ins using existing service principal credentials. This hunt finds successful sign-ins from a source IP absent from that service principal’s preceding 14-day baseline. It compares identities within each Entra tenant and normalizes IPv4 and IPv6 before comparison. A new source IP is a lead to verify with the application owner.
 
+## Investigation question
+
+Which established service principals have a new successful source IP in the last day?
+
+A principal needs a successful sign-in during the preceding 14 days. Each result groups a new address within a single tenant and principal. Investigate egress changes before escalating.
+
+## Reproduce the checks
+
+The [synthetic events](examples.json) cover a 15-day scan. See the [test method](../../../tests/kql/README.md) for field mappings and limitations.
+
+| Synthetic input | Expected KQL rows | Expected Sigma result |
+| --- | ---: | --- |
+| Two new sign-ins from one new address | 1 | — |
+| Address present in baseline | 0 | — |
+| No baseline for this tenant | 0 | — |
+| No baseline for this identity | 0 | — |
+| Failed sign-in | 0 | — |
+| IPv4 and mapped IPv6 are one address | 0 | — |
+| Malformed source | 0 | — |
+| Outside the 15-day scan | 0 | — |
+
+A dash means this example has no Sigma assertion.
+
 ## Query (KQL)
+
+[Open query.kql](query.kql)
 
 ```kql
 // TH-2026-0004 Entra service principal sign-ins from new IPs
@@ -49,7 +81,7 @@ RecentSources
 | order by LastSeen desc
 ```
 
-## When it fires
+## Investigate a match
 
 1. Use the Entra tenant and service principal IDs to identify the app owner and verify the source IP against expected workload egress and recent change records.
 2. Review the underlying sign-ins during the returned time window. Compare target resources and credential key IDs against the principal’s normal use.
@@ -73,4 +105,5 @@ Requires Microsoft Entra service principal sign-in logs routed to a Sentinel or 
 - <https://attack.mitre.org/techniques/T1078/004/>
 
 ---
-*Validation level `syntax`: `syntax` means the query passed automated checks but has not been run against live data. Test in your own environment before relying on it.*
+
+Validation level · `syntax`. Offline tests cannot establish live alert volume or coverage in your environment. [Validation history](https://github.com/R0Liii/144ThreatHunter-Queries/actions/workflows/validate.yml)

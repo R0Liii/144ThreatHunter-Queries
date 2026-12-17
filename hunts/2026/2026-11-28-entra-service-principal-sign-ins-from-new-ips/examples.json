@@ -1,0 +1,188 @@
+{
+  "id": "TH-2026-0004",
+  "question": "Which established service principals have a new successful source IP in the last day?",
+  "interpretation": "A principal needs a successful sign-in during the preceding 14 days. Each result groups a new address within a single tenant and principal. Investigate egress changes before escalating.",
+  "window_days": 15,
+  "cases": [
+    {
+      "case": "Two new sign-ins from one new address",
+      "events": [
+        {
+          "AADTenantId": "tenant-A",
+          "ServicePrincipalId": "app-A",
+          "ResultType": "0",
+          "IPAddress": "192.0.2.1",
+          "age_seconds": 172800
+        },
+        {
+          "AADTenantId": "tenant-A",
+          "ServicePrincipalId": "app-A",
+          "ResultType": "0",
+          "IPAddress": "192.0.2.2",
+          "age_seconds": 60
+        },
+        {
+          "AADTenantId": "tenant-A",
+          "ServicePrincipalId": "app-A",
+          "ResultType": "0",
+          "IPAddress": "192.0.2.2",
+          "age_seconds": 130
+        }
+      ],
+      "expect": [
+        {
+          "SignIns": 2,
+          "BaselineSourceCount": 1,
+          "IPAddress": "192.0.2.2"
+        }
+      ]
+    },
+    {
+      "case": "Address present in baseline",
+      "events": [
+        {
+          "AADTenantId": "tenant-A",
+          "ServicePrincipalId": "app-A",
+          "ResultType": "0",
+          "IPAddress": "192.0.2.1",
+          "age_seconds": 172800
+        },
+        {
+          "AADTenantId": "tenant-A",
+          "ServicePrincipalId": "app-A",
+          "ResultType": "0",
+          "IPAddress": "192.0.2.1",
+          "age_seconds": 60
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "No baseline for this tenant",
+      "events": [
+        {
+          "AADTenantId": "tenant-A",
+          "ServicePrincipalId": "app-A",
+          "ResultType": "0",
+          "IPAddress": "192.0.2.1",
+          "age_seconds": 172800
+        },
+        {
+          "AADTenantId": "tenant-B",
+          "ServicePrincipalId": "app-A",
+          "ResultType": "0",
+          "IPAddress": "192.0.2.2",
+          "age_seconds": 60
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "No baseline for this identity",
+      "events": [
+        {
+          "AADTenantId": "tenant-A",
+          "ServicePrincipalId": "app-A",
+          "ResultType": "0",
+          "IPAddress": "192.0.2.1",
+          "age_seconds": 172800
+        },
+        {
+          "AADTenantId": "tenant-A",
+          "ServicePrincipalId": "app-B",
+          "ResultType": "0",
+          "IPAddress": "192.0.2.2",
+          "age_seconds": 60
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Failed sign-in",
+      "events": [
+        {
+          "AADTenantId": "tenant-A",
+          "ServicePrincipalId": "app-A",
+          "ResultType": "0",
+          "IPAddress": "192.0.2.1",
+          "age_seconds": 172800
+        },
+        {
+          "AADTenantId": "tenant-A",
+          "ServicePrincipalId": "app-A",
+          "ResultType": "failure",
+          "IPAddress": "192.0.2.2",
+          "age_seconds": 60
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "IPv4 and mapped IPv6 are one address",
+      "events": [
+        {
+          "AADTenantId": "tenant-A",
+          "ServicePrincipalId": "app-A",
+          "ResultType": "0",
+          "IPAddress": "192.0.2.1",
+          "age_seconds": 172800
+        },
+        {
+          "AADTenantId": "tenant-A",
+          "ServicePrincipalId": "app-A",
+          "ResultType": "0",
+          "IPAddress": "::ffff:192.0.2.1",
+          "age_seconds": 60
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Malformed source",
+      "events": [
+        {
+          "AADTenantId": "tenant-A",
+          "ServicePrincipalId": "app-A",
+          "ResultType": "0",
+          "IPAddress": "192.0.2.1",
+          "age_seconds": 172800
+        },
+        {
+          "AADTenantId": "tenant-A",
+          "ServicePrincipalId": "app-A",
+          "ResultType": "0",
+          "IPAddress": "unknown",
+          "age_seconds": 60
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Outside the 15-day scan",
+      "events": [
+        {
+          "AADTenantId": "tenant-A",
+          "ServicePrincipalId": "app-A",
+          "ResultType": "0",
+          "IPAddress": "192.0.2.1",
+          "age_seconds": 1641600
+        },
+        {
+          "AADTenantId": "tenant-A",
+          "ServicePrincipalId": "app-A",
+          "ResultType": "0",
+          "IPAddress": "192.0.2.2",
+          "age_seconds": 1468860
+        },
+        {
+          "AADTenantId": "tenant-A",
+          "ServicePrincipalId": "app-A",
+          "ResultType": "0",
+          "IPAddress": "192.0.2.2",
+          "age_seconds": 1468930
+        }
+      ],
+      "expect": []
+    }
+  ]
+}

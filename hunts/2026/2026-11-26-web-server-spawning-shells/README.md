@@ -1,16 +1,53 @@
-# TH-2026-0001: Web server worker processes spawning shells and recon tools
+[144 Cybersecurity](https://144company.com/cyber) · [Hunt library](https://144company.com/threat-hunting#hunt-th-2026-0001) · [Cyber Threat Map](https://144company.com/cyber-map)
 
-**Date:** 2026-11-26 · **Severity:** high · **Status:** experimental · **Validated:** syntax
+# TH-2026-0001 · Web server worker processes spawning shells and recon tools
 
-**Platforms:** Microsoft Defender XDR, Microsoft Sentinel · **Tables:** `DeviceProcessEvents`
+2026-11-26 · High severity · Experimental
 
-**MITRE ATT&CK:** [T1505.003](https://attack.mitre.org/techniques/T1505/003/), [T1059.001](https://attack.mitre.org/techniques/T1059/001/), [T1059.003](https://attack.mitre.org/techniques/T1059/003/), [T1033](https://attack.mitre.org/techniques/T1033/)
+| Requirement | Details |
+| --- | --- |
+| Platform | Microsoft Defender XDR, Microsoft Sentinel |
+| Telemetry | [`DeviceProcessEvents`](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table) |
+| Time field in this query | `Timestamp` |
+| MITRE ATT&CK | [T1505.003](https://attack.mitre.org/techniques/T1505/003/), [T1059.001](https://attack.mitre.org/techniques/T1059/001/), [T1059.003](https://attack.mitre.org/techniques/T1059/003/), [T1033](https://attack.mitre.org/techniques/T1033/) |
+
+Check the table and field names in your workspace before use. Sentinel requires the relevant connector and populated logs.
 
 ## Why hunt for this
 
 Exploited web apps (Exchange, SharePoint, file transfer and VPN portals) usually end with a web shell that runs commands as the web server's worker process. This hunt finds IIS, Apache, nginx, Tomcat and PHP workers launching command shells, PowerShell, or common discovery and download tools.
 
+## Investigation question
+
+Which web worker and account started the selected child processes?
+
+One group represents a device, worker, command line and account. Count executions separately from distinct child names. The initial filter includes common administration tools.
+
+## Reproduce the checks
+
+The [synthetic events](examples.json) cover a 7-day scan. See the [test method](../../../tests/kql/README.md) for field mappings and limitations.
+
+The placeholder app-pool exclusion applies only to KQL. Set local exclusions separately in your Sigma backend.
+
+| Synthetic input | Expected KQL rows | Expected Sigma result |
+| --- | ---: | --- |
+| Two child executions in one web pool | 1 | Match |
+| Ordinary compiler child | 0 | No match |
+| Same child outside the web pool | 0 | No match |
+| Mixed case Apache worker | 1 | Match |
+| Only the configured worker command is excluded | 0 | Match |
+| Listed child ipconfig.exe | 1 | Match |
+| Listed child quser.exe | 1 | Match |
+| Listed child tasklist.exe | 1 | Match |
+| Listed child wget.exe | 1 | Match |
+| Listed child reg.exe | 1 | Match |
+| Outside the 7-day scan | 0 | — |
+
+A dash means this example has no Sigma assertion.
+
 ## Query (KQL)
+
+[Open query.kql](query.kql)
 
 ```kql
 // TH-2026-0001 Web server worker processes spawning shells and recon tools
@@ -39,7 +76,7 @@ DeviceProcessEvents
 
 A portable [Sigma version](query.sigma.yml) is included for other SIEMs.
 
-## When it fires
+## Investigate a match
 
 1. Check the parent command line for the app pool or site name, then find the web request that matches the process start time in IIS or proxy logs.
 2. Look for a new or recently modified .aspx, .ashx, .jsp or .php file in the web root around that time.
@@ -62,4 +99,5 @@ Add known-good parent command lines (specific app pools or script paths) to the 
 - <https://attack.mitre.org/techniques/T1059/>
 
 ---
-*Validation level `syntax`: `syntax` means the query passed automated checks but has not been run against live data. Test in your own environment before relying on it.*
+
+Validation level · `syntax`. Offline tests cannot establish live alert volume or coverage in your environment. [Validation history](https://github.com/R0Liii/144ThreatHunter-Queries/actions/workflows/validate.yml)

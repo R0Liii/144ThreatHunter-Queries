@@ -45,6 +45,9 @@ def write_hunt(spec: dict, hunt_id: str, today: str, folder: Path) -> None:
     }
     (folder / "hunt.yml").write_text(yaml.safe_dump(meta, sort_keys=False, allow_unicode=True, width=100),
                                      encoding="utf-8")
+    if "examples" in spec:
+        examples = dict(spec["examples"], id=hunt_id)
+        (folder / "examples.json").write_text(json.dumps(examples, indent=2) + "\n", encoding="utf-8")
     kql = spec["kql"].strip()
     first = kql.splitlines()[0] if kql else ""
     if hunt_id not in first:

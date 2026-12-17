@@ -9,8 +9,10 @@ DeviceFileEvents
 | where InitiatingProcessFileName =~ "DeutzUpdateTool.exe"
 | where FileName startswith "zz9911"
 | where FileName endswith ".vbs" or FileName endswith ".ps1" or FileName endswith ".lnk" or FileName endswith ".exe"
-| where FolderPath contains @"\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup"
-    or FolderPath contains @"\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup"
+| where FolderPath endswith @"\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup"
+    or FolderPath contains @"\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup\"
+    or FolderPath endswith @"\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup"
+    or FolderPath contains @"\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\"
 | project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,
     InitiatingProcessFileName, InitiatingProcessFolderPath, InitiatingProcessCommandLine,
     InitiatingProcessAccountDomain, InitiatingProcessAccountName

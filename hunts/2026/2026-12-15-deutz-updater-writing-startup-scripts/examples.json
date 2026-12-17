@@ -1,0 +1,126 @@
+{
+  "id": "TH-2026-0020",
+  "question": "Which updater writes put matching file names in a global Startup location?",
+  "interpretation": "Check both the updater release and the created file. Review deployment records and signatures. The query covers four extensions and two Windows paths.",
+  "window_days": 30,
+  "cases": [
+    {
+      "case": "Matching script in Startup",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "InitiatingProcessFileName": "DeutzUpdateTool.exe",
+          "FileName": "zz9911-test.vbs",
+          "FolderPath": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup"
+        }
+      ],
+      "expect": [
+        {
+          "FileName": "zz9911-test.vbs"
+        }
+      ]
+    },
+    {
+      "case": "Wrong directory",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "InitiatingProcessFileName": "DeutzUpdateTool.exe",
+          "FileName": "zz9911-test.vbs",
+          "FolderPath": "C:\\Lab"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Policy Startup shortcut",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "InitiatingProcessFileName": "DeutzUpdateTool.exe",
+          "FileName": "zz9911-test.lnk",
+          "FolderPath": "C:\\Windows\\SysWOW64\\GroupPolicy\\Machine\\Scripts\\Startup"
+        }
+      ],
+      "expect": [
+        {
+          "FileName": "zz9911-test.lnk"
+        }
+      ]
+    },
+    {
+      "case": "Wrong filename prefix",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "InitiatingProcessFileName": "DeutzUpdateTool.exe",
+          "FileName": "routine.vbs",
+          "FolderPath": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Different updater",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "InitiatingProcessFileName": "other.exe",
+          "FileName": "zz9911-test.vbs",
+          "FolderPath": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Unsupported file type",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "InitiatingProcessFileName": "DeutzUpdateTool.exe",
+          "FileName": "zz9911-readme.txt",
+          "FolderPath": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Similarly named folder",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "InitiatingProcessFileName": "DeutzUpdateTool.exe",
+          "FileName": "zz9911-test.vbs",
+          "FolderPath": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup-Archive"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Prefix belongs to a directory",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "InitiatingProcessFileName": "DeutzUpdateTool.exe",
+          "FileName": "unrelated.exe",
+          "FolderPath": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\zz9911-folder"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Outside the 30-day scan",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "InitiatingProcessFileName": "DeutzUpdateTool.exe",
+          "FileName": "zz9911-test.vbs",
+          "FolderPath": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup",
+          "age_seconds": 2764860
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}

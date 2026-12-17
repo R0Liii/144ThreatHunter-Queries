@@ -1,0 +1,223 @@
+{
+  "id": "TH-2026-0007",
+  "question": "Does a single tenant and IP have successful device-code sign-ins for at least three different users in 24 hours?",
+  "interpretation": "One row summarizes a tenant and source IP. Compare the number of distinct users with total sign-ins. A shared proxy can concentrate unrelated activity.",
+  "window_days": 1,
+  "cases": [
+    {
+      "case": "Three users and one repeat",
+      "events": [
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "one"
+        },
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "two"
+        },
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "three"
+        },
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "one"
+        }
+      ],
+      "expect": [
+        {
+          "DistinctUsers": 3,
+          "SignIns": 4,
+          "IPAddress": "192.0.2.7"
+        }
+      ]
+    },
+    {
+      "case": "Three sign-ins but two users",
+      "events": [
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "one"
+        },
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "two"
+        },
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "one"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Third sign-in in a different tenant",
+      "events": [
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "one"
+        },
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "two"
+        },
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-B",
+          "IPAddress": "192.0.2.7",
+          "UserId": "three"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Third user failed",
+      "events": [
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "one"
+        },
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "two"
+        },
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "failure",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "three"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Missing identity",
+      "events": [
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "one"
+        },
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "two"
+        },
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": ""
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Third sign-in 25 hours ago",
+      "events": [
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "one"
+        },
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "two"
+        },
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "three",
+          "age_seconds": 90000
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Outside the 1-day scan",
+      "events": [
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "one",
+          "age_seconds": 259260
+        },
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "two",
+          "age_seconds": 259260
+        },
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "three",
+          "age_seconds": 259260
+        },
+        {
+          "AuthenticationProtocol": "deviceCode",
+          "ResultType": "0",
+          "AADTenantId": "tenant-A",
+          "IPAddress": "192.0.2.7",
+          "UserId": "one",
+          "age_seconds": 259260
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}

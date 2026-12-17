@@ -1,16 +1,45 @@
-# TH-2026-0005: Rogue ScreenConnect client services on Windows
+[144 Cybersecurity](https://144company.com/cyber) · [Hunt library](https://144company.com/threat-hunting#hunt-th-2026-0005) · [Cyber Threat Map](https://144company.com/cyber-map)
 
-**Date:** 2026-11-29 · **Severity:** medium · **Status:** experimental · **Validated:** syntax
+# TH-2026-0005 · Rogue ScreenConnect client services on Windows
 
-**Platforms:** Microsoft Defender XDR, Microsoft Sentinel · **Tables:** `DeviceProcessEvents`
+2026-11-29 · Medium severity · Experimental
 
-**MITRE ATT&CK:** [T1219.002](https://attack.mitre.org/techniques/T1219/002/)
+| Requirement | Details |
+| --- | --- |
+| Platform | Microsoft Defender XDR, Microsoft Sentinel |
+| Telemetry | [`DeviceProcessEvents`](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table) |
+| Time field in this query | `Timestamp` |
+| MITRE ATT&CK | [T1219.002](https://attack.mitre.org/techniques/T1219/002/) |
+
+Check the table and field names in your workspace before use. Sentinel requires the relevant connector and populated logs.
 
 ## Why hunt for this
 
 Huntress documented a rogue ScreenConnect client installed as a service that posed as a Windows update component. This hunt surfaces the observed executable name, or a client-service executable running from a Windows Update Agent lookalike directory. Check matches against your approved remote support inventory.
 
+## Investigation question
+
+Where is a remote support client service starting under a lookalike name or path?
+
+Use the full path and file hash to compare the installation with your approved support inventory. Both a specific product name and an alternate location are covered.
+
+## Reproduce the checks
+
+The [synthetic events](examples.json) cover a 7-day scan. See the [test method](../../../tests/kql/README.md) for field mappings and limitations.
+
+| Synthetic input | Expected KQL rows | Expected Sigma result |
+| --- | ---: | --- |
+| Observed name | 1 | Match |
+| Unrelated client in approved folder | 0 | No match |
+| Client in alternate directory | 1 | Match |
+| Non-service file in same directory | 0 | No match |
+| Outside the 7-day scan | 0 | — |
+
+A dash means this example has no Sigma assertion.
+
 ## Query (KQL)
+
+[Open query.kql](query.kql)
 
 ```kql
 // TH-2026-0005 Rogue ScreenConnect client services on Windows
@@ -32,7 +61,7 @@ DeviceProcessEvents
 
 A portable [Sigma version](query.sigma.yml) is included for other SIEMs.
 
-## When it fires
+## Investigate a match
 
 1. Review strong identity signals such as the executable hash, package provenance, and signing information. Compare them with the approved remote support package for that device.
 2. Find the associated Windows service in the device timeline and compare its configured executable and account with the device’s expected configuration.
@@ -55,4 +84,5 @@ Requires Windows process creation data. Use DeviceProcessEvents in Microsoft Def
 - <https://attack.mitre.org/techniques/T1219/002/>
 
 ---
-*Validation level `syntax`: `syntax` means the query passed automated checks but has not been run against live data. Test in your own environment before relying on it.*
+
+Validation level · `syntax`. Offline tests cannot establish live alert volume or coverage in your environment. [Validation history](https://github.com/R0Liii/144ThreatHunter-Queries/actions/workflows/validate.yml)
