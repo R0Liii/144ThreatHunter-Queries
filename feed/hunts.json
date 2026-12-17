@@ -6,6 +6,29 @@
       "examples": {
         "exchangeAdapter": false,
         "kql": 5,
+        "sigma": 0
+      },
+      "id": "TH-2026-0025",
+      "kql": "// TH-2026-0025 Developer editor connections to Open VSX campaign C2\n// Platform: Microsoft Defender XDR advanced hunting.\n// MITRE ATT&CK: T1071.001\nlet Lookback = 30d;\nDeviceNetworkEvents\n| where Timestamp >= ago(Lookback)\n| where RemoteIP in (\"91.108.240.156\", \"107.189.16.215\", \"107.189.27.46\", \"107.189.27.233\", \"178.16.54.222\", \"193.57.9.17\", \"193.57.9.155\", \"216.126.231.122\", \"158.173.51.187\")\n| where InitiatingProcessFileName in~ (\"Code.exe\", \"node.exe\")\n| project Timestamp, DeviceId, DeviceName, ReportId, RemoteIP, RemoteUrl, RemotePort, InitiatingProcessFileName, InitiatingProcessCommandLine\n| order by Timestamp desc\n",
+      "platforms": [
+        "defender-xdr"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Unit 42 identified malicious, typosquatted Open VSX Solidity extensions that established persistence and contacted campaign infrastructure after installation. This hunt identifies outbound connections from Visual Studio Code or its Node.js extension host to the vendor-published campaign IP addresses. A match is an investigation lead: confirm the installed extensions and process lineage before attributing activity.",
+      "techniques": [
+        "T1071.001"
+      ],
+      "title": "Developer editor connections to Open VSX campaign C2",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-17-open-vsx-extension-c2",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
+      "date": "2026-12-17",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 5,
         "sigma": 4
       },
       "id": "TH-2026-0024",
