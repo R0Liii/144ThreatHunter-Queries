@@ -10,7 +10,7 @@
         {
           "ActionType": "ProcessCreated",
           "FileName": "wscript.exe",
-          "ProcessCommandLine": "wscript.exe C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\Start Menu\\\\Programs\\\\Startup\\\\zz9911v10.vbs",
+          "ProcessCommandLine": "wscript.exe C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\zz9911v10.vbs",
           "ReportId": 2301
         }
       ],
@@ -26,7 +26,7 @@
         {
           "ActionType": "ProcessCreated",
           "FileName": "wscript.exe",
-          "ProcessCommandLine": "wscript.exe C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\Start Menu\\\\Programs\\\\Startup\\\\maintenance.vbs",
+          "ProcessCommandLine": "wscript.exe C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\maintenance.vbs",
           "ReportId": 2302
         }
       ],
@@ -38,7 +38,7 @@
         {
           "ActionType": "ProcessCreated",
           "FileName": "CSCRIPT.EXE",
-          "ProcessCommandLine": "CSCRIPT.EXE C:\\\\PROGRAMDATA\\\\MICROSOFT\\\\WINDOWS\\\\START MENU\\\\PROGRAMS\\\\STARTUP\\\\ZZ9911_BEACON.VBS",
+          "ProcessCommandLine": "CSCRIPT.EXE C:\\PROGRAMDATA\\MICROSOFT\\WINDOWS\\START MENU\\PROGRAMS\\STARTUP\\ZZ9911_BEACON.VBS",
           "ReportId": 2303
         }
       ],
@@ -54,7 +54,7 @@
         {
           "ActionType": "ProcessCreated",
           "FileName": "wscript.exe",
-          "ProcessCommandLine": "wscript.exe C:\\\\Temp\\\\zz9911v10.vbs",
+          "ProcessCommandLine": "wscript.exe C:\\Temp\\zz9911v10.vbs",
           "ReportId": 2304
         }
       ],
@@ -66,7 +66,7 @@
         {
           "ActionType": "ProcessCreated",
           "FileName": "wscript.exe",
-          "ProcessCommandLine": "wscript.exe C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\Start Menu\\\\Programs\\\\Startup\\\\zz9911v10.vbs",
+          "ProcessCommandLine": "wscript.exe C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\zz9911v10.vbs",
           "ReportId": 2305,
           "age_seconds": 2592060
         }
