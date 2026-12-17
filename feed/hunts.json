@@ -8,6 +8,31 @@
         "kql": 5,
         "sigma": 4
       },
+      "id": "TH-2026-0024",
+      "kql": "// TH-2026-0024 Application runtime reading credential files on Linux\n// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.\n// MITRE ATT&CK: T1552.001, T1552.004\nlet Lookback = 7d;\nDeviceProcessEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"ProcessCreated\"\n| where FileName in~ (\"cat\", \"grep\", \"find\", \"head\", \"tar\")\n| where InitiatingProcessFileName startswith \"php\"\n    or InitiatingProcessFileName in~ (\"java\", \"node\", \"sh\", \"bash\")\n| where ProcessCommandLine has_any (\".env\", \"db.inc\", \"credentials.php\", \"wp-config.php\",\n    \"authorized_keys\", \"id_rsa\", \".netrc\", \"DB_PASSWORD\", \"mysql.sql-auth.json\")\n| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,\n    ProcessCommandLine, ProcessId, AccountDomain, AccountName, InitiatingProcessFileName,\n    InitiatingProcessFolderPath, InitiatingProcessCommandLine, InitiatingProcessId,\n    InitiatingProcessAccountDomain, InitiatingProcessAccountName, InitiatingProcessIntegrityLevel\n| order by Timestamp desc\n",
+      "platforms": [
+        "defender-xdr",
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Microsoft observed Linux application contexts initiating command-line searches for configuration, credential, and key files during an intrusion linked to a CyberStrikeAI instance. This hunt identifies file-reading or search utilities launched by application runtimes with references to high-value credential material. A match is an investigation lead: validate the application role and approved maintenance before attributing activity.",
+      "techniques": [
+        "T1552.001",
+        "T1552.004"
+      ],
+      "title": "Application runtime reading credential files on Linux",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-17-application-runtime-credential-file-discovery",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
+      "date": "2026-12-17",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 5,
+        "sigma": 4
+      },
       "id": "TH-2026-0023",
       "kql": "// TH-2026-0023 Startup VBScript with zz9911 campaign naming\n// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.\n// MITRE ATT&CK: T1059.005, T1547.001\nlet Lookback = 30d;\nDeviceProcessEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"ProcessCreated\"\n| where FileName in~ (\"wscript.exe\", \"cscript.exe\")\n| where ProcessCommandLine contains @\"\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\\"\n| where ProcessCommandLine contains \"zz9911\"\n| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,\n    ProcessCommandLine, ProcessId, AccountDomain, AccountName, InitiatingProcessFileName,\n    InitiatingProcessFolderPath, InitiatingProcessCommandLine, InitiatingProcessId,\n    InitiatingProcessAccountDomain, InitiatingProcessAccountName,\n    InitiatingProcessIntegrityLevel\n| order by Timestamp desc\n",
       "platforms": [

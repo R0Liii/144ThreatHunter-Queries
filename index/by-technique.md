@@ -96,6 +96,18 @@
 | 2026-12-17 | [TH-2026-0023](../hunts/2026/2026-12-17-startup-vbscript-zz9911) | Startup VBScript with zz9911 campaign naming | high |
 | 2026-12-15 | [TH-2026-0020](../hunts/2026/2026-12-15-deutz-updater-writing-startup-scripts) | Deutz updater writing scripts to Windows Startup | high |
 
+## [T1552.001](https://attack.mitre.org/techniques/T1552/001/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-17 | [TH-2026-0024](../hunts/2026/2026-12-17-application-runtime-credential-file-discovery) | Application runtime reading credential files on Linux | high |
+
+## [T1552.004](https://attack.mitre.org/techniques/T1552/004/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-17 | [TH-2026-0024](../hunts/2026/2026-12-17-application-runtime-credential-file-discovery) | Application runtime reading credential files on Linux | high |
+
 ## [T1564.008](https://attack.mitre.org/techniques/T1564/008/)
 
 | Date | ID | Hunt | Severity |

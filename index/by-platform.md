@@ -4,6 +4,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-17 | [TH-2026-0024](../hunts/2026/2026-12-17-application-runtime-credential-file-discovery) | Application runtime reading credential files on Linux | high |
 | 2026-12-17 | [TH-2026-0023](../hunts/2026/2026-12-17-startup-vbscript-zz9911) | Startup VBScript with zz9911 campaign naming | high |
 | 2026-12-16 | [TH-2026-0022](../hunts/2026/2026-12-16-iis-worker-starting-msbuild) | IIS worker starting MSBuild | high |
 | 2026-12-15 | [TH-2026-0020](../hunts/2026/2026-12-15-deutz-updater-writing-startup-scripts) | Deutz updater writing scripts to Windows Startup | high |
@@ -19,6 +20,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-17 | [TH-2026-0024](../hunts/2026/2026-12-17-application-runtime-credential-file-discovery) | Application runtime reading credential files on Linux | high |
 | 2026-12-17 | [TH-2026-0023](../hunts/2026/2026-12-17-startup-vbscript-zz9911) | Startup VBScript with zz9911 campaign naming | high |
 | 2026-12-16 | [TH-2026-0022](../hunts/2026/2026-12-16-iis-worker-starting-msbuild) | IIS worker starting MSBuild | high |
 | 2026-12-16 | [TH-2026-0021](../hunts/2026/2026-12-16-vcenter-sso-directory-entry-creation) | vCenter SSO directory entries created by vmdird | high |
