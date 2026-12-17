@@ -1,0 +1,16 @@
+// TH-2026-0023 Startup VBScript with zz9911 campaign naming
+// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.
+// MITRE ATT&CK: T1059.005, T1547.001
+let Lookback = 30d;
+DeviceProcessEvents
+| where Timestamp >= ago(Lookback)
+| where ActionType == "ProcessCreated"
+| where FileName in~ ("wscript.exe", "cscript.exe")
+| where ProcessCommandLine contains @"\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\"
+| where ProcessCommandLine contains "zz9911"
+| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,
+    ProcessCommandLine, ProcessId, AccountDomain, AccountName, InitiatingProcessFileName,
+    InitiatingProcessFolderPath, InitiatingProcessCommandLine, InitiatingProcessId,
+    InitiatingProcessAccountDomain, InitiatingProcessAccountName,
+    InitiatingProcessIntegrityLevel
+| order by Timestamp desc
