@@ -1203,20 +1203,6 @@
       "url": "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/",
       "weight": 1.5
     },
-    "url:https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/",
-      "publishable": true,
-      "published": "2026-11-18T11:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:04.946252+00:00",
-      "source": "Cisco Talos",
-      "summary": "The evolution of malware command-and-control (C2) infrastructure has shifted away from fragile, centralized servers and hardcoded domains toward resilient, decentralized blockchain networks that eliminate single points of failure.",
-      "title": "The challenge of defending against bulletproof dead drops on public blockchains",
-      "url": "https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/",
-      "weight": 1.5
-    },
     "url:https://blog.talosintelligence.com/the-good-chocolate/": {
       "cves": [],
       "kev": false,
@@ -1271,20 +1257,6 @@
       "summary": "Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.",
       "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
       "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
-      "weight": 1.5
-    },
-    "url:https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/",
-      "publishable": true,
-      "published": "2026-11-18T11:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:04.946254+00:00",
-      "source": "Cisco Talos",
-      "summary": "Cisco Talos discovered malicious infrastructure associated with a financially motivated threat group we are tracking as UAT-12643.",
-      "title": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing",
-      "url": "https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/",
       "weight": 1.5
     },
     "url:https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424": {
@@ -1455,6 +1427,20 @@
       "url": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
       "weight": 1.0
     },
+    "url:https://therecord.media/british-brands-report-wave-of-christmas-breaches": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "publishable": true,
+      "published": "2026-12-18T11:26:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T15:04:52.938489+00:00",
+      "source": "The Record",
+      "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
+      "title": "More than 20 brands hit in 10 days as Britain\u2019s Christmas cyber breach wave spreads",
+      "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "weight": 1.0
+    },
     "url:https://therecord.media/california-lawmakers-push-ai-safety-legislation": {
       "cves": [],
       "kev": false,
@@ -1581,6 +1567,20 @@
       "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
       "weight": 1.0
     },
+    "url:https://therecord.media/crypto-thefts-hit-record-ten-billion": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/crypto-thefts-hit-record-ten-billion",
+      "publishable": true,
+      "published": "2026-12-18T09:17:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T15:04:52.938492+00:00",
+      "source": "The Record",
+      "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+      "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+      "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+      "weight": 1.0
+    },
     "url:https://therecord.media/cyberattack-college-board-ai": {
       "cves": [],
       "kev": false,
@@ -1663,6 +1663,20 @@
       "summary": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
       "title": "European Commission: Meta likely broke the law by allowing scam ads",
       "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+      "publishable": true,
+      "published": "2026-12-18T14:20:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T15:04:52.938480+00:00",
+      "source": "The Record",
+      "summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to \u201clure targets into fraudulent employment interviews and \u2018code review tests\u2019 that surreptitiously installed malware on victims' computers\u201d since July.",
+      "title": "FBI warns of fake \u2018CITA Lab\u2019 company operating as North Korean front for blockchain attacks",
+      "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
       "weight": 1.0
     },
     "url:https://therecord.media/fifa-data-breach-limited": {
@@ -2251,6 +2265,20 @@
       "summary": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia\u2019s state-owned postal service.",
       "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
       "url": "https://therecord.media/russia-post-cyberattack-sentencing",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/russian-hacker-artem-revenskii-sentenced": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+      "publishable": true,
+      "published": "2026-12-18T09:10:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T15:04:52.938494+00:00",
+      "source": "The Record",
+      "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
+      "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+      "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
       "weight": 1.0
     },
     "url:https://therecord.media/sap-germany-cyberattack-github": {
@@ -3167,6 +3195,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "publishable": true,
+      "published": "2026-12-18T08:13:51+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T15:04:52.880419+00:00",
+      "source": "BleepingComputer",
+      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+      "title": "1Password links November security breach to fake job interview",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/": {
       "cves": [],
       "kev": false,
@@ -3489,6 +3531,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "publishable": true,
+      "published": "2026-12-18T11:24:48+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T15:04:52.880410+00:00",
+      "source": "BleepingComputer",
+      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/": {
       "cves": [],
       "kev": false,
@@ -3515,6 +3571,20 @@
       "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
       "title": "Canada says AI-driven attack breached its export permit system",
       "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "publishable": true,
+      "published": "2026-12-18T15:00:10+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T15:04:52.880401+00:00",
+      "source": "BleepingComputer",
+      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/": {
@@ -3813,6 +3883,20 @@
       "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
       "title": "Czech government shuts down IT systems to contain cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "publishable": true,
+      "published": "2026-12-18T10:20:40+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T15:04:52.880414+00:00",
+      "source": "BleepingComputer",
+      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/": {
@@ -5309,6 +5393,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-resurfaces-after-fbi-arrests-uses-old-pgp-keys-as-proof/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "publishable": true,
+      "published": "2026-12-18T09:16:32+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T15:04:52.880416+00:00",
+      "source": "BleepingComputer",
+      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/": {
       "cves": [],
       "kev": false,
@@ -5744,25 +5842,6 @@
       "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
       "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
       "weight": 1.0
-    },
-    "url:https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog": {
-      "cves": [
-        "CVE-2024-10441",
-        "CVE-2026-40217",
-        "CVE-2026-90436",
-        "CVE-2026-90817"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "publishable": true,
-      "published": "2026-11-18T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495132+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.&nbsp; CVE-2024-10441 Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability CVE-2026-40217 BerriAI LiteLLM Unprotected Alternate Channel Vulnerability CVE-2026-90436 Apache Axis Unsafe Reflection Vulnerability CVE-2026-90817 Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.&nbsp; Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identi",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "weight": 1.8
     },
     "url:https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog": {
       "cves": [
@@ -7113,6 +7192,20 @@
       "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
       "weight": 1.8
     },
+    "url:https://www.huntress.com/blog/2026-rapid-response-rewind": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.huntress.com/blog/2026-rapid-response-rewind",
+      "publishable": true,
+      "published": "2026-12-18T14:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T15:04:52.788318+00:00",
+      "source": "Huntress Blog",
+      "summary": "Tradecraft Tuesday recap: how Huntress runs a cybersecurity Rapid Response, 2026's biggest incidents, lessons learned and predictions for 2027.",
+      "title": "Rapid Response Rewind: 2026 Incident Recap | Huntress",
+      "url": "https://www.huntress.com/blog/2026-rapid-response-rewind",
+      "weight": 1.4
+    },
     "url:https://www.huntress.com/blog/ad-rms-the-forgery-crosses-the-trust": {
       "cves": [],
       "kev": false,
@@ -7521,20 +7614,6 @@
       "url": "https://www.huntress.com/blog/tragic-quadrant-everyday-pests",
       "weight": 1.4
     },
-    "url:https://www.huntress.com/blog/what-bec-looks-like": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/what-bec-looks-like",
-      "publishable": true,
-      "published": "2026-11-18T08:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.345640+00:00",
-      "source": "Huntress Blog",
-      "summary": "BEC hides in the vendor and billing threads you already trust. See how a Huntress team caught one, and the inbox rules and signs to watch for.",
-      "title": "What Business Email Compromise (BEC) Looks Like & How to Catch It",
-      "url": "https://www.huntress.com/blog/what-bec-looks-like",
-      "weight": 1.4
-    },
     "url:https://www.huntress.com/blog/what-is-threat-hunting": {
       "cves": [],
       "kev": false,
@@ -7777,5 +7856,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-18T05:31:44.068451+00:00"
+  "updated": "2026-12-18T15:04:52.938721+00:00"
 }
