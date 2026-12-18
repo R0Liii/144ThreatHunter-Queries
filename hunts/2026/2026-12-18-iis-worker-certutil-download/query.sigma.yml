@@ -1,0 +1,35 @@
+title: IIS Worker Launching Certutil for Web Download
+id: e4a0bd2c-e5f5-4aa6-af2d-4502af4759ae
+status: experimental
+description: Detects Certutil launched directly by an IIS worker process with a web URL in its command line. Unit 42 observed Certutil downloading a follow-on implant during NemesIIS exploitation. Validate approved web-application workflows before treating a match as suspicious.
+references:
+    - https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
+    - https://attack.mitre.org/techniques/T1105/
+author: 144 Cybersecurity
+date: 2026-12-18
+tags:
+    - attack.command_and_control
+    - attack.t1105
+logsource:
+    product: windows
+    category: process_creation
+detection:
+    selection_parent:
+        ParentImage|endswith: '\\w3wp.exe'
+    selection_child:
+        Image|endswith: '\\certutil.exe'
+    selection_url:
+        CommandLine|contains:
+            - 'http://'
+            - 'https://'
+    condition: all of selection_*
+fields:
+    - Computer
+    - Image
+    - CommandLine
+    - ParentImage
+    - ParentCommandLine
+falsepositives:
+    - Approved IIS applications or maintenance workflows that use Certutil to retrieve files.
+    - Legacy web applications that launch Microsoft utilities from an IIS worker process.
+level: high
