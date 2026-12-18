@@ -5,6 +5,7 @@
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
 | 2026-12-18 | [TH-2026-0026](../hunts/2026/2026-12-18-iis-worker-certutil-download) | IIS worker launching Certutil for web download | high |
+| 2026-12-18 | [TH-2026-0027](../hunts/2026/2026-12-18-serdia-rundll32-helper) | Rundll32 loading SerDia campaign helper DLL | high |
 | 2026-12-17 | [TH-2026-0024](../hunts/2026/2026-12-17-application-runtime-credential-file-discovery) | Application runtime reading credential files on Linux | high |
 | 2026-12-17 | [TH-2026-0025](../hunts/2026/2026-12-17-open-vsx-extension-c2) | Developer editor connections to Open VSX campaign C2 | high |
 | 2026-12-17 | [TH-2026-0023](../hunts/2026/2026-12-17-startup-vbscript-zz9911) | Startup VBScript with zz9911 campaign naming | high |
@@ -23,6 +24,7 @@
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
 | 2026-12-18 | [TH-2026-0026](../hunts/2026/2026-12-18-iis-worker-certutil-download) | IIS worker launching Certutil for web download | high |
+| 2026-12-18 | [TH-2026-0027](../hunts/2026/2026-12-18-serdia-rundll32-helper) | Rundll32 loading SerDia campaign helper DLL | high |
 | 2026-12-17 | [TH-2026-0024](../hunts/2026/2026-12-17-application-runtime-credential-file-discovery) | Application runtime reading credential files on Linux | high |
 | 2026-12-17 | [TH-2026-0023](../hunts/2026/2026-12-17-startup-vbscript-zz9911) | Startup VBScript with zz9911 campaign naming | high |
 | 2026-12-16 | [TH-2026-0022](../hunts/2026/2026-12-16-iis-worker-starting-msbuild) | IIS worker starting MSBuild | high |

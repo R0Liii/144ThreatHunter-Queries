@@ -75,6 +75,12 @@
 | --- | --- | --- | --- |
 | 2026-12-12 | [TH-2026-0017](../hunts/2026/2026-12-12-quick-assist-followed-by-msi-from-downloads) | Quick Assist followed by MSI from Downloads | medium |
 
+## [T1218.011](https://attack.mitre.org/techniques/T1218/011/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-18 | [TH-2026-0027](../hunts/2026/2026-12-18-serdia-rundll32-helper) | Rundll32 loading SerDia campaign helper DLL | high |
+
 ## [T1219.002](https://attack.mitre.org/techniques/T1219/002/)
 
 | Date | ID | Hunt | Severity |
@@ -119,6 +125,12 @@
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
 | 2026-12-17 | [TH-2026-0024](../hunts/2026/2026-12-17-application-runtime-credential-file-discovery) | Application runtime reading credential files on Linux | high |
+
+## [T1555](https://attack.mitre.org/techniques/T1555/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-18 | [TH-2026-0027](../hunts/2026/2026-12-18-serdia-rundll32-helper) | Rundll32 loading SerDia campaign helper DLL | high |
 
 ## [T1564.008](https://attack.mitre.org/techniques/T1564/008/)
 
