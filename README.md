@@ -28,6 +28,7 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 <!-- latest-hunts:start -->
 | Date | ID | Hunt | ATT&CK | Severity |
 | --- | --- | --- | --- | --- |
+| 2026-12-18 | [TH-2026-0028](hunts/2026/2026-12-18-com-entra-signin-infrastructure) | Entra user sign-ins from Com campaign infrastructure | T1078.004 | high |
 | 2026-12-18 | [TH-2026-0027](hunts/2026/2026-12-18-serdia-rundll32-helper) | Rundll32 loading SerDia campaign helper DLL | T1218.011, T1555 | high |
 | 2026-12-18 | [TH-2026-0026](hunts/2026/2026-12-18-iis-worker-certutil-download) | IIS worker launching Certutil for web download | T1105 | high |
 | 2026-12-17 | [TH-2026-0025](hunts/2026/2026-12-17-open-vsx-extension-c2) | Developer editor connections to Open VSX campaign C2 | T1071.001 | high |
@@ -37,7 +38,6 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 | 2026-12-16 | [TH-2026-0021](hunts/2026/2026-12-16-vcenter-sso-directory-entry-creation) | vCenter SSO directory entries created by vmdird | T1098, T1136.003 | high |
 | 2026-12-15 | [TH-2026-0020](hunts/2026/2026-12-15-deutz-updater-writing-startup-scripts) | Deutz updater writing scripts to Windows Startup | T1059.005, T1547.001 | high |
 | 2026-12-14 | [TH-2026-0019](hunts/2026/2026-12-14-sql-server-spawning-encoded-powershell) | SQL Server spawning encoded PowerShell | T1059.001 | high |
-| 2026-12-13 | [TH-2026-0018](hunts/2026/2026-12-13-iis-workers-creating-aspx-files-in-web-roots) | IIS workers creating ASPX files in web roots | T1505.003 | medium |
 <!-- latest-hunts:end -->
 
 ## Use a hunt

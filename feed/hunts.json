@@ -5,6 +5,29 @@
       "date": "2026-12-18",
       "examples": {
         "exchangeAdapter": false,
+        "kql": 4,
+        "sigma": 0
+      },
+      "id": "TH-2026-0028",
+      "kql": "// TH-2026-0028 Entra user sign-ins from Com campaign infrastructure\n// Platform: Microsoft Sentinel.\n// MITRE ATT&CK: T1078.004\nlet Lookback = 30d;\nSigninLogs\n| where TimeGenerated >= ago(Lookback)\n| where ResultType == \"0\"\n| where IPAddress in (\"179.43.185.226\", \"72.128.36.36\", \"213.210.58.97\")\n| project TimeGenerated, AADTenantId, UserPrincipalName, UserId, IPAddress,\n    AutonomousSystemNumber, AuthenticationProtocol, AppId\n| order by TimeGenerated desc\n",
+      "platforms": [
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Unit 42 observed Com-affiliated extortion operators use three reported remote infrastructure addresses to access Microsoft 365 cloud services with compromised identities. This hunt identifies successful Entra user sign-ins from those addresses in Sentinel SigninLogs. A match is an investigation lead: validate the user, application, source-address ownership, and related identity changes before attributing activity.",
+      "techniques": [
+        "T1078.004"
+      ],
+      "title": "Entra user sign-ins from Com campaign infrastructure",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-18-com-entra-signin-infrastructure",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
+      "date": "2026-12-18",
+      "examples": {
+        "exchangeAdapter": false,
         "kql": 5,
         "sigma": 4
       },
