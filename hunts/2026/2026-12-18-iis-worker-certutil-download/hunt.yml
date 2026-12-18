@@ -1,0 +1,46 @@
+{
+  "id": "TH-2026-0026",
+  "title": "IIS worker launching Certutil for web download",
+  "date": "2026-12-18",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceProcessEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0011"
+    ],
+    "techniques": [
+      "T1105"
+    ]
+  },
+  "threat": {
+    "name": "NemesIIS exploitation",
+    "cves": [
+      "CVE-2026-142748"
+    ]
+  },
+  "summary": "Unit 42 observed NemesIIS exploitation in which attackers used Certutil to download a follow-on implant from a compromised IIS or Exchange server. This hunt identifies Certutil launched directly by an IIS worker process with a web URL in its command line. A match is an investigation lead: validate approved web-application workflows and process lineage before attributing activity.",
+  "sources": [
+    "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table",
+    "https://attack.mitre.org/techniques/T1105/"
+  ],
+  "false_positives": [
+    "A custom IIS application or approved web-service maintenance workflow that invokes Certutil to retrieve a file.",
+    "Legacy web applications that use IIS worker processes to launch signed Microsoft utilities; validate application ownership and change records."
+  ],
+  "tuning": "Scope to known IIS or Exchange servers, retain the direct w3wp.exe parent and web-URL predicates, and suppress only reviewed application workflows after verifying the command line, destination, application-pool identity, and change history.",
+  "triage": [
+    "Confirm the device is an IIS or Exchange server, identify the application pool and web application associated with the w3wp.exe parent, and review its patch and exposure status.",
+    "Review the full Certutil command line, destination URL, output path, file hash, subsequent process execution, and related network or web-server telemetry.",
+    "If suspicious, preserve relevant IIS and endpoint telemetry, investigate for unauthorized web-shell or configuration changes, contain the server under the incident-response process, and rotate affected secrets as appropriate."
+  ],
+  "validated": "syntax"
+}
