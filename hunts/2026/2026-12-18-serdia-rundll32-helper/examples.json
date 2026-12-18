@@ -1,0 +1,78 @@
+{
+  "id": "TH-2026-0027",
+  "question": "Did rundll32.exe execute with either named SerDia campaign helper DLL in its command line?",
+  "interpretation": "A match is a targeted lead, not proof of compromise. Verify the DLL path and hash, parent process, updater history, and related Startup activity before attribution.",
+  "window_days": 30,
+  "cases": [
+    {
+      "case": "Reported 32-bit helper",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "rundll32.exe",
+          "ProcessCommandLine": "rundll32.exe C:\\\\ProgramData\\\\sample\\\\zzd32.dll,Entry",
+          "ReportId": 27
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 27
+        }
+      ]
+    },
+    {
+      "case": "Reported 64-bit helper mixed case",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "RUNDLL32.EXE",
+          "ProcessCommandLine": "RUNDLL32.EXE C:\\\\ProgramData\\\\sample\\\\ZZD64.DLL,Entry",
+          "ReportId": 28
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 28
+        }
+      ]
+    },
+    {
+      "case": "Different helper name",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "rundll32.exe",
+          "ProcessCommandLine": "rundll32.exe C:\\\\ProgramData\\\\sample\\\\helper.dll,Entry",
+          "ReportId": 29
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Boundary helper spelling",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "rundll32.exe",
+          "ProcessCommandLine": "rundll32.exe C:\\\\ProgramData\\\\sample\\\\zzd32.dll.old,Entry",
+          "ReportId": 30
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Stale reported helper",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "rundll32.exe",
+          "ProcessCommandLine": "rundll32.exe C:\\\\ProgramData\\\\sample\\\\zzd64.dll,Entry",
+          "ReportId": 31,
+          "age_seconds": 2592060
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}
