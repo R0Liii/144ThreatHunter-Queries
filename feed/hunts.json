@@ -1,6 +1,31 @@
 {
   "hunts": [
     {
+      "cves": [],
+      "date": "2026-12-18",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 5,
+        "sigma": 4
+      },
+      "id": "TH-2026-0027",
+      "kql": "// TH-2026-0027 Rundll32 loading SerDia campaign helper DLL\n// MITRE ATT&CK: T1218.011, T1555\nlet Lookback = 30d;\nDeviceProcessEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"ProcessCreated\"\n| where FileName =~ \"rundll32.exe\"\n| where ProcessCommandLine has_any (\"zzd32.dll\", \"zzd64.dll\")\n| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,\n    ProcessCommandLine, ProcessId, AccountDomain, AccountName, InitiatingProcessFileName,\n    InitiatingProcessFolderPath, InitiatingProcessCommandLine, InitiatingProcessId,\n    InitiatingProcessAccountDomain, InitiatingProcessAccountName,\n    InitiatingProcessIntegrityLevel\n| order by Timestamp desc\n",
+      "platforms": [
+        "defender-xdr",
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Microsoft observed the SerDia updater supply-chain attack use rundll32.exe to load the named zzd32.dll or zzd64.dll helper DLLs after payload delivery. This hunt identifies that narrow execution pattern in endpoint process telemetry. A match is an investigation lead: validate the command line, file path, updater history, and surrounding startup activity before attribution.",
+      "techniques": [
+        "T1218.011",
+        "T1555"
+      ],
+      "title": "Rundll32 loading SerDia campaign helper DLL",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-18-serdia-rundll32-helper",
+      "validated": "syntax"
+    },
+    {
       "cves": [
         "CVE-2026-142748"
       ],

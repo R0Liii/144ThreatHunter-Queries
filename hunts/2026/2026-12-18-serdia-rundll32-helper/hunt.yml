@@ -1,0 +1,48 @@
+{
+  "id": "TH-2026-0027",
+  "title": "Rundll32 loading SerDia campaign helper DLL",
+  "date": "2026-12-18",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceProcessEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0002",
+      "TA0005"
+    ],
+    "techniques": [
+      "T1218.011",
+      "T1555"
+    ]
+  },
+  "threat": {
+    "name": "SerDia updater supply-chain attack",
+    "cves": [],
+    "actors": []
+  },
+  "summary": "Microsoft observed the SerDia updater supply-chain attack use rundll32.exe to load the named zzd32.dll or zzd64.dll helper DLLs after payload delivery. This hunt identifies that narrow execution pattern in endpoint process telemetry. A match is an investigation lead: validate the command line, file path, updater history, and surrounding startup activity before attribution.",
+  "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table",
+    "https://attack.mitre.org/techniques/T1218/011/",
+    "https://attack.mitre.org/techniques/T1555/"
+  ],
+  "false_positives": [
+    "Authorized software that uses rundll32.exe to load a DLL coincidentally named zzd32.dll or zzd64.dll.",
+    "Forensic or incident-response work that intentionally reproduces the reported DLL names in a controlled evidence set."
+  ],
+  "tuning": "Requires Microsoft Defender for Endpoint process creation telemetry. Use the Sentinel variant only where DeviceProcessEvents is ingested. Keep the rundll32.exe image and the exact reported DLL-name constraints together; do not generalize this to all rundll32 activity. Start with a 30-day lookback because delivered payloads may execute later. Validate file hashes, signing, path, software-distribution records, and related startup-script events before allowlisting. This hunt does not detect renamed helpers or execution without process telemetry.",
+  "triage": [
+    "Confirm rundll32.exe command line, loaded DLL path, file hash, signer, account, and parent process; preserve the related endpoint timeline.",
+    "Review whether the device received the affected Deutz update or an internal mirror, then examine Startup folders and nearby wscript.exe, cscript.exe, PowerShell, file, registry, and network events.",
+    "Assess browser and Windows credential exposure on confirmed affected devices, contain according to incident procedures, and validate approved software-distribution activity with the owner."
+  ],
+  "validated": "syntax"
+}

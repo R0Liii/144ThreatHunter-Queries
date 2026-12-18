@@ -1,0 +1,27 @@
+title: Rundll32 Loading SerDia Campaign Helper DLL
+id: 7f543825-8325-44e8-903f-39601285e735
+status: experimental
+description: Detects rundll32.exe command lines referencing the zzd32.dll or zzd64.dll helper DLLs reported in the SerDia updater supply-chain attack.
+references:
+  - https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/
+author: 144 Cybersecurity
+date: 2026-12-18
+tags:
+  - attack.execution
+  - attack.defense_evasion
+  - attack.t1218.011
+  - attack.t1555
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection_image:
+    Image|endswith: '\\rundll32.exe'
+  selection_dll:
+    CommandLine|contains:
+      - 'zzd32.dll'
+      - 'zzd64.dll'
+  condition: selection_image and selection_dll
+falsepositives:
+  - Authorized software using the exact reported DLL names
+level: high

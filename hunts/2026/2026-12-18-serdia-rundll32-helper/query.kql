@@ -1,0 +1,14 @@
+// TH-2026-0027 Rundll32 loading SerDia campaign helper DLL
+// MITRE ATT&CK: T1218.011, T1555
+let Lookback = 30d;
+DeviceProcessEvents
+| where Timestamp >= ago(Lookback)
+| where ActionType == "ProcessCreated"
+| where FileName =~ "rundll32.exe"
+| where ProcessCommandLine has_any ("zzd32.dll", "zzd64.dll")
+| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,
+    ProcessCommandLine, ProcessId, AccountDomain, AccountName, InitiatingProcessFileName,
+    InitiatingProcessFolderPath, InitiatingProcessCommandLine, InitiatingProcessId,
+    InitiatingProcessAccountDomain, InitiatingProcessAccountName,
+    InitiatingProcessIntegrityLevel
+| order by Timestamp desc
