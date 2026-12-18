@@ -54,7 +54,7 @@
         {
           "ActionType": "ProcessCreated",
           "FileName": "rundll32.exe",
-          "ProcessCommandLine": "rundll32.exe C:\\\\ProgramData\\\\sample\\\\zzd32.dll.old,Entry",
+          "ProcessCommandLine": "rundll32.exe C:\\ProgramData\\sample\\zzd320.dll,Entry",
           "ReportId": 30
         }
       ],
