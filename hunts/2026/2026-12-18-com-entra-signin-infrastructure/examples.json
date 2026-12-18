@@ -1,0 +1,86 @@
+{
+  "id": "TH-2026-0028",
+  "question": "Which successful Entra user sign-ins used the Com-affiliated campaign infrastructure reported by Unit 42?",
+  "interpretation": "Each returned row is a successful sign-in from one of the three reported addresses in the last 30 days. Confirm ownership, business purpose, tenant context, and related identity changes before escalation.",
+  "window_days": 30,
+  "cases": [
+    {
+      "case": "Matching successful sign-in",
+      "events": [
+        {
+          "AADTenantId": "tenant-example",
+          "UserPrincipalName": "alex@example.invalid",
+          "UserId": "user-001",
+          "IPAddress": "179.43.185.226",
+          "ResultType": "0",
+          "AutonomousSystemNumber": "64500",
+          "AuthenticationProtocol": "oauth2",
+          "AppId": "00000003-0000-0000-c000-000000000000",
+          "age_seconds": 60
+        }
+      ],
+      "expect": [
+        {
+          "UserPrincipalName": "alex@example.invalid",
+          "IPAddress": "179.43.185.226"
+        }
+      ]
+    },
+    {
+      "case": "Nonmatching source address",
+      "events": [
+        {
+          "AADTenantId": "tenant-example",
+          "UserPrincipalName": "sam@example.invalid",
+          "UserId": "user-002",
+          "IPAddress": "192.0.2.45",
+          "ResultType": "0",
+          "AutonomousSystemNumber": "64501",
+          "AuthenticationProtocol": "oauth2",
+          "AppId": "00000003-0000-0000-c000-000000000000",
+          "age_seconds": 60
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Boundary event inside lookback",
+      "events": [
+        {
+          "AADTenantId": "tenant-example",
+          "UserPrincipalName": "casey@example.invalid",
+          "UserId": "user-003",
+          "IPAddress": "213.210.58.97",
+          "ResultType": "0",
+          "AutonomousSystemNumber": "64502",
+          "AuthenticationProtocol": "oauth2",
+          "AppId": "00000003-0000-0000-c000-000000000000",
+          "age_seconds": 2591940
+        }
+      ],
+      "expect": [
+        {
+          "UserPrincipalName": "casey@example.invalid",
+          "IPAddress": "213.210.58.97"
+        }
+      ]
+    },
+    {
+      "case": "Stale campaign address event",
+      "events": [
+        {
+          "AADTenantId": "tenant-example",
+          "UserPrincipalName": "taylor@example.invalid",
+          "UserId": "user-004",
+          "IPAddress": "72.128.36.36",
+          "ResultType": "0",
+          "AutonomousSystemNumber": "64503",
+          "AuthenticationProtocol": "oauth2",
+          "AppId": "00000003-0000-0000-c000-000000000000",
+          "age_seconds": 2592060
+        }
+      ],
+      "expect": []
+    }
+  ]
+}
