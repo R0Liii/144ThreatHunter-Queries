@@ -1,0 +1,42 @@
+{
+  "id": "TH-2026-0028",
+  "title": "Entra user sign-ins from Com campaign infrastructure",
+  "date": "2026-12-18",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "sentinel"
+  ],
+  "tables": [
+    "SigninLogs"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0001"
+    ],
+    "techniques": [
+      "T1078.004"
+    ]
+  },
+  "threat": {
+    "name": "Com-affiliated identity-centric extortion"
+  },
+  "summary": "Unit 42 observed Com-affiliated extortion operators use three reported remote infrastructure addresses to access Microsoft 365 cloud services with compromised identities. This hunt identifies successful Entra user sign-ins from those addresses in Sentinel SigninLogs. A match is an investigation lead: validate the user, application, source-address ownership, and related identity changes before attributing activity.",
+  "sources": [
+    "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+    "https://learn.microsoft.com/azure/azure-monitor/reference/tables/signinlogs",
+    "https://attack.mitre.org/techniques/T1078/004/"
+  ],
+  "false_positives": [
+    "An organization may legitimately route approved remote access or testing through a listed address after the report period.",
+    "A third-party network could be reassigned, so confirm current ownership and tenant allowlists before escalation."
+  ],
+  "tuning": "Remove addresses documented as approved tenant egress after independent verification. Prioritize privileged, break-glass, contractor, or otherwise high-value identities and enrich results with sign-in risk, application, and Conditional Access context where retained.",
+  "triage": [
+    "Confirm the source address, user principal, target application, and whether the sign-in was expected.",
+    "Review adjacent sign-ins, MFA-method changes, role assignments, and mailbox or cloud-storage access for the affected identity.",
+    "Contain and reset the identity according to incident procedures if unauthorized access is confirmed; preserve relevant sign-in and audit evidence."
+  ],
+  "validated": "syntax"
+}
