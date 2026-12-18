@@ -51,6 +51,12 @@
 | --- | --- | --- | --- |
 | 2026-12-16 | [TH-2026-0021](../hunts/2026/2026-12-16-vcenter-sso-directory-entry-creation) | vCenter SSO directory entries created by vmdird | high |
 
+## [T1105](https://attack.mitre.org/techniques/T1105/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-18 | [TH-2026-0026](../hunts/2026/2026-12-18-iis-worker-certutil-download) | IIS worker launching Certutil for web download | high |
+
 ## [T1127](https://attack.mitre.org/techniques/T1127/)
 
 | Date | ID | Hunt | Severity |

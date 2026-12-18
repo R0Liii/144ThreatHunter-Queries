@@ -28,6 +28,7 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 <!-- latest-hunts:start -->
 | Date | ID | Hunt | ATT&CK | Severity |
 | --- | --- | --- | --- | --- |
+| 2026-12-18 | [TH-2026-0026](hunts/2026/2026-12-18-iis-worker-certutil-download) | IIS worker launching Certutil for web download | T1105 | high |
 | 2026-12-17 | [TH-2026-0025](hunts/2026/2026-12-17-open-vsx-extension-c2) | Developer editor connections to Open VSX campaign C2 | T1071.001 | high |
 | 2026-12-17 | [TH-2026-0024](hunts/2026/2026-12-17-application-runtime-credential-file-discovery) | Application runtime reading credential files on Linux | T1552.001, T1552.004 | high |
 | 2026-12-17 | [TH-2026-0023](hunts/2026/2026-12-17-startup-vbscript-zz9911) | Startup VBScript with zz9911 campaign naming | T1059.005, T1547.001 | high |
@@ -37,7 +38,6 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 | 2026-12-14 | [TH-2026-0019](hunts/2026/2026-12-14-sql-server-spawning-encoded-powershell) | SQL Server spawning encoded PowerShell | T1059.001 | high |
 | 2026-12-13 | [TH-2026-0018](hunts/2026/2026-12-13-iis-workers-creating-aspx-files-in-web-roots) | IIS workers creating ASPX files in web roots | T1505.003 | medium |
 | 2026-12-12 | [TH-2026-0017](hunts/2026/2026-12-12-quick-assist-followed-by-msi-from-downloads) | Quick Assist followed by MSI from Downloads | T1219.002, T1218.007 | medium |
-| 2026-12-11 | [TH-2026-0016](hunts/2026/2026-12-11-systemkiller-driver-service-registry-writes) | SystemKiller driver service registry writes | T1543.003 | high |
 <!-- latest-hunts:end -->
 
 ## Use a hunt
