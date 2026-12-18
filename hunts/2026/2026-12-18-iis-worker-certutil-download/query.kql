@@ -7,7 +7,7 @@ DeviceProcessEvents
 | where ActionType == "ProcessCreated"
 | where FileName =~ "certutil.exe"
 | where InitiatingProcessFileName =~ "w3wp.exe"
-| where ProcessCommandLine contains "http://" or ProcessCommandLine contains "https://"
+| where ProcessCommandLine contains "http"
 | project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,
     ProcessCommandLine, ProcessId, AccountDomain, AccountName, InitiatingProcessFileName,
     InitiatingProcessFolderPath, InitiatingProcessCommandLine, InitiatingProcessId,
