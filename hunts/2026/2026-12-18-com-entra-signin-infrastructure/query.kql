@@ -1,0 +1,11 @@
+// TH-2026-0028 Entra user sign-ins from Com campaign infrastructure
+// Platform: Microsoft Sentinel.
+// MITRE ATT&CK: T1078.004
+let Lookback = 30d;
+SigninLogs
+| where TimeGenerated >= ago(Lookback)
+| where ResultType == "0"
+| where IPAddress in ("179.43.185.226", "72.128.36.36", "213.210.58.97")
+| project TimeGenerated, AADTenantId, UserPrincipalName, UserId, IPAddress,
+    AutonomousSystemNumber, AuthenticationProtocol, AppId
+| order by TimeGenerated desc
