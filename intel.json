@@ -1441,6 +1441,22 @@
       "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
       "weight": 1.0
     },
+    "url:https://therecord.media/british-tax-agency-hacked-and-never-told-victims": {
+      "cves": [
+        "CVE-2017-10271"
+      ],
+      "kev": false,
+      "key": "url:https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "publishable": true,
+      "published": "2026-12-18T15:22:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T20:35:03.718684+00:00",
+      "source": "The Record",
+      "summary": "The Information Commission, Britain\u2019s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 \u2014 an \u201ceasily exploitable\u201d vulnerability in Oracle\u2019s WebLogic server first disclosed in 2017.",
+      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "weight": 1.0
+    },
     "url:https://therecord.media/california-lawmakers-push-ai-safety-legislation": {
       "cves": [],
       "kev": false,
@@ -1861,6 +1877,20 @@
       "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
       "weight": 1.0
     },
+    "url:https://therecord.media/italy-social-media-ban-children": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/italy-social-media-ban-children",
+      "publishable": true,
+      "published": "2026-12-18T18:32:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T20:35:03.718678+00:00",
+      "source": "The Record",
+      "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+      "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+      "url": "https://therecord.media/italy-social-media-ban-children",
+      "weight": 1.0
+    },
     "url:https://therecord.media/japan-cyberattack-political-party": {
       "cves": [],
       "kev": false,
@@ -2097,6 +2127,20 @@
       "summary": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.",
       "title": "Vulnerabilities in six countries\u2019 immigration systems allow broad access to passports",
       "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+      "publishable": true,
+      "published": "2026-12-18T15:21:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T20:35:03.718686+00:00",
+      "source": "The Record",
+      "summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+      "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+      "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
       "weight": 1.0
     },
     "url:https://therecord.media/polish-national-public-health-institute-cyber-disruption": {
@@ -2701,6 +2745,20 @@
       "summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42\u2019s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .",
       "title": "The Future of OAuth Threats",
       "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+      "weight": 1.5
+    },
+    "url:https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+      "publishable": true,
+      "published": "2026-12-18T15:00:21+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T20:35:03.096608+00:00",
+      "source": "Unit 42",
+      "summary": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com\u2019s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .",
+      "title": "The Com\u2019s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+      "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
       "weight": 1.5
     },
     "url:https://unit42.paloaltonetworks.com/incident-response-tipping-point/": {
@@ -5183,6 +5241,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "publishable": true,
+      "published": "2026-12-18T20:12:09+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T20:35:03.628525+00:00",
+      "source": "BleepingComputer",
+      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/": {
       "cves": [],
       "kev": false,
@@ -5391,6 +5463,20 @@
       "summary": "The ShinyHunters extortion gang claims to have returned in posts on a new data leak site after a series of arrests over the past two months targeting alleged members. [...]",
       "title": "ShinyHunters claims to return after FBI arrests, uses old PGP keys as proof",
       "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-resurfaces-after-fbi-arrests-uses-old-pgp-keys-as-proof/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "publishable": true,
+      "published": "2026-12-18T19:54:51+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T20:35:03.628529+00:00",
+      "source": "BleepingComputer",
+      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/": {
@@ -7854,7 +7940,35 @@
       "title": "How Project Hyenas found a missing reference in ksmbd",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
       "weight": 1.5
+    },
+    "url:https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "publishable": true,
+      "published": "2026-12-18T17:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T20:35:02.741462+00:00",
+      "source": "Microsoft Security Blog",
+      "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
+      "title": "Accelerating the transition to stronger cryptography",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "weight": 1.5
+    },
+    "url:https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+      "publishable": true,
+      "published": "2026-12-18T17:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-18T20:35:02.741469+00:00",
+      "source": "Microsoft Security Blog",
+      "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
+      "title": "MDASH helps teams strengthen cryptography in source code",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+      "weight": 1.5
     }
   },
-  "updated": "2026-12-18T15:04:52.938721+00:00"
+  "updated": "2026-12-18T20:35:03.718844+00:00"
 }
