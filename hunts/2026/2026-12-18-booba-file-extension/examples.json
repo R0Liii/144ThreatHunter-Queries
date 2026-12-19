@@ -1,0 +1,63 @@
+{
+  "id": "TH-2026-0029",
+  "question": "Which recent endpoint file-system events involve the exact .booba extension reported for Booba Project?",
+  "interpretation": "A matching extension is an investigation lead, not proof of encryption. Review the initiating process, affected paths, event action, scope, and approved restoration or testing activity.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "Matching file event",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "FileName": "clinical-report.pdf.booba",
+          "FolderPath": "C:\\\\Data\\\\Clinical",
+          "InitiatingProcessFileName": "unknown.exe",
+          "InitiatingProcessCommandLine": "unknown.exe"
+        }
+      ],
+      "expect": [
+        {
+          "FileName": "clinical-report.pdf.booba"
+        }
+      ]
+    },
+    {
+      "case": "Near miss extension",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "FileName": "clinical-report.pdf.boob",
+          "FolderPath": "C:\\\\Data\\\\Clinical",
+          "InitiatingProcessFileName": "unknown.exe"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Case boundary",
+      "events": [
+        {
+          "ActionType": "FileModified",
+          "FileName": "BOOBA",
+          "FolderPath": "C:\\\\Data\\\\Clinical",
+          "InitiatingProcessFileName": "archive.exe"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Stale matching event",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "FileName": "archive.zip.booba",
+          "FolderPath": "C:\\\\Data\\\\Archive",
+          "InitiatingProcessFileName": "unknown.exe",
+          "age_seconds": 604801
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}
