@@ -1,0 +1,33 @@
+title: Windows Script Host Launching SerDia Credential-Recovery PowerShell
+id: 5565d8f2-e5da-4fce-86c1-552b0d653032
+status: experimental
+description: Detects the reported SerDia supply-chain pattern of wscript.exe launching PowerShell with ExecutionPolicy Bypass for zz9911.ps1.
+references:
+  - https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/
+author: 144 Cybersecurity
+date: 2026-12-19
+tags:
+  - attack.execution
+  - attack.credential_access
+  - attack.t1059.001
+  - attack.t1059.005
+  - attack.t1555
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection_image:
+    Image|endswith:
+      - '\\powershell.exe'
+      - '\\pwsh.exe'
+  selection_parent:
+    ParentImage|endswith: '\\wscript.exe'
+  selection_command:
+    CommandLine|contains|all:
+      - 'zz9911.ps1'
+      - '-executionpolicy'
+      - 'bypass'
+  condition: selection_image and selection_parent and selection_command
+falsepositives:
+  - Authorized Windows Script Host automation that deliberately uses the reported script name and bypass arguments
+level: high
