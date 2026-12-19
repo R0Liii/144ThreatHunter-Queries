@@ -89,6 +89,12 @@
 | 2026-12-12 | [TH-2026-0017](../hunts/2026/2026-12-12-quick-assist-followed-by-msi-from-downloads) | Quick Assist followed by MSI from Downloads | medium |
 | 2026-11-29 | [TH-2026-0005](../hunts/2026/2026-11-29-rogue-screenconnect-client-services-on-windows) | Rogue ScreenConnect client services on Windows | medium |
 
+## [T1486](https://attack.mitre.org/techniques/T1486/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-18 | [TH-2026-0029](../hunts/2026/2026-12-18-booba-file-extension) | Booba Project encrypted file extension | high |
+
 ## [T1505.003](https://attack.mitre.org/techniques/T1505/003/)
 
 | Date | ID | Hunt | Severity |
