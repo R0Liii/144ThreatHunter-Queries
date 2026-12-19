@@ -848,6 +848,86 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
       "weight": 2.0
     },
+    "kev:CVE-2026-146857": {
+      "cves": [
+        "CVE-2026-146857"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-146857",
+      "publishable": true,
+      "published": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-19T05:22:55.165119+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "title": "CVE-2026-146857 Mitel MiCollab: Mitel MiCollab SQL Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-146859": {
+      "cves": [
+        "CVE-2026-146859"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-146859",
+      "publishable": true,
+      "published": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-19T05:22:55.165117+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "title": "CVE-2026-146859 Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-146868": {
+      "cves": [
+        "CVE-2026-146868"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-146868",
+      "publishable": true,
+      "published": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-19T05:22:55.165115+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "title": "CVE-2026-146868 Mitel MiCollab and MiVoice: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-146879": {
+      "cves": [
+        "CVE-2026-146879"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-146879",
+      "publishable": true,
+      "published": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-19T05:22:55.165112+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+      "title": "CVE-2026-146879 Mitel MiCollab: Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-146888": {
+      "cves": [
+        "CVE-2026-146888"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-146888",
+      "publishable": true,
+      "published": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-19T05:22:55.165110+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "title": "CVE-2026-146888 Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+      "weight": 2.0
+    },
     "kev:CVE-2026-147577": {
       "cves": [
         "CVE-2026-147577"
@@ -880,6 +960,38 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
       "weight": 2.0
     },
+    "kev:CVE-2026-152070": {
+      "cves": [
+        "CVE-2026-152070"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-152070",
+      "publishable": true,
+      "published": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-19T05:22:55.165094+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "title": "CVE-2026-152070 Acronis Acronis Backup: Acronis Backup Improper Authorization Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-152079": {
+      "cves": [
+        "CVE-2026-152079"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-152079",
+      "publishable": true,
+      "published": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-19T05:22:55.165106+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "title": "CVE-2026-152079 Acronis Acronis Backup: Acronis Backup OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+      "weight": 2.0
+    },
     "kev:CVE-2026-154269": {
       "cves": [
         "CVE-2026-154269"
@@ -894,6 +1006,54 @@
       "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
       "title": "CVE-2026-154269 Drupal Core: Drupal Core Missing Authorization Vulnerability",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-155111": {
+      "cves": [
+        "CVE-2026-155111"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-155111",
+      "publishable": true,
+      "published": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-19T05:22:55.165122+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "title": "CVE-2026-155111 Mitel MiCollab: Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-155112": {
+      "cves": [
+        "CVE-2026-155112"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-155112",
+      "publishable": true,
+      "published": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-19T05:22:55.165124+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+      "title": "CVE-2026-155112 Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-155117": {
+      "cves": [
+        "CVE-2026-155117"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-155117",
+      "publishable": true,
+      "published": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-19T05:22:55.165120+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+      "title": "CVE-2026-155117 Mitel MiCollab: Mitel MiCollab Untrusted Search Path Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
       "weight": 2.0
     },
     "kev:CVE-2026-23871": {
@@ -4253,6 +4413,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "publishable": true,
+      "published": "2026-12-18T21:11:31+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-19T05:22:58.025395+00:00",
+      "source": "BleepingComputer",
+      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/": {
       "cves": [],
       "kev": false,
@@ -5297,6 +5471,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "publishable": true,
+      "published": "2026-12-18T22:41:27+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-19T05:22:58.025387+00:00",
+      "source": "BleepingComputer",
+      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/": {
       "cves": [],
       "kev": false,
@@ -6266,6 +6454,31 @@
       "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability&nbsp; CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability&nbsp; CVE-2026-154269 Drupal Core Missing Authorization Vulnerability &nbsp; These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed a",
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog": {
+      "cves": [
+        "CVE-2026-146857",
+        "CVE-2026-146859",
+        "CVE-2026-146868",
+        "CVE-2026-146879",
+        "CVE-2026-146888",
+        "CVE-2026-152070",
+        "CVE-2026-152079",
+        "CVE-2026-155111",
+        "CVE-2026-155112",
+        "CVE-2026-155117"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "publishable": true,
+      "published": "2026-12-18T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-19T05:22:56.875683+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-152070 Acronis Backup Improper Authorization Vulnerability CVE-2026-152079 Acronis Backup OS Command Injection Vulnerability CVE-2026-155111 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-155112 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-155117 Mitel MiCollab Improper Input Validation Privilege Escalation Vulnerability&nbsp; These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal e",
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
       "weight": 1.8
     },
     "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01": {
@@ -7970,5 +8183,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-18T20:35:03.718844+00:00"
+  "updated": "2026-12-19T05:22:58.095635+00:00"
 }
