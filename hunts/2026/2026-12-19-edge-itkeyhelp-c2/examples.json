@@ -8,15 +8,11 @@
       "case": "Edge connects to published C2 domain",
       "events": [
         {
-          "ActionType": "ConnectionSuccess",
           "RemoteIP": "198.51.100.80",
           "RemoteUrl": "itkeyhelp.com",
           "RemotePort": 443,
           "InitiatingProcessFileName": "msedge.exe",
-          "InitiatingProcessFolderPath": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application",
           "InitiatingProcessCommandLine": "msedge.exe --background",
-          "InitiatingProcessAccountDomain": "CONTOSO",
-          "InitiatingProcessAccountName": "Alex",
           "ReportId": 3001
         }
       ],
@@ -30,7 +26,6 @@
       "case": "Edge connects to unrelated domain",
       "events": [
         {
-          "ActionType": "ConnectionSuccess",
           "RemoteIP": "198.51.100.81",
           "RemoteUrl": "updates.example.test",
           "RemotePort": 443,
@@ -45,7 +40,6 @@
       "case": "Case-insensitive Edge executable boundary",
       "events": [
         {
-          "ActionType": "ConnectionSuccess",
           "RemoteIP": "198.51.100.82",
           "RemoteUrl": "itkeyhelp.com",
           "RemotePort": 443,
@@ -64,7 +58,6 @@
       "case": "Unrelated process connects to published domain",
       "events": [
         {
-          "ActionType": "ConnectionSuccess",
           "RemoteIP": "198.51.100.83",
           "RemoteUrl": "itkeyhelp.com",
           "RemotePort": 443,
@@ -79,7 +72,6 @@
       "case": "Stale matching connection",
       "events": [
         {
-          "ActionType": "ConnectionSuccess",
           "RemoteIP": "198.51.100.84",
           "RemoteUrl": "itkeyhelp.com",
           "RemotePort": 443,
