@@ -1,0 +1,49 @@
+{
+  "id": "TH-2026-0030",
+  "title": "Edge connections to itkeyhelp malicious-extension C2",
+  "date": "2026-12-19",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceNetworkEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0011"
+    ],
+    "techniques": [
+      "T1071.001",
+      "T1555.003"
+    ]
+  },
+  "threat": {
+    "name": "Com-affiliated malicious browser extension activity",
+    "cves": [],
+    "actors": [
+      "CL-CRI-1192"
+    ]
+  },
+  "summary": "Unit 42 observed Microsoft Edge establish an outbound HTTPS connection to itkeyhelp.com shortly after deployment of a malicious Chromium browser extension in a Com-affiliated intrusion. This hunt identifies that narrow Edge-to-domain network pattern. A match is an investigation lead: validate browser-extension inventory, process lineage, DNS or proxy records, and nearby credential-access activity before attribution.",
+  "sources": [
+    "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+    "https://learn.microsoft.com/en-us/microsoft-365/security/defender/advanced-hunting-devicenetworkevents-table",
+    "https://attack.mitre.org/techniques/T1071/001/",
+    "https://attack.mitre.org/techniques/T1555/003/"
+  ],
+  "false_positives": [
+    "A destination domain that was later reassigned or sinkholed, causing benign Edge connections to match historical telemetry.",
+    "Approved security investigation or controlled testing that intentionally checks the published domain."
+  ],
+  "tuning": "Requires Defender for Endpoint network-connection telemetry with RemoteUrl and initiating-process fields. Keep the exact itkeyhelp.com destination and msedge.exe process predicates together. Begin with the seven-day lookback, then compare browser-extension inventory, DNS or proxy records, process lineage, and user activity before any allowlisting. Do not treat a domain match alone as proof of a malicious extension.",
+  "triage": [
+    "Confirm that msedge.exe initiated the connection and validate RemoteUrl, RemoteIP, DNS or proxy history, device owner, and browser process lineage.",
+    "Review Edge and Chromium extension inventory, recent Downloads activity, and file events around the connection for unauthorized extension archives or deployment artifacts.",
+    "Assess nearby credential, browser-cookie, and cloud-sign-in activity for the affected identity; follow incident-response procedures if the extension or related access is unapproved."
+  ],
+  "validated": "syntax"
+}
