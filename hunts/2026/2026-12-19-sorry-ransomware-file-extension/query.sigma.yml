@@ -1,0 +1,29 @@
+title: Sorry Ransomware Encrypted File Extension
+id: 4f57e5cb-b3db-4a50-bddf-8a98b0515c8e
+status: experimental
+description: Detects file-system events for the .sorry extension reported in Sorry ransomware activity delivered through NemesIIS exploitation. Investigate the initiating process, affected paths, and approved recovery activity before attribution.
+references:
+    - https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
+    - https://attack.mitre.org/techniques/T1486/
+author: 144 Cybersecurity
+date: 2026-12-19
+tags:
+    - attack.impact
+    - attack.t1486
+logsource:
+    category: file_event
+    product: windows
+detection:
+    selection:
+        TargetFilename|endswith: '.sorry'
+    condition: selection
+fields:
+    - Computer
+    - User
+    - Image
+    - TargetFilename
+    - Hashes
+falsepositives:
+    - Authorized incident-response, restoration, or malware-analysis work that deliberately creates files using the .sorry extension.
+    - A non-malicious internal archive or test convention that independently uses the exact .sorry suffix.
+level: high

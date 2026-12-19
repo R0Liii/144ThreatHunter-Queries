@@ -5,6 +5,7 @@
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
 | 2026-12-19 | [TH-2026-0030](../hunts/2026/2026-12-19-edge-itkeyhelp-c2) | Edge connections to itkeyhelp malicious-extension C2 | high |
+| 2026-12-19 | [TH-2026-0031](../hunts/2026/2026-12-19-sorry-ransomware-file-extension) | Sorry ransomware encrypted file extension | high |
 | 2026-12-18 | [TH-2026-0029](../hunts/2026/2026-12-18-booba-file-extension) | Booba Project encrypted file extension | high |
 | 2026-12-18 | [TH-2026-0026](../hunts/2026/2026-12-18-iis-worker-certutil-download) | IIS worker launching Certutil for web download | high |
 | 2026-12-18 | [TH-2026-0027](../hunts/2026/2026-12-18-serdia-rundll32-helper) | Rundll32 loading SerDia campaign helper DLL | high |
@@ -26,6 +27,7 @@
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
 | 2026-12-19 | [TH-2026-0030](../hunts/2026/2026-12-19-edge-itkeyhelp-c2) | Edge connections to itkeyhelp malicious-extension C2 | high |
+| 2026-12-19 | [TH-2026-0031](../hunts/2026/2026-12-19-sorry-ransomware-file-extension) | Sorry ransomware encrypted file extension | high |
 | 2026-12-18 | [TH-2026-0029](../hunts/2026/2026-12-18-booba-file-extension) | Booba Project encrypted file extension | high |
 | 2026-12-18 | [TH-2026-0028](../hunts/2026/2026-12-18-com-entra-signin-infrastructure) | Entra user sign-ins from Com campaign infrastructure | high |
 | 2026-12-18 | [TH-2026-0026](../hunts/2026/2026-12-18-iis-worker-certutil-download) | IIS worker launching Certutil for web download | high |

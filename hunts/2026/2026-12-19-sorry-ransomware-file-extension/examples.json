@@ -1,0 +1,93 @@
+{
+  "id": "TH-2026-0031",
+  "question": "Which recent endpoint file-system events involve the exact .sorry extension reported for Sorry ransomware?",
+  "interpretation": "A matching extension is an investigation lead, not proof of encryption. Review the initiating process, affected paths, event action, and approved recovery activity; multiple events on one host increase priority.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "Recent file renamed with reported extension",
+      "events": [
+        {
+          "ActionType": "FileRenamed",
+          "FileName": "finance.xlsx.sorry",
+          "FolderPath": "C:\\Data\\Finance\\finance.xlsx.sorry",
+          "SHA1": "0000000000000000000000000000000000000031",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "InitiatingProcessCommandLine": "w3wp.exe",
+          "ReportId": 3101
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 3101
+        }
+      ]
+    },
+    {
+      "case": "Unrelated file extension",
+      "events": [
+        {
+          "ActionType": "FileRenamed",
+          "FileName": "finance.xlsx",
+          "FolderPath": "C:\\Data\\Finance\\finance.xlsx",
+          "SHA1": "0000000000000000000000000000000000000032",
+          "InitiatingProcessFileName": "explorer.exe",
+          "InitiatingProcessCommandLine": "explorer.exe",
+          "ReportId": 3102
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Case-insensitive suffix matching",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "FileName": "notes.SORRY",
+          "FolderPath": "C:\\Data\\notes.SORRY",
+          "SHA1": "0000000000000000000000000000000000000033",
+          "InitiatingProcessFileName": "unknown.exe",
+          "InitiatingProcessCommandLine": "unknown.exe",
+          "ReportId": 3103
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 3103
+        }
+      ]
+    },
+    {
+      "case": "Filename only contains extension text",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "FileName": "sorry-document.txt",
+          "FolderPath": "C:\\Data\\sorry-document.txt",
+          "SHA1": "0000000000000000000000000000000000000034",
+          "InitiatingProcessFileName": "notepad.exe",
+          "InitiatingProcessCommandLine": "notepad.exe",
+          "ReportId": 3104
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Stale matching file event",
+      "events": [
+        {
+          "ActionType": "FileRenamed",
+          "FileName": "archive.zip.sorry",
+          "FolderPath": "C:\\Archive\\archive.zip.sorry",
+          "SHA1": "0000000000000000000000000000000000000035",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "InitiatingProcessCommandLine": "w3wp.exe",
+          "ReportId": 3105,
+          "age_seconds": 604801
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}
