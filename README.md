@@ -28,6 +28,7 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 <!-- latest-hunts:start -->
 | Date | ID | Hunt | ATT&CK | Severity |
 | --- | --- | --- | --- | --- |
+| 2026-12-19 | [TH-2026-0030](hunts/2026/2026-12-19-edge-itkeyhelp-c2) | Edge connections to itkeyhelp malicious-extension C2 | T1071.001, T1555.003 | high |
 | 2026-12-18 | [TH-2026-0029](hunts/2026/2026-12-18-booba-file-extension) | Booba Project encrypted file extension | T1486 | high |
 | 2026-12-18 | [TH-2026-0028](hunts/2026/2026-12-18-com-entra-signin-infrastructure) | Entra user sign-ins from Com campaign infrastructure | T1078.004 | high |
 | 2026-12-18 | [TH-2026-0027](hunts/2026/2026-12-18-serdia-rundll32-helper) | Rundll32 loading SerDia campaign helper DLL | T1218.011, T1555 | high |
@@ -37,7 +38,6 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 | 2026-12-17 | [TH-2026-0023](hunts/2026/2026-12-17-startup-vbscript-zz9911) | Startup VBScript with zz9911 campaign naming | T1059.005, T1547.001 | high |
 | 2026-12-16 | [TH-2026-0022](hunts/2026/2026-12-16-iis-worker-starting-msbuild) | IIS worker starting MSBuild | T1127 | high |
 | 2026-12-16 | [TH-2026-0021](hunts/2026/2026-12-16-vcenter-sso-directory-entry-creation) | vCenter SSO directory entries created by vmdird | T1098, T1136.003 | high |
-| 2026-12-15 | [TH-2026-0020](hunts/2026/2026-12-15-deutz-updater-writing-startup-scripts) | Deutz updater writing scripts to Windows Startup | T1059.005, T1547.001 | high |
 <!-- latest-hunts:end -->
 
 ## Use a hunt

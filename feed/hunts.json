@@ -2,6 +2,31 @@
   "hunts": [
     {
       "cves": [],
+      "date": "2026-12-19",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 5,
+        "sigma": 0
+      },
+      "id": "TH-2026-0030",
+      "kql": "// TH-2026-0030 Edge connections to itkeyhelp malicious-extension C2\n// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.\n// MITRE ATT&CK: T1071.001, T1555.003\nlet Lookback = 7d;\nDeviceNetworkEvents\n| where Timestamp >= ago(Lookback)\n| where RemoteUrl =~ \"itkeyhelp.com\"\n| where InitiatingProcessFileName =~ \"msedge.exe\"\n| project Timestamp, DeviceId, DeviceName, ReportId, RemoteIP, RemoteUrl, RemotePort,\n    InitiatingProcessFileName, InitiatingProcessCommandLine\n| order by Timestamp desc\n",
+      "platforms": [
+        "defender-xdr",
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Unit 42 observed Microsoft Edge establish an outbound HTTPS connection to itkeyhelp.com shortly after deployment of a malicious Chromium browser extension in a Com-affiliated intrusion. This hunt identifies that narrow Edge-to-domain network pattern. A match is an investigation lead: validate browser-extension inventory, process lineage, DNS or proxy records, and nearby credential-access activity before attribution.",
+      "techniques": [
+        "T1071.001",
+        "T1555.003"
+      ],
+      "title": "Edge connections to itkeyhelp malicious-extension C2",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-19-edge-itkeyhelp-c2",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
       "date": "2026-12-18",
       "examples": {
         "exchangeAdapter": false,
