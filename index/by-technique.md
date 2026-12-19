@@ -37,6 +37,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-19 | [TH-2026-0030](../hunts/2026/2026-12-19-edge-itkeyhelp-c2) | Edge connections to itkeyhelp malicious-extension C2 | high |
 | 2026-12-17 | [TH-2026-0025](../hunts/2026/2026-12-17-open-vsx-extension-c2) | Developer editor connections to Open VSX campaign C2 | high |
 
 ## [T1078.004](https://attack.mitre.org/techniques/T1078/004/)
@@ -138,6 +139,12 @@
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
 | 2026-12-18 | [TH-2026-0027](../hunts/2026/2026-12-18-serdia-rundll32-helper) | Rundll32 loading SerDia campaign helper DLL | high |
+
+## [T1555.003](https://attack.mitre.org/techniques/T1555/003/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-19 | [TH-2026-0030](../hunts/2026/2026-12-19-edge-itkeyhelp-c2) | Edge connections to itkeyhelp malicious-extension C2 | high |
 
 ## [T1564.008](https://attack.mitre.org/techniques/T1564/008/)
 

@@ -1,0 +1,11 @@
+// TH-2026-0030 Edge connections to itkeyhelp malicious-extension C2
+// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.
+// MITRE ATT&CK: T1071.001, T1555.003
+let Lookback = 7d;
+DeviceNetworkEvents
+| where Timestamp >= ago(Lookback)
+| where RemoteUrl =~ "itkeyhelp.com"
+| where InitiatingProcessFileName =~ "msedge.exe"
+| project Timestamp, DeviceId, DeviceName, ReportId, RemoteIP, RemoteUrl, RemotePort,
+    InitiatingProcessFileName, InitiatingProcessCommandLine
+| order by Timestamp desc
