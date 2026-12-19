@@ -6,6 +6,30 @@
       "examples": {
         "exchangeAdapter": false,
         "kql": 4,
+        "sigma": 3
+      },
+      "id": "TH-2026-0029",
+      "kql": "// TH-2026-0029 Booba Project encrypted file extension\n// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.\n// MITRE ATT&CK: T1486\nlet Lookback = 7d;\nDeviceFileEvents\n| where Timestamp >= ago(Lookback)\n| where FileName endswith \".booba\"\n| project Timestamp, DeviceId, DeviceName, ReportId, ActionType, FileName, FolderPath, SHA1,\n    InitiatingProcessFileName, InitiatingProcessFolderPath, InitiatingProcessCommandLine,\n    InitiatingProcessAccountDomain, InitiatingProcessAccountName\n| order by Timestamp desc\n",
+      "platforms": [
+        "defender-xdr",
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Unit 42 reported that Booba Project encrypts files with a .booba extension during its double-extortion ransomware activity. This hunt identifies endpoint file-system events for that exact extension. A match is an investigation lead: validate file paths, initiating process, scope, and any approved recovery activity before attributing it to the campaign.",
+      "techniques": [
+        "T1486"
+      ],
+      "title": "Booba Project encrypted file extension",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-18-booba-file-extension",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
+      "date": "2026-12-18",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 4,
         "sigma": 0
       },
       "id": "TH-2026-0028",

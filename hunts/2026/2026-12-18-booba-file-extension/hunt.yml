@@ -1,0 +1,47 @@
+{
+  "id": "TH-2026-0029",
+  "title": "Booba Project encrypted file extension",
+  "date": "2026-12-18",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceFileEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0040"
+    ],
+    "techniques": [
+      "T1486"
+    ]
+  },
+  "threat": {
+    "name": "Booba Project",
+    "cves": [],
+    "actors": [
+      "CL-CRI-1316"
+    ]
+  },
+  "summary": "Unit 42 reported that Booba Project encrypts files with a .booba extension during its double-extortion ransomware activity. This hunt identifies endpoint file-system events for that exact extension. A match is an investigation lead: validate file paths, initiating process, scope, and any approved recovery activity before attributing it to the campaign.",
+  "sources": [
+    "https://unit42.paloaltonetworks.com/booba-project-extortion/",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicefileevents-table",
+    "https://attack.mitre.org/techniques/T1486/"
+  ],
+  "false_positives": [
+    "Authorized incident-response, restoration, or malware-analysis work that deliberately creates files using the .booba extension.",
+    "A non-malicious internal test or archive convention that independently uses the exact .booba suffix."
+  ],
+  "tuning": "Requires Microsoft Defender for Endpoint DeviceFileEvents telemetry; the Sentinel variant applies where that table is ingested. The hunt intentionally uses only the exact reported extension and a seven-day lookback because Microsoft documents DeviceFileEvents as file-system telemetry while ActionType values depend on the tenant schema. Prioritize multiple affected user or shared-data paths, a common initiating process, and nearby ransom-note or recovery activity. Do not broaden the extension predicate without evidence. This hunt does not establish encryption, identify renamed files absent from retained telemetry, or detect Linux systems that are not onboarded.",
+  "triage": [
+    "Validate the exact full path, file hash where available, initiating process image, command line, account, device, and surrounding endpoint timeline; preserve relevant evidence.",
+    "Determine the number and business role of affected files and devices, then look for a common initiating process and related file, process, network, or backup events.",
+    "Confirm whether the event belongs to approved restoration, incident response, or testing. For confirmed unauthorized activity, follow containment and recovery procedures and assess reachable shares and identity exposure."
+  ],
+  "validated": "syntax"
+}

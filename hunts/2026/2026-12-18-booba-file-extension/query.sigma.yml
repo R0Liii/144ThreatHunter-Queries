@@ -1,0 +1,29 @@
+title: Booba Project Encrypted File Extension
+id: 79a9a74b-c0e1-4fb5-9c71-9b2438dd3e89
+status: experimental
+description: Detects file-system events for the .booba extension reported in Booba Project ransomware activity. Investigate the initiating process, affected paths, and approved restoration activity before attribution.
+references:
+    - https://unit42.paloaltonetworks.com/booba-project-extortion/
+    - https://attack.mitre.org/techniques/T1486/
+author: 144 Cybersecurity
+date: 2026-12-18
+tags:
+    - attack.impact
+    - attack.t1486
+logsource:
+    category: file_event
+    product: windows
+detection:
+    selection:
+        TargetFilename|endswith: '.booba'
+    condition: selection
+fields:
+    - Computer
+    - User
+    - Image
+    - TargetFilename
+    - Hashes
+falsepositives:
+    - Authorized incident-response, restoration, or malware-analysis work that deliberately creates files using the .booba extension.
+    - A non-malicious internal test or archive convention that independently uses the exact .booba suffix.
+level: high
