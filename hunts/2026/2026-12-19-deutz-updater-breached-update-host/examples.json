@@ -1,0 +1,87 @@
+{
+  "id": "TH-2026-0033",
+  "question": "Did DeutzUpdateTool.exe connect to the breached SerDia update host documented by Microsoft?",
+  "interpretation": "A match is an investigation lead, not proof that malicious content was received. Validate the updater binary and version, connection timing, software-distribution history, DNS or proxy evidence, and related endpoint activity.",
+  "window_days": 30,
+  "cases": [
+    {
+      "case": "Updater connects to published host",
+      "events": [
+        {
+          "RemoteIP": "198.51.100.90",
+          "RemoteUrl": "deutz-diagnose.de",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "DeutzUpdateTool.exe",
+          "InitiatingProcessCommandLine": "DeutzUpdateTool.exe /checkupdates",
+          "ReportId": 3301
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 3301
+        }
+      ]
+    },
+    {
+      "case": "Updater name and host mixed case",
+      "events": [
+        {
+          "RemoteIP": "198.51.100.91",
+          "RemoteUrl": "DEUTZ-DIAGNOSE.DE",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "DEUTZUPDATETOOL.EXE",
+          "InitiatingProcessCommandLine": "DEUTZUPDATETOOL.EXE /checkupdates",
+          "ReportId": 3302
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 3302
+        }
+      ]
+    },
+    {
+      "case": "Updater connects to another host",
+      "events": [
+        {
+          "RemoteIP": "198.51.100.92",
+          "RemoteUrl": "updates.example.test",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "DeutzUpdateTool.exe",
+          "InitiatingProcessCommandLine": "DeutzUpdateTool.exe /checkupdates",
+          "ReportId": 3303
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Different process connects to published host",
+      "events": [
+        {
+          "RemoteIP": "198.51.100.93",
+          "RemoteUrl": "deutz-diagnose.de",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "browser.exe",
+          "InitiatingProcessCommandLine": "browser.exe",
+          "ReportId": 3304
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Stale matching connection",
+      "events": [
+        {
+          "RemoteIP": "198.51.100.94",
+          "RemoteUrl": "deutz-diagnose.de",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "DeutzUpdateTool.exe",
+          "InitiatingProcessCommandLine": "DeutzUpdateTool.exe /checkupdates",
+          "ReportId": 3305,
+          "age_seconds": 2592060
+        }
+      ],
+      "expect": []
+    }
+  ]
+}
