@@ -1,0 +1,50 @@
+{
+  "id": "TH-2026-0032",
+  "title": "Windows Script Host launching SerDia credential-recovery PowerShell",
+  "date": "2026-12-19",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceProcessEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0002",
+      "TA0006"
+    ],
+    "techniques": [
+      "T1059.001",
+      "T1059.005",
+      "T1555"
+    ]
+  },
+  "threat": {
+    "name": "SerDia updater supply-chain attack",
+    "cves": [],
+    "actors": []
+  },
+  "summary": "Microsoft observed the SerDia updater supply-chain attack use Windows Script Host to launch a hidden PowerShell credential-recovery helper with ExecutionPolicy Bypass. This hunt identifies PowerShell launched by wscript.exe with the reported zz9911.ps1 script name and bypass arguments. A match is an investigation lead: validate the command line, script path, updater history, and nearby Startup activity before attribution.",
+  "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table",
+    "https://attack.mitre.org/techniques/T1059/001/",
+    "https://attack.mitre.org/techniques/T1059/005/",
+    "https://attack.mitre.org/techniques/T1555/"
+  ],
+  "false_positives": [
+    "Authorized Windows Script Host automation that deliberately launches a PowerShell script named zz9911.ps1 with an execution-policy bypass.",
+    "Forensic or incident-response work that intentionally recreates the reported script name and command-line arguments in a controlled evidence set."
+  ],
+  "tuning": "Requires Microsoft Defender for Endpoint process creation telemetry. Use the Sentinel variant only where DeviceProcessEvents is ingested. Keep the Windows Script Host parent, zz9911.ps1 script name, and ExecutionPolicy Bypass constraints together; do not generalize this to all PowerShell launched by scripts. Start with a 30-day lookback because payloads may execute at a later sign-in. Validate the script path, signer, file hash, software-distribution records, and related Startup events before allowlisting. This hunt does not detect renamed scripts or execution without process telemetry.",
+  "triage": [
+    "Confirm the PowerShell command line, script path, file hash, signer, account, and wscript.exe parent process; preserve the endpoint timeline.",
+    "Review whether the device received the affected Deutz update or an internal mirror, then examine the all-users Startup folder, Group Policy Startup scripts, related zz9911 artifacts, and nearby file, registry, and network events.",
+    "Assess browser and Windows credential exposure on confirmed affected devices, contain according to incident procedures, and validate approved software-distribution activity with the owner."
+  ],
+  "validated": "syntax"
+}
