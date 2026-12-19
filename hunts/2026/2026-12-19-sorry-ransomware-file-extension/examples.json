@@ -39,7 +39,7 @@
       "expect": []
     },
     {
-      "case": "Case-sensitive suffix boundary",
+      "case": "Case-insensitive suffix matching",
       "events": [
         {
           "ActionType": "FileCreated",
@@ -51,7 +51,11 @@
           "ReportId": 3103
         }
       ],
-      "expect": []
+      "expect": [
+        {
+          "ReportId": 3103
+        }
+      ]
     },
     {
       "case": "Filename only contains extension text",
