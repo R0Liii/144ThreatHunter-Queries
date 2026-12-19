@@ -1,0 +1,47 @@
+{
+  "id": "TH-2026-0031",
+  "title": "Sorry ransomware encrypted file extension",
+  "date": "2026-12-19",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceFileEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0040"
+    ],
+    "techniques": [
+      "T1486"
+    ]
+  },
+  "threat": {
+    "name": "Sorry ransomware delivered through NemesIIS",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "actors": []
+  },
+  "summary": "Unit 42 observed active NemesIIS exploitation deploy Sorry ransomware, which renamed encrypted files with the exact .sorry extension. This hunt identifies endpoint file-system events for that extension. A match is an investigation lead: validate affected paths, initiating process, encryption scope, and any approved recovery activity before attribution.",
+  "sources": [
+    "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicefileevents-table",
+    "https://attack.mitre.org/techniques/T1486/"
+  ],
+  "false_positives": [
+    "Authorized incident-response, restoration, or malware-analysis work that deliberately creates files using the .sorry extension.",
+    "A non-malicious internal archive or test convention that independently uses the exact .sorry suffix."
+  ],
+  "tuning": "Requires Defender for Endpoint file-system telemetry with FileName, FolderPath, and initiating-process fields. Retain the exact .sorry suffix and begin with the seven-day lookback. Prioritize multiple affected files, user or application data paths, unusual initiating processes, and correlated service disruption. Validate approved restoration, recovery, or malware-analysis activity before allowlisting.",
+  "triage": [
+    "Confirm the affected device, folder paths, file count, timestamps, and whether the extension is appearing across user or application data.",
+    "Review the initiating process and its parent lineage, nearby process and service events, and any related ransom-note file creation.",
+    "Assess the host for scope and business impact, preserve relevant evidence, and follow incident-response and recovery procedures if the activity is unapproved."
+  ],
+  "validated": "syntax"
+}
