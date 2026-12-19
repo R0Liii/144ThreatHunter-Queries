@@ -6481,56 +6481,6 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
       "weight": 1.8
     },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01": {
-      "cves": [
-        "CVE-2026-126088"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
-      "publishable": true,
-      "published": "2026-11-19T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495129+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow several unauthenticated admin accounts to be created. The following versions of Autonomy Logic OpenPLC Runtime are affected: OpenPLC Runtime &lt;=4.2.4 (CVE-2026-126088) CVSS Vendor Equipment v3 8.1 Autonomy Logic OpenPLC Runtime 1 Vulnerability Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Transportation Systems, Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-126088 In Autonomy Logic OpenPLC Runtime versions 4.2.4 and prior, a race condition allows multiple concurrent requests to pass the existence check before any user is committed, resulting in several unauthenticated admin accounts being created. Read More 1 Affected Product Autonomy Logic OpenPLC Runtime &lt;=4.2.4 Product Status: known_affected Reme",
-      "title": "Autonomy Logic OpenPLC Runtime",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02": {
-      "cves": [
-        "CVE-2026-124281",
-        "CVE-2026-125273",
-        "CVE-2026-96805"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
-      "publishable": true,
-      "published": "2026-11-19T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495128+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain control of the brakes of a trailer, modify the firmware, disable the brake lights, modify the brake conditions or disable other critical safety features. The following versions of Elecbrakes EB2, VM1, ELBC2000 are affected: EB2 &lt;=3.0.4.2.0 (CVE-2026-124281, CVE-2026-125273, CVE-2026-96805) ELBC2000 vers:all/* (CVE-2026-124281, CVE-2026-125273, CVE-2026-96805) VM1 &lt;1.3.4.2.1 (CVE-2026-124281, CVE-2026-125273, CVE-2026-96805) CVSS Vendor Equipment v3 9.6 Elecbrakes EB2 3 Vulnerabilities Exposed Dangerous Method or Function, Authentication Bypass by Capture-replay, Missing Authentication for Critical Function Background Critical Infrastructure Sectors: Transportation Systems Countries/Areas Deployed: Australia, New Zealand Company Headquarters Location: Australia Vulnerabilities Expand All + CVE-2026-124281 The affected product uses an unprotected firmware-update channel, which may all",
-      "title": "Elecbrakes EB2, VM1, ELBC2000",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03": {
-      "cves": [
-        "CVE-2026-125132"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
-      "publishable": true,
-      "published": "2026-11-19T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495130+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow a remote attacker to cause a denial of service, memory corruption, or information disclosure. The following versions of libumqtt are affected: libumqtt &lt;=1.1.1 (CVE-2026-125132) CVSS Vendor Equipment v3 8.6 libumqtt libumqtt 1 Vulnerability Integer Underflow (Wrap or Wraparound) Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology, Transportation Systems, Water and Wastewater Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities CVE-2026-125132 The affected product is vulnerable to an integer underflow which may allow a remote attacker to cause a denial of service, memory corruption, or information disclosure. Read More 1 Affected Product libumqtt libumqtt &lt;=1.1.1 Product Status: known_affected Remediations None available The repository owners of libumqtt did not respond to CISA's request for coordination. Users are encourage",
-      "title": "libumqtt",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
-      "weight": 1.8
-    },
     "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01": {
       "cves": [
         "CVE-2026-127280"
@@ -7603,20 +7553,6 @@
       "url": "https://www.huntress.com/blog/detecting-artex-intrusions",
       "weight": 1.4
     },
-    "url:https://www.huntress.com/blog/detecting-timeroasting": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/detecting-timeroasting",
-      "publishable": true,
-      "published": "2026-11-19T14:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.345636+00:00",
-      "source": "Huntress Blog",
-      "summary": "Timeroasting leaves no authentication log, but it is not invisible. I reverse MS-SNTP's two authenticator forms to build detection that packet size cannot fool.",
-      "title": "Detecting Timeroasting the Hard Way",
-      "url": "https://www.huntress.com/blog/detecting-timeroasting",
-      "weight": 1.4
-    },
     "url:https://www.huntress.com/blog/device-code-phishing-m365-registrations": {
       "cves": [],
       "kev": false,
@@ -7827,20 +7763,6 @@
       "summary": "A fake QuickBooks support call led to custom malware and a hidden user in QuickBooks Online. See how the scam works and why reimaging won't remove it.",
       "title": "QuickBooks Tech Support Scam Hides an Account in QBO",
       "url": "https://www.huntress.com/blog/quickbooks-tech-support-scam",
-      "weight": 1.4
-    },
-    "url:https://www.huntress.com/blog/rmm-alerts-msp-soc-incident-response": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/rmm-alerts-msp-soc-incident-response",
-      "publishable": true,
-      "published": "2026-11-19T08:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.345638+00:00",
-      "source": "Huntress Blog",
-      "summary": "One compromised account, two rogue ScreenConnect deployments, and $3M in downtime. See how TruePath IT and the Huntress SOC handled RMM alerts at 2am.",
-      "title": "RMM Alerts at 2 AM: An MSP and SOC Incident Response Story",
-      "url": "https://www.huntress.com/blog/rmm-alerts-msp-soc-incident-response",
       "weight": 1.4
     },
     "url:https://www.huntress.com/blog/shadow-ai-msp-security-conversation": {
@@ -8183,5 +8105,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-19T05:22:58.095635+00:00"
+  "updated": "2026-12-19T14:16:13.462461+00:00"
 }
