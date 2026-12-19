@@ -28,6 +28,7 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 <!-- latest-hunts:start -->
 | Date | ID | Hunt | ATT&CK | Severity |
 | --- | --- | --- | --- | --- |
+| 2026-12-19 | [TH-2026-0032](hunts/2026/2026-12-19-serdia-wscript-powershell) | Windows Script Host launching SerDia credential-recovery PowerShell | T1059.001, T1059.005, T1555 | high |
 | 2026-12-19 | [TH-2026-0031](hunts/2026/2026-12-19-sorry-ransomware-file-extension) | Sorry ransomware encrypted file extension | T1486 | high |
 | 2026-12-19 | [TH-2026-0030](hunts/2026/2026-12-19-edge-itkeyhelp-c2) | Edge connections to itkeyhelp malicious-extension C2 | T1071.001, T1555.003 | high |
 | 2026-12-18 | [TH-2026-0029](hunts/2026/2026-12-18-booba-file-extension) | Booba Project encrypted file extension | T1486 | high |
@@ -37,7 +38,6 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 | 2026-12-17 | [TH-2026-0025](hunts/2026/2026-12-17-open-vsx-extension-c2) | Developer editor connections to Open VSX campaign C2 | T1071.001 | high |
 | 2026-12-17 | [TH-2026-0024](hunts/2026/2026-12-17-application-runtime-credential-file-discovery) | Application runtime reading credential files on Linux | T1552.001, T1552.004 | high |
 | 2026-12-17 | [TH-2026-0023](hunts/2026/2026-12-17-startup-vbscript-zz9911) | Startup VBScript with zz9911 campaign naming | T1059.005, T1547.001 | high |
-| 2026-12-16 | [TH-2026-0022](hunts/2026/2026-12-16-iis-worker-starting-msbuild) | IIS worker starting MSBuild | T1127 | high |
 <!-- latest-hunts:end -->
 
 ## Use a hunt
