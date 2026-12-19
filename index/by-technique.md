@@ -94,6 +94,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-19 | [TH-2026-0031](../hunts/2026/2026-12-19-sorry-ransomware-file-extension) | Sorry ransomware encrypted file extension | high |
 | 2026-12-18 | [TH-2026-0029](../hunts/2026/2026-12-18-booba-file-extension) | Booba Project encrypted file extension | high |
 
 ## [T1505.003](https://attack.mitre.org/techniques/T1505/003/)
