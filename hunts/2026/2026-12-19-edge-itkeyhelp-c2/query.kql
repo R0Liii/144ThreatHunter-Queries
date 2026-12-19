@@ -6,7 +6,6 @@ DeviceNetworkEvents
 | where Timestamp >= ago(Lookback)
 | where RemoteUrl =~ "itkeyhelp.com"
 | where InitiatingProcessFileName =~ "msedge.exe"
-| project Timestamp, DeviceId, DeviceName, ReportId, ActionType, RemoteIP, RemoteUrl, RemotePort,
-    InitiatingProcessFileName, InitiatingProcessFolderPath, InitiatingProcessCommandLine,
-    InitiatingProcessAccountDomain, InitiatingProcessAccountName
+| project Timestamp, DeviceId, DeviceName, ReportId, RemoteIP, RemoteUrl, RemotePort,
+    InitiatingProcessFileName, InitiatingProcessCommandLine
 | order by Timestamp desc
