@@ -1,0 +1,83 @@
+{
+  "id": "TH-2026-0032",
+  "question": "Did Windows Script Host launch PowerShell with the reported zz9911.ps1 helper and ExecutionPolicy Bypass arguments?",
+  "interpretation": "A match is a targeted lead, not proof of compromise. Verify the script path and hash, parent process, updater history, and related Startup activity before attribution.",
+  "window_days": 30,
+  "cases": [
+    {
+      "case": "Reported PowerShell helper",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "powershell.exe",
+          "InitiatingProcessFileName": "wscript.exe",
+          "ProcessCommandLine": "powershell.exe -WindowStyle Hidden -NonInteractive -ExecutionPolicy Bypass -File C:\\\\ProgramData\\\\zz9911probe\\\\zz9911.ps1",
+          "ReportId": 3201
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 3201
+        }
+      ]
+    },
+    {
+      "case": "Reported helper mixed case",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "POWERSHELL.EXE",
+          "InitiatingProcessFileName": "WSCRIPT.EXE",
+          "ProcessCommandLine": "POWERSHELL.EXE -EXECUTIONPOLICY BYPASS -FILE C:\\\\ProgramData\\\\ZZ9911PROBE\\\\ZZ9911.PS1",
+          "ReportId": 3202
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 3202
+        }
+      ]
+    },
+    {
+      "case": "Different script name",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "powershell.exe",
+          "InitiatingProcessFileName": "wscript.exe",
+          "ProcessCommandLine": "powershell.exe -ExecutionPolicy Bypass -File C:\\\\ProgramData\\\\maintenance.ps1",
+          "ReportId": 3203
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Boundary without bypass",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "powershell.exe",
+          "InitiatingProcessFileName": "wscript.exe",
+          "ProcessCommandLine": "powershell.exe -File C:\\\\ProgramData\\\\zz9911probe\\\\zz9911.ps1",
+          "ReportId": 3204
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Stale reported helper",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "powershell.exe",
+          "InitiatingProcessFileName": "wscript.exe",
+          "ProcessCommandLine": "powershell.exe -ExecutionPolicy Bypass -File C:\\\\ProgramData\\\\zz9911probe\\\\zz9911.ps1",
+          "ReportId": 3205,
+          "age_seconds": 2592060
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}
