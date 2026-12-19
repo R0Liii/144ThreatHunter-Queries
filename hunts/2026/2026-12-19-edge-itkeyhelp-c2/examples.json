@@ -1,0 +1,95 @@
+{
+  "id": "TH-2026-0030",
+  "question": "Did Microsoft Edge connect to the itkeyhelp.com domain published for a malicious browser-extension intrusion?",
+  "interpretation": "Validate the Edge process lineage, browser-extension inventory, DNS or proxy context, and nearby credential or cloud activity. A match is an investigation lead, not proof that a malicious extension was installed.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "Edge connects to published C2 domain",
+      "events": [
+        {
+          "ActionType": "ConnectionSuccess",
+          "RemoteIP": "198.51.100.80",
+          "RemoteUrl": "itkeyhelp.com",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "msedge.exe",
+          "InitiatingProcessFolderPath": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application",
+          "InitiatingProcessCommandLine": "msedge.exe --background",
+          "InitiatingProcessAccountDomain": "CONTOSO",
+          "InitiatingProcessAccountName": "Alex",
+          "ReportId": 3001
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 3001
+        }
+      ]
+    },
+    {
+      "case": "Edge connects to unrelated domain",
+      "events": [
+        {
+          "ActionType": "ConnectionSuccess",
+          "RemoteIP": "198.51.100.81",
+          "RemoteUrl": "updates.example.test",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "msedge.exe",
+          "InitiatingProcessCommandLine": "msedge.exe --background",
+          "ReportId": 3002
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Case-insensitive Edge executable boundary",
+      "events": [
+        {
+          "ActionType": "ConnectionSuccess",
+          "RemoteIP": "198.51.100.82",
+          "RemoteUrl": "itkeyhelp.com",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "MSEDGE.EXE",
+          "InitiatingProcessCommandLine": "MSEDGE.EXE",
+          "ReportId": 3003
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 3003
+        }
+      ]
+    },
+    {
+      "case": "Unrelated process connects to published domain",
+      "events": [
+        {
+          "ActionType": "ConnectionSuccess",
+          "RemoteIP": "198.51.100.83",
+          "RemoteUrl": "itkeyhelp.com",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "chrome.exe",
+          "InitiatingProcessCommandLine": "chrome.exe",
+          "ReportId": 3004
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Stale matching connection",
+      "events": [
+        {
+          "ActionType": "ConnectionSuccess",
+          "RemoteIP": "198.51.100.84",
+          "RemoteUrl": "itkeyhelp.com",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "msedge.exe",
+          "InitiatingProcessCommandLine": "msedge.exe",
+          "ReportId": 3005,
+          "age_seconds": 604801
+        }
+      ],
+      "expect": []
+    }
+  ]
+}
