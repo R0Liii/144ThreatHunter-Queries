@@ -1,0 +1,11 @@
+// TH-2026-0031 Sorry ransomware encrypted file extension
+// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.
+// MITRE ATT&CK: T1486
+let Lookback = 7d;
+DeviceFileEvents
+| where Timestamp >= ago(Lookback)
+| where FileName endswith ".sorry"
+| project Timestamp, DeviceId, DeviceName, ReportId, ActionType, FileName, FolderPath, SHA1,
+    InitiatingProcessFileName, InitiatingProcessFolderPath, InitiatingProcessCommandLine,
+    InitiatingProcessAccountDomain, InitiatingProcessAccountName
+| order by Timestamp desc
