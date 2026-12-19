@@ -1,0 +1,17 @@
+// TH-2026-0032 Windows Script Host launching SerDia credential-recovery PowerShell
+// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.
+// MITRE ATT&CK: T1059.001, T1059.005, T1555
+let Lookback = 30d;
+DeviceProcessEvents
+| where Timestamp >= ago(Lookback)
+| where ActionType == "ProcessCreated"
+| where FileName in~ ("powershell.exe", "pwsh.exe")
+| where InitiatingProcessFileName =~ "wscript.exe"
+| where ProcessCommandLine has "zz9911.ps1"
+| where ProcessCommandLine has "-executionpolicy"
+| where ProcessCommandLine has "bypass"
+| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,
+    ProcessCommandLine, ProcessId, AccountDomain, AccountName, InitiatingProcessFileName,
+    InitiatingProcessFolderPath, InitiatingProcessCommandLine, InitiatingProcessId,
+    InitiatingProcessAccountDomain, InitiatingProcessAccountName, InitiatingProcessIntegrityLevel
+| order by Timestamp desc
