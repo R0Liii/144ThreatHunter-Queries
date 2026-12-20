@@ -1,0 +1,89 @@
+{
+  "id": "TH-2026-0035",
+  "question": "Did an IIS worker directly launch the Visual Basic compiler?",
+  "interpretation": "Review the IIS application pool, compiler command line, compilation artifacts, related web requests, and subsequent process activity. Some custom ASP.NET applications legitimately compile Visual Basic code, so verify ownership and change history before attributing a match to exploitation.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "IIS worker compiler launch",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "InitiatingProcessFolderPath": "C:\\\\Windows\\\\System32\\\\inetsrv",
+          "FileName": "vbc.exe",
+          "FolderPath": "C:\\\\Windows\\\\Microsoft.NET\\\\Framework64\\\\v4.0.30319",
+          "ProcessCommandLine": "vbc.exe /noconfig /target:library /out:C:\\\\Windows\\\\Microsoft.NET\\\\Framework64\\\\Temporary ASP.NET Files\\\\site\\\\App_Web_default.aspx.dll C:\\\\Windows\\\\Temp\\\\source.vb",
+          "ReportId": 3501
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 3501
+        }
+      ]
+    },
+    {
+      "case": "Command shell compiler launch",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "cmd.exe",
+          "FileName": "vbc.exe",
+          "FolderPath": "C:\\\\Windows\\\\Microsoft.NET\\\\Framework64\\\\v4.0.30319",
+          "ProcessCommandLine": "vbc.exe /target:library C:\\\\Build\\\\approved.vb",
+          "ReportId": 3502
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "IIS C sharp compiler launch",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "csc.exe",
+          "FolderPath": "C:\\\\Windows\\\\Microsoft.NET\\\\Framework64\\\\v4.0.30319",
+          "ProcessCommandLine": "csc.exe /target:library C:\\\\Build\\\\approved.cs",
+          "ReportId": 3503
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Mixed case IIS compiler launch",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "W3WP.EXE",
+          "FileName": "VBC.EXE",
+          "FolderPath": "C:\\\\Windows\\\\Microsoft.NET\\\\Framework\\\\v4.0.30319",
+          "ProcessCommandLine": "VBC.EXE /target:library C:\\\\Windows\\\\Temp\\\\source.vb",
+          "ReportId": 3504
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 3504
+        }
+      ]
+    },
+    {
+      "case": "Stale IIS compiler launch",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "vbc.exe",
+          "FolderPath": "C:\\\\Windows\\\\Microsoft.NET\\\\Framework64\\\\v4.0.30319",
+          "ProcessCommandLine": "vbc.exe /target:library C:\\\\Windows\\\\Temp\\\\old.vb",
+          "ReportId": 3505,
+          "age_seconds": 604801
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}
