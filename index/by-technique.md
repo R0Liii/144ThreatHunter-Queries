@@ -80,6 +80,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-20 | [TH-2026-0036](../hunts/2026/2026-12-20-barracuda-esg-exploitation-infrastructure) | Barracuda ESG logs containing exploitation infrastructure | high |
 | 2026-12-20 | [TH-2026-0035](../hunts/2026/2026-12-20-iis-worker-vbc-compiler) | IIS worker spawning Visual Basic compiler | high |
 
 ## [T1218.007](https://attack.mitre.org/techniques/T1218/007/)
