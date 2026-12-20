@@ -16,6 +16,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-20 | [TH-2026-0037](../hunts/2026/2026-12-20-terminalfix-headless-conhost-powershell) | Headless console launching PowerShell download commands | high |
 | 2026-12-19 | [TH-2026-0032](../hunts/2026/2026-12-19-serdia-wscript-powershell) | Windows Script Host launching SerDia credential-recovery PowerShell | high |
 | 2026-12-14 | [TH-2026-0019](../hunts/2026/2026-12-14-sql-server-spawning-encoded-powershell) | SQL Server spawning encoded PowerShell | high |
 | 2026-11-27 | [TH-2026-0003](../hunts/2026/2026-11-27-scheduled-tasks-launching-encoded-powershell) | Scheduled tasks launching encoded PowerShell | medium |
@@ -61,6 +62,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-20 | [TH-2026-0037](../hunts/2026/2026-12-20-terminalfix-headless-conhost-powershell) | Headless console launching PowerShell download commands | high |
 | 2026-12-19 | [TH-2026-0033](../hunts/2026/2026-12-19-deutz-updater-breached-update-host) | Deutz updater connections to breached SerDia update host | high |
 | 2026-12-18 | [TH-2026-0026](../hunts/2026/2026-12-18-iis-worker-certutil-download) | IIS worker launching Certutil for web download | high |
 

@@ -1,6 +1,31 @@
 {
   "hunts": [
     {
+      "cves": [],
+      "date": "2026-12-20",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 5,
+        "sigma": 4
+      },
+      "id": "TH-2026-0037",
+      "kql": "// TH-2026-0037 Headless console launching PowerShell download commands\n// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.\n// MITRE ATT&CK: T1059.001, T1105\nlet Lookback = 7d;\nDeviceProcessEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"ProcessCreated\"\n| where FileName in~ (\"powershell.exe\", \"pwsh.exe\")\n| where InitiatingProcessFileName =~ \"conhost.exe\"\n| where InitiatingProcessCommandLine has_all (\"--headless\", \"powershell\")\n| where ProcessCommandLine has_any (\"iwr\", \"invoke-webrequest\", \"webrequest\", \"downloadstring\", \"downloadfile\")\n| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,\n    FileName, FolderPath, SHA1, ProcessCommandLine, ProcessId,\n    InitiatingProcessFileName, InitiatingProcessFolderPath,\n    InitiatingProcessCommandLine, InitiatingProcessId,\n    InitiatingProcessAccountDomain, InitiatingProcessAccountName,\n    InitiatingProcessIntegrityLevel\n| order by Timestamp desc\n",
+      "platforms": [
+        "defender-xdr",
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Huntress documented a TerminalFix intrusion in which a fake Cloudflare check led a user to Windows Terminal; a headless conhost.exe then launched PowerShell to retrieve attacker content. This hunt identifies PowerShell directly launched by conhost.exe when the parent command line includes the observed headless-console marker and the PowerShell command line contains a download primitive. A match is an investigation lead: validate the user workflow, the full parent and child command lines, downloaded artifacts, network activity, and subsequent persistence before attributing it to TerminalFix.",
+      "techniques": [
+        "T1059.001",
+        "T1105"
+      ],
+      "title": "Headless console launching PowerShell download commands",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-20-terminalfix-headless-conhost-powershell",
+      "validated": "syntax"
+    },
+    {
       "cves": [
         "CVE-2026-151754"
       ],
