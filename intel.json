@@ -1679,6 +1679,20 @@
       "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
       "weight": 1.0
     },
+    "url:https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+      "publishable": true,
+      "published": "2026-12-20T16:22:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-20T20:08:40.044260+00:00",
+      "source": "The Record",
+      "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn\u2019t taken up by Congress \u2014 and it\u2019s unclear whether she will be before Democrats retake the majority in January.",
+      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+      "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+      "weight": 1.0
+    },
     "url:https://therecord.media/cyberattack-college-board-ai": {
       "cves": [],
       "kev": false,
@@ -2433,6 +2447,20 @@
       "summary": "Italy's Privacy Guarantor said security provider Sicuritalia broke worker protection laws by automatically detecting their geographic location every two minutes without proper disclosure.",
       "title": "Italian security firm fined for alleged secret tracking of workers\u2019 geolocations",
       "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+      "publishable": true,
+      "published": "2026-12-20T16:43:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-20T20:08:40.044252+00:00",
+      "source": "The Record",
+      "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+      "title": "Senate approves FISA renewal, sending it to Trump",
+      "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
       "weight": 1.0
     },
     "url:https://therecord.media/social-security-cuts-links-to-state-systems-unemployment": {
@@ -4487,6 +4515,20 @@
       "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
       "title": "G.SKILL website hacked to distribute malware in software downloads",
       "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "publishable": true,
+      "published": "2026-12-20T15:26:44+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-20T20:08:39.984153+00:00",
+      "source": "BleepingComputer",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/": {
@@ -7780,20 +7822,6 @@
       "url": "https://www.huntress.com/blog/why-resilience-has-to-come-first",
       "weight": 1.4
     },
-    "url:https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/",
-      "publishable": true,
-      "published": "2026-11-20T17:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.734771+00:00",
-      "source": "Microsoft Security Blog",
-      "summary": "We're honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Security Information and Event Management (SIEM). The post Microsoft named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for SIEM appeared first on Microsoft Security Blog .",
-      "title": "Microsoft named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for SIEM",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/",
-      "weight": 1.5
-    },
     "url:https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/": {
       "cves": [],
       "kev": false,
@@ -8022,5 +8050,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-20T14:37:47.890940+00:00"
+  "updated": "2026-12-20T20:08:40.044411+00:00"
 }
