@@ -1,0 +1,24 @@
+title: IIS Worker Spawning Visual Basic Compiler
+id: 3b570699-73d7-4d99-80f2-2f2016f2d035
+status: experimental
+description: Detects the Visual Basic compiler launched directly by an IIS worker process, a pattern Microsoft documented during active NemesIIS exploitation.
+author: 144 Cybersecurity
+date: 2026-12-20
+references:
+  - https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/
+tags:
+  - attack.initial-access
+  - attack.t1190
+  - attack.execution
+  - attack.t1059.005
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    Image|endswith: '\\vbc.exe'
+    ParentImage|endswith: '\\w3wp.exe'
+  condition: selection
+falsepositives:
+  - Approved IIS-hosted Visual Basic compilation workflows
+level: high
