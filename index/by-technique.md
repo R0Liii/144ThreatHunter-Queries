@@ -31,6 +31,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-20 | [TH-2026-0035](../hunts/2026/2026-12-20-iis-worker-vbc-compiler) | IIS worker spawning Visual Basic compiler | high |
 | 2026-12-19 | [TH-2026-0032](../hunts/2026/2026-12-19-serdia-wscript-powershell) | Windows Script Host launching SerDia credential-recovery PowerShell | high |
 | 2026-12-17 | [TH-2026-0023](../hunts/2026/2026-12-17-startup-vbscript-zz9911) | Startup VBScript with zz9911 campaign naming | high |
 | 2026-12-15 | [TH-2026-0020](../hunts/2026/2026-12-15-deutz-updater-writing-startup-scripts) | Deutz updater writing scripts to Windows Startup | high |
@@ -74,6 +75,12 @@
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
 | 2026-12-16 | [TH-2026-0021](../hunts/2026/2026-12-16-vcenter-sso-directory-entry-creation) | vCenter SSO directory entries created by vmdird | high |
+
+## [T1190](https://attack.mitre.org/techniques/T1190/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-20 | [TH-2026-0035](../hunts/2026/2026-12-20-iis-worker-vbc-compiler) | IIS worker spawning Visual Basic compiler | high |
 
 ## [T1218.007](https://attack.mitre.org/techniques/T1218/007/)
 

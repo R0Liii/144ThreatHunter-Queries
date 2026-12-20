@@ -1,6 +1,33 @@
 {
   "hunts": [
     {
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "date": "2026-12-20",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 5,
+        "sigma": 4
+      },
+      "id": "TH-2026-0035",
+      "kql": "// TH-2026-0035 IIS worker spawning Visual Basic compiler\n// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.\n// MITRE ATT&CK: T1190, T1059.005\nlet Lookback = 7d;\nDeviceProcessEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"ProcessCreated\"\n| where FileName =~ \"vbc.exe\"\n| where InitiatingProcessFileName =~ \"w3wp.exe\"\n| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, SHA1,\n    ProcessCommandLine, ProcessId, AccountDomain, AccountName,\n    InitiatingProcessFileName, InitiatingProcessFolderPath,\n    InitiatingProcessCommandLine, InitiatingProcessId,\n    InitiatingProcessAccountDomain, InitiatingProcessAccountName,\n    InitiatingProcessIntegrityLevel\n| order by Timestamp desc\n",
+      "platforms": [
+        "defender-xdr",
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Microsoft observed active NemesIIS exploitation in which IIS worker processes compile injected Visual Basic .NET code. This hunt identifies Visual Basic compiler processes launched directly by an IIS worker. A match is an investigation lead: validate the server role, application pool, associated compilation artifacts, web-request history, and subsequent process activity before attributing it to exploitation.",
+      "techniques": [
+        "T1190",
+        "T1059.005"
+      ],
+      "title": "IIS worker spawning Visual Basic compiler",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-20-iis-worker-vbc-compiler",
+      "validated": "syntax"
+    },
+    {
       "cves": [],
       "date": "2026-12-19",
       "examples": {
