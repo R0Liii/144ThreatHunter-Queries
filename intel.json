@@ -2785,20 +2785,6 @@
       "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
       "weight": 1.5
     },
-    "url:https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/",
-      "publishable": true,
-      "published": "2026-11-20T22:00:25+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:04.696312+00:00",
-      "source": "Unit 42",
-      "summary": "Our analysis of Com affiliate vishing attacks, cloud data theft and extortion campaigns targeting healthcare and finance, with actionable defense guidance. The post Dialing for Data: Inside the Com\u2019s High-Profile Heists appeared first on Unit 42 .",
-      "title": "Dialing for Data: Inside the Com\u2019s High-Profile Heists",
-      "url": "https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/",
-      "weight": 1.5
-    },
     "url:https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/": {
       "cves": [],
       "kev": false,
@@ -8050,5 +8036,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-20T20:08:40.044411+00:00"
+  "updated": "2026-12-20T23:39:49.925008+00:00"
 }
