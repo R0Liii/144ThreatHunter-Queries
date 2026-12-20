@@ -1,0 +1,87 @@
+{
+  "id": "TH-2026-0034",
+  "question": "Did Windows Script Host connect to the breached SerDia update host documented by Microsoft?",
+  "interpretation": "A match is an investigation lead, not proof of payload delivery or data transfer. Validate the script path and hash, parent process, updater history, DNS or proxy evidence, and related endpoint activity.",
+  "window_days": 30,
+  "cases": [
+    {
+      "case": "Windows Script Host connects to published host",
+      "events": [
+        {
+          "RemoteIP": "198.51.100.100",
+          "RemoteUrl": "deutz-diagnose.de",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "wscript.exe",
+          "InitiatingProcessCommandLine": "wscript.exe C:\\\\ProgramData\\\\fixture\\\\beacon.vbs",
+          "ReportId": 3401
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 3401
+        }
+      ]
+    },
+    {
+      "case": "Console Script Host and host mixed case",
+      "events": [
+        {
+          "RemoteIP": "198.51.100.101",
+          "RemoteUrl": "DEUTZ-DIAGNOSE.DE",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "CSCRIPT.EXE",
+          "InitiatingProcessCommandLine": "CSCRIPT.EXE C:\\\\ProgramData\\\\fixture\\\\beacon.vbs",
+          "ReportId": 3402
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 3402
+        }
+      ]
+    },
+    {
+      "case": "Windows Script Host connects elsewhere",
+      "events": [
+        {
+          "RemoteIP": "198.51.100.102",
+          "RemoteUrl": "updates.example.test",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "wscript.exe",
+          "InitiatingProcessCommandLine": "wscript.exe C:\\\\ProgramData\\\\fixture\\\\maintenance.vbs",
+          "ReportId": 3403
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Different process connects to published host",
+      "events": [
+        {
+          "RemoteIP": "198.51.100.103",
+          "RemoteUrl": "deutz-diagnose.de",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "updater.exe",
+          "InitiatingProcessCommandLine": "updater.exe /checkupdates",
+          "ReportId": 3404
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Stale matching script-host connection",
+      "events": [
+        {
+          "RemoteIP": "198.51.100.104",
+          "RemoteUrl": "deutz-diagnose.de",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "wscript.exe",
+          "InitiatingProcessCommandLine": "wscript.exe C:\\\\ProgramData\\\\fixture\\\\beacon.vbs",
+          "ReportId": 3405,
+          "age_seconds": 2592060
+        }
+      ],
+      "expect": []
+    }
+  ]
+}
