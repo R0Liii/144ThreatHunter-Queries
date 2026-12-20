@@ -1,0 +1,45 @@
+{
+  "id": "TH-2026-0034",
+  "title": "Windows Script Host connections to breached SerDia update host",
+  "date": "2026-12-19",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceNetworkEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0011"
+    ],
+    "techniques": [
+      "T1071.001"
+    ]
+  },
+  "threat": {
+    "name": "SerDia updater supply-chain attack",
+    "cves": [],
+    "actors": []
+  },
+  "summary": "Microsoft observed SerDia campaign VBScript variants use Windows Script Host to communicate with the breached SerDia update host for beaconing and payload retrieval. This hunt identifies outbound connections from Windows Script Host to that published host. A match is an investigation lead: validate the script path, parent process, updater history, and associated endpoint activity before attribution.",
+  "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicenetworkevents-table",
+    "https://attack.mitre.org/techniques/T1071/001/"
+  ],
+  "false_positives": [
+    "Authorized Windows Script Host automation that intentionally connects to the published host during a controlled investigation or evidence-preservation activity.",
+    "Historical retained telemetry from a benign script that contacted a domain later used in the documented compromise."
+  ],
+  "tuning": "Requires Microsoft Defender for Endpoint network-connection telemetry with RemoteUrl and initiating-process fields. Use the Sentinel variant only where DeviceNetworkEvents is ingested. Keep the exact deutz-diagnose.de destination and Windows Script Host process predicates together. Start with a 30-day lookback, then validate the script path, parent process, file hash, updater version, DNS or proxy history, and nearby Startup activity before allowlisting. A network match alone does not establish payload delivery or data transfer, and this hunt cannot detect traffic absent endpoint network telemetry.",
+  "triage": [
+    "Confirm that wscript.exe or cscript.exe initiated the connection, then record RemoteUrl, RemoteIP, port, device, script command line, parent process, and user context.",
+    "Review the executed script path, hash, signer, and nearby file events for zz9911-named artifacts, Startup entries, updater activity, and helper-process execution.",
+    "Correlate DNS or proxy history and assess browser, Windows, cloud, or remote-access credential exposure under incident-response procedures if related activity is unapproved."
+  ],
+  "validated": "syntax"
+}

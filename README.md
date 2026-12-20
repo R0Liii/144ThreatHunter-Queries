@@ -28,6 +28,7 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 <!-- latest-hunts:start -->
 | Date | ID | Hunt | ATT&CK | Severity |
 | --- | --- | --- | --- | --- |
+| 2026-12-19 | [TH-2026-0034](hunts/2026/2026-12-19-serdia-script-host-update-host) | Windows Script Host connections to breached SerDia update host | T1071.001 | high |
 | 2026-12-19 | [TH-2026-0033](hunts/2026/2026-12-19-deutz-updater-breached-update-host) | Deutz updater connections to breached SerDia update host | T1105 | high |
 | 2026-12-19 | [TH-2026-0032](hunts/2026/2026-12-19-serdia-wscript-powershell) | Windows Script Host launching SerDia credential-recovery PowerShell | T1059.001, T1059.005, T1555 | high |
 | 2026-12-19 | [TH-2026-0031](hunts/2026/2026-12-19-sorry-ransomware-file-extension) | Sorry ransomware encrypted file extension | T1486 | high |
@@ -37,7 +38,6 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 | 2026-12-18 | [TH-2026-0027](hunts/2026/2026-12-18-serdia-rundll32-helper) | Rundll32 loading SerDia campaign helper DLL | T1218.011, T1555 | high |
 | 2026-12-18 | [TH-2026-0026](hunts/2026/2026-12-18-iis-worker-certutil-download) | IIS worker launching Certutil for web download | T1105 | high |
 | 2026-12-17 | [TH-2026-0025](hunts/2026/2026-12-17-open-vsx-extension-c2) | Developer editor connections to Open VSX campaign C2 | T1071.001 | high |
-| 2026-12-17 | [TH-2026-0024](hunts/2026/2026-12-17-application-runtime-credential-file-discovery) | Application runtime reading credential files on Linux | T1552.001, T1552.004 | high |
 <!-- latest-hunts:end -->
 
 ## Use a hunt
