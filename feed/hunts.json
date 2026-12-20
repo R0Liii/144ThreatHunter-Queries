@@ -2,6 +2,31 @@
   "hunts": [
     {
       "cves": [
+        "CVE-2026-151754"
+      ],
+      "date": "2026-12-20",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 5,
+        "sigma": 0
+      },
+      "id": "TH-2026-0036",
+      "kql": "// TH-2026-0036 Barracuda ESG logs containing exploitation infrastructure\n// Platform: Microsoft Sentinel, using Syslog forwarded from Barracuda Email Security Gateway appliances.\n// MITRE ATT&CK: T1190\nlet Lookback = 30d;\nlet PublishedInfrastructure = dynamic([\n    \"58.241.7.174\", \"123.203.135.164\", \"103.40.172.18\",\n    \"180.158.190.248\", \"45.76.52.198\", \"149.54.250.15\"\n]);\nSyslog\n| where TimeGenerated >= ago(Lookback)\n| where SyslogMessage has_any (PublishedInfrastructure)\n| project TimeGenerated, Computer, HostName, HostIP, ProcessName, ProcessID,\n    SeverityLevel, SyslogMessage\n| order by TimeGenerated desc\n",
+      "platforms": [
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Barracuda reported active exploitation of CVE-2026-151754 against Email Security Gateway appliances and published six associated infrastructure addresses. This hunt identifies Sentinel Syslog messages from a forwarded Barracuda ESG that contain those addresses. A match is an investigation lead: validate that the originating host is an ESG appliance, determine whether the address is source or destination context, and use Barracuda\u2019s remediation process before attribution.",
+      "techniques": [
+        "T1190"
+      ],
+      "title": "Barracuda ESG logs containing exploitation infrastructure",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-20-barracuda-esg-exploitation-infrastructure",
+      "validated": "syntax"
+    },
+    {
+      "cves": [
         "CVE-2026-142748"
       ],
       "date": "2026-12-20",

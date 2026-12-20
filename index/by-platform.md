@@ -30,6 +30,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-20 | [TH-2026-0036](../hunts/2026/2026-12-20-barracuda-esg-exploitation-infrastructure) | Barracuda ESG logs containing exploitation infrastructure | high |
 | 2026-12-20 | [TH-2026-0035](../hunts/2026/2026-12-20-iis-worker-vbc-compiler) | IIS worker spawning Visual Basic compiler | high |
 | 2026-12-19 | [TH-2026-0033](../hunts/2026/2026-12-19-deutz-updater-breached-update-host) | Deutz updater connections to breached SerDia update host | high |
 | 2026-12-19 | [TH-2026-0030](../hunts/2026/2026-12-19-edge-itkeyhelp-c2) | Edge connections to itkeyhelp malicious-extension C2 | high |
