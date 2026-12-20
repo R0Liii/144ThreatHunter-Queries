@@ -6067,25 +6067,6 @@
       "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
       "weight": 1.0
     },
-    "url:https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog": {
-      "cves": [
-        "CVE-2025-42884",
-        "CVE-2026-123890",
-        "CVE-2026-129448",
-        "CVE-2026-76466"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "publishable": true,
-      "published": "2026-11-20T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495126+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2025-42884 SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability CVE-2026-76466 Cisco Expressway Series Use of Hard-coded Credentials Vulnerability CVE-2026-123890 VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-129448 Apache Roller Deserialization of Untrusted Data Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.&nbsp; Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifi",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "weight": 1.8
-    },
     "url:https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog": {
       "cves": [
         "CVE-2026-133968",
@@ -7573,20 +7554,6 @@
       "url": "https://www.huntress.com/blog/gta-vi-malware",
       "weight": 1.4
     },
-    "url:https://www.huntress.com/blog/handling-the-nist-800-171-rev-3-transition": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/handling-the-nist-800-171-rev-3-transition",
-      "publishable": true,
-      "published": "2026-11-20T14:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.345634+00:00",
-      "source": "Huntress Blog",
-      "summary": "Learn how defense contractors can navigate the transition from NIST SP 800-171 Revision 2 to Revision 3 with a practical four-step approach for CMMC compliance.",
-      "title": "Handling the NIST 800-171 Rev 3 Transition",
-      "url": "https://www.huntress.com/blog/handling-the-nist-800-171-rev-3-transition",
-      "weight": 1.4
-    },
     "url:https://www.huntress.com/blog/hostile-harbor-phishing-kit": {
       "cves": [],
       "kev": false,
@@ -8055,5 +8022,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-20T05:12:34.149659+00:00"
+  "updated": "2026-12-20T14:37:47.890940+00:00"
 }
