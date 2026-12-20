@@ -8,6 +8,30 @@
         "kql": 5,
         "sigma": 0
       },
+      "id": "TH-2026-0034",
+      "kql": "// TH-2026-0034 Windows Script Host connections to breached SerDia update host\n// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.\n// MITRE ATT&CK: T1071.001\nlet Lookback = 30d;\nDeviceNetworkEvents\n| where Timestamp >= ago(Lookback)\n| where RemoteUrl =~ \"deutz-diagnose.de\"\n| where InitiatingProcessFileName in~ (\"wscript.exe\", \"cscript.exe\")\n| project Timestamp, DeviceId, DeviceName, ReportId, RemoteIP, RemoteUrl, RemotePort,\n    InitiatingProcessFileName, InitiatingProcessCommandLine\n| order by Timestamp desc\n",
+      "platforms": [
+        "defender-xdr",
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Microsoft observed SerDia campaign VBScript variants use Windows Script Host to communicate with the breached SerDia update host for beaconing and payload retrieval. This hunt identifies outbound connections from Windows Script Host to that published host. A match is an investigation lead: validate the script path, parent process, updater history, and associated endpoint activity before attribution.",
+      "techniques": [
+        "T1071.001"
+      ],
+      "title": "Windows Script Host connections to breached SerDia update host",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-19-serdia-script-host-update-host",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
+      "date": "2026-12-19",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 5,
+        "sigma": 0
+      },
       "id": "TH-2026-0033",
       "kql": "// TH-2026-0033 Deutz updater connections to breached SerDia update host\n// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.\n// MITRE ATT&CK: T1105\nlet Lookback = 30d;\nDeviceNetworkEvents\n| where Timestamp >= ago(Lookback)\n| where RemoteUrl =~ \"deutz-diagnose.de\"\n| where InitiatingProcessFileName =~ \"DeutzUpdateTool.exe\"\n| project Timestamp, DeviceId, DeviceName, ReportId, RemoteIP, RemoteUrl, RemotePort,\n    InitiatingProcessFileName, InitiatingProcessCommandLine\n| order by Timestamp desc\n",
       "platforms": [

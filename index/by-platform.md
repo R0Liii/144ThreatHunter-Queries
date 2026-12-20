@@ -6,6 +6,7 @@
 | --- | --- | --- | --- |
 | 2026-12-19 | [TH-2026-0033](../hunts/2026/2026-12-19-deutz-updater-breached-update-host) | Deutz updater connections to breached SerDia update host | high |
 | 2026-12-19 | [TH-2026-0030](../hunts/2026/2026-12-19-edge-itkeyhelp-c2) | Edge connections to itkeyhelp malicious-extension C2 | high |
+| 2026-12-19 | [TH-2026-0034](../hunts/2026/2026-12-19-serdia-script-host-update-host) | Windows Script Host connections to breached SerDia update host | high |
 | 2026-12-19 | [TH-2026-0032](../hunts/2026/2026-12-19-serdia-wscript-powershell) | Windows Script Host launching SerDia credential-recovery PowerShell | high |
 | 2026-12-19 | [TH-2026-0031](../hunts/2026/2026-12-19-sorry-ransomware-file-extension) | Sorry ransomware encrypted file extension | high |
 | 2026-12-18 | [TH-2026-0029](../hunts/2026/2026-12-18-booba-file-extension) | Booba Project encrypted file extension | high |
@@ -30,6 +31,7 @@
 | --- | --- | --- | --- |
 | 2026-12-19 | [TH-2026-0033](../hunts/2026/2026-12-19-deutz-updater-breached-update-host) | Deutz updater connections to breached SerDia update host | high |
 | 2026-12-19 | [TH-2026-0030](../hunts/2026/2026-12-19-edge-itkeyhelp-c2) | Edge connections to itkeyhelp malicious-extension C2 | high |
+| 2026-12-19 | [TH-2026-0034](../hunts/2026/2026-12-19-serdia-script-host-update-host) | Windows Script Host connections to breached SerDia update host | high |
 | 2026-12-19 | [TH-2026-0032](../hunts/2026/2026-12-19-serdia-wscript-powershell) | Windows Script Host launching SerDia credential-recovery PowerShell | high |
 | 2026-12-19 | [TH-2026-0031](../hunts/2026/2026-12-19-sorry-ransomware-file-extension) | Sorry ransomware encrypted file extension | high |
 | 2026-12-18 | [TH-2026-0029](../hunts/2026/2026-12-18-booba-file-extension) | Booba Project encrypted file extension | high |
