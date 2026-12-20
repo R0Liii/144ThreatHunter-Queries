@@ -1,0 +1,38 @@
+title: Headless Console Launching PowerShell Download Commands
+id: 3cf9d903-3173-4ef0-a6d1-3ccba17e0d37
+status: experimental
+description: Detects PowerShell download commands launched by a headless Windows console, a process pattern Huntress documented in a TerminalFix intrusion.
+author: 144 Cybersecurity
+date: 2026-12-20
+references:
+  - https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion
+tags:
+  - attack.execution
+  - attack.t1059.001
+  - attack.command-and-control
+  - attack.t1105
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection_image:
+    Image|endswith:
+      - '\\powershell.exe'
+      - '\\pwsh.exe'
+  selection_parent:
+    ParentImage|endswith: '\\conhost.exe'
+  selection_parent_command:
+    ParentCommandLine|contains|all:
+      - '--headless'
+      - 'powershell'
+  selection_download:
+    CommandLine|contains:
+      - 'iwr'
+      - 'Invoke-WebRequest'
+      - 'WebRequest'
+      - 'DownloadString'
+      - 'DownloadFile'
+  condition: selection_image and selection_parent and selection_parent_command and selection_download
+falsepositives:
+  - Approved endpoint-management, software-installation, or developer automation that uses a headless console to launch PowerShell web retrieval
+level: high

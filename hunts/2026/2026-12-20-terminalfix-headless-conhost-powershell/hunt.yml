@@ -1,0 +1,47 @@
+{
+  "id": "TH-2026-0037",
+  "title": "Headless console launching PowerShell download commands",
+  "date": "2026-12-20",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceProcessEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0002",
+      "TA0011"
+    ],
+    "techniques": [
+      "T1059.001",
+      "T1105"
+    ]
+  },
+  "threat": {
+    "name": "TerminalFix hands-on-keyboard intrusion",
+    "cves": []
+  },
+  "summary": "Huntress documented a TerminalFix intrusion in which a fake Cloudflare check led a user to Windows Terminal; a headless conhost.exe then launched PowerShell to retrieve attacker content. This hunt identifies PowerShell directly launched by conhost.exe when the parent command line includes the observed headless-console marker and the PowerShell command line contains a download primitive. A match is an investigation lead: validate the user workflow, the full parent and child command lines, downloaded artifacts, network activity, and subsequent persistence before attributing it to TerminalFix.",
+  "sources": [
+    "https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table",
+    "https://attack.mitre.org/techniques/T1059/001/",
+    "https://attack.mitre.org/techniques/T1105/"
+  ],
+  "false_positives": [
+    "Approved automation or software-installation workflows that intentionally use conhost.exe in headless mode to launch PowerShell download commands.",
+    "Endpoint-management or developer tooling that invokes PowerShell through a headless console with an approved web retrieval action."
+  ],
+  "tuning": "Retain both the headless conhost.exe parent and PowerShell download-command predicates. Baseline approved endpoint-management, packaging, and developer workflows; then scope exclusions by reviewed parent command line, signed publisher, device group, or management account rather than broadly excluding PowerShell or conhost.exe.",
+  "triage": [
+    "Review the complete conhost.exe and PowerShell command lines, process lineage, user account, integrity level, and execution path; verify whether the process originated from Windows Terminal or another approved automation path.",
+    "Inspect nearby DeviceFileEvents and DeviceNetworkEvents for retrieved files, destinations, hashes, and follow-on processes; preserve the relevant command lines and artifacts under the incident-response process.",
+    "Check for persistence, credential-access, remote-access, or security-control changes after the event. If the activity is unapproved, isolate the endpoint as appropriate and investigate the user's browser and PowerShell history for the initial lure."
+  ],
+  "validated": "syntax"
+}

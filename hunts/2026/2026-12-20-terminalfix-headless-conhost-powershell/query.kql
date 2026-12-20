@@ -1,0 +1,18 @@
+// TH-2026-0037 Headless console launching PowerShell download commands
+// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.
+// MITRE ATT&CK: T1059.001, T1105
+let Lookback = 7d;
+DeviceProcessEvents
+| where Timestamp >= ago(Lookback)
+| where ActionType == "ProcessCreated"
+| where FileName in~ ("powershell.exe", "pwsh.exe")
+| where InitiatingProcessFileName =~ "conhost.exe"
+| where InitiatingProcessCommandLine has_all ("--headless", "powershell")
+| where ProcessCommandLine has_any ("iwr", "invoke-webrequest", "webrequest", "downloadstring", "downloadfile")
+| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,
+    FileName, FolderPath, SHA1, ProcessCommandLine, ProcessId,
+    InitiatingProcessFileName, InitiatingProcessFolderPath,
+    InitiatingProcessCommandLine, InitiatingProcessId,
+    InitiatingProcessAccountDomain, InitiatingProcessAccountName,
+    InitiatingProcessIntegrityLevel
+| order by Timestamp desc

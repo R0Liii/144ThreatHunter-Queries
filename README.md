@@ -28,6 +28,7 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 <!-- latest-hunts:start -->
 | Date | ID | Hunt | ATT&CK | Severity |
 | --- | --- | --- | --- | --- |
+| 2026-12-20 | [TH-2026-0037](hunts/2026/2026-12-20-terminalfix-headless-conhost-powershell) | Headless console launching PowerShell download commands | T1059.001, T1105 | high |
 | 2026-12-20 | [TH-2026-0036](hunts/2026/2026-12-20-barracuda-esg-exploitation-infrastructure) | Barracuda ESG logs containing exploitation infrastructure | T1190 | high |
 | 2026-12-20 | [TH-2026-0035](hunts/2026/2026-12-20-iis-worker-vbc-compiler) | IIS worker spawning Visual Basic compiler | T1190, T1059.005 | high |
 | 2026-12-19 | [TH-2026-0034](hunts/2026/2026-12-19-serdia-script-host-update-host) | Windows Script Host connections to breached SerDia update host | T1071.001 | high |
@@ -37,7 +38,6 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 | 2026-12-19 | [TH-2026-0030](hunts/2026/2026-12-19-edge-itkeyhelp-c2) | Edge connections to itkeyhelp malicious-extension C2 | T1071.001, T1555.003 | high |
 | 2026-12-18 | [TH-2026-0029](hunts/2026/2026-12-18-booba-file-extension) | Booba Project encrypted file extension | T1486 | high |
 | 2026-12-18 | [TH-2026-0028](hunts/2026/2026-12-18-com-entra-signin-infrastructure) | Entra user sign-ins from Com campaign infrastructure | T1078.004 | high |
-| 2026-12-18 | [TH-2026-0027](hunts/2026/2026-12-18-serdia-rundll32-helper) | Rundll32 loading SerDia campaign helper DLL | T1218.011, T1555 | high |
 <!-- latest-hunts:end -->
 
 ## Use a hunt
