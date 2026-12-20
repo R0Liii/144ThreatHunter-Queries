@@ -1,0 +1,49 @@
+{
+  "id": "TH-2026-0035",
+  "title": "IIS worker spawning Visual Basic compiler",
+  "date": "2026-12-20",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceProcessEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0001",
+      "TA0002"
+    ],
+    "techniques": [
+      "T1190",
+      "T1059.005"
+    ]
+  },
+  "threat": {
+    "name": "NemesIIS exploitation",
+    "cves": [
+      "CVE-2026-142748"
+    ]
+  },
+  "summary": "Microsoft observed active NemesIIS exploitation in which IIS worker processes compile injected Visual Basic .NET code. This hunt identifies Visual Basic compiler processes launched directly by an IIS worker. A match is an investigation lead: validate the server role, application pool, associated compilation artifacts, web-request history, and subsequent process activity before attributing it to exploitation.",
+  "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table",
+    "https://attack.mitre.org/techniques/T1190/",
+    "https://attack.mitre.org/techniques/T1059/005/"
+  ],
+  "false_positives": [
+    "Custom ASP.NET applications that intentionally compile Visual Basic code through an IIS worker process.",
+    "Legacy web applications or deployment workflows that invoke the Visual Basic compiler under an application-pool identity."
+  ],
+  "tuning": "Scope to IIS and Exchange servers where Visual Basic compilation is not an approved workflow. Retain the direct w3wp.exe parent predicate, baseline any sanctioned compilation behavior, and suppress only reviewed applications after confirming the pool identity, command line, server role, and change history.",
+  "triage": [
+    "Confirm the device is an IIS or Exchange server, identify the parent w3wp.exe application-pool identity, and review the server's patch and internet-exposure status.",
+    "Review the compiler command line, folder path, hash, nearby App_Web compilation artifacts, child processes, and related endpoint events.",
+    "Correlate with IIS, WAF, and proxy logs for unusual requests or errors; if suspicious, preserve relevant telemetry, investigate for web shells or configuration changes, and contain the server under the incident-response process."
+  ],
+  "validated": "syntax"
+}
