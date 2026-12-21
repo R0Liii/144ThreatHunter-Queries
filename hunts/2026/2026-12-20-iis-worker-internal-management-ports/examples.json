@@ -1,0 +1,87 @@
+{
+  "id": "TH-2026-0038",
+  "question": "Did an IIS worker process connect to an internal management port associated with SMB, WinRM, or RPC?",
+  "interpretation": "A match is an investigation lead, not proof of lateral movement. Validate the server role, application pool or service account, destination, change records, nearby web requests, and related endpoint or authentication activity.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "IIS worker connects to SMB",
+      "events": [
+        {
+          "RemoteIP": "10.0.0.45",
+          "RemoteUrl": "fileserver.corp.test",
+          "RemotePort": 445,
+          "InitiatingProcessFileName": "w3wp.exe",
+          "InitiatingProcessCommandLine": "c:\\\\windows\\\\system32\\\\inetsrv\\\\w3wp.exe -ap FixturePool",
+          "ReportId": 3801
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 3801
+        }
+      ]
+    },
+    {
+      "case": "IIS worker connects to WinRM port",
+      "events": [
+        {
+          "RemoteIP": "10.0.0.46",
+          "RemoteUrl": "adminhost.corp.test",
+          "RemotePort": 5986,
+          "InitiatingProcessFileName": "W3WP.EXE",
+          "InitiatingProcessCommandLine": "c:\\\\windows\\\\system32\\\\inetsrv\\\\w3wp.exe -ap FixturePool",
+          "ReportId": 3802
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 3802
+        }
+      ]
+    },
+    {
+      "case": "IIS worker connects to web port",
+      "events": [
+        {
+          "RemoteIP": "10.0.0.47",
+          "RemoteUrl": "service.corp.test",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "w3wp.exe",
+          "InitiatingProcessCommandLine": "c:\\\\windows\\\\system32\\\\inetsrv\\\\w3wp.exe -ap FixturePool",
+          "ReportId": 3803
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Different process connects to SMB",
+      "events": [
+        {
+          "RemoteIP": "10.0.0.48",
+          "RemoteUrl": "fileserver.corp.test",
+          "RemotePort": 445,
+          "InitiatingProcessFileName": "svchost.exe",
+          "InitiatingProcessCommandLine": "svchost.exe -k netsvcs",
+          "ReportId": 3804
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Stale IIS worker SMB connection",
+      "events": [
+        {
+          "RemoteIP": "10.0.0.49",
+          "RemoteUrl": "fileserver.corp.test",
+          "RemotePort": 445,
+          "InitiatingProcessFileName": "w3wp.exe",
+          "InitiatingProcessCommandLine": "c:\\\\windows\\\\system32\\\\inetsrv\\\\w3wp.exe -ap FixturePool",
+          "ReportId": 3805,
+          "age_seconds": 604860
+        }
+      ],
+      "expect": []
+    }
+  ]
+}
