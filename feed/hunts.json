@@ -1,6 +1,33 @@
 {
   "hunts": [
     {
+      "cves": [
+        "CVE-2026-56164"
+      ],
+      "date": "2026-12-20",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 5,
+        "sigma": 0
+      },
+      "id": "TH-2026-0038",
+      "kql": "// TH-2026-0038 IIS worker connections to internal management ports\n// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.\n// MITRE ATT&CK: T1021.002, T1021.006\nlet Lookback = 7d;\nDeviceNetworkEvents\n| where Timestamp >= ago(Lookback)\n| where InitiatingProcessFileName =~ \"w3wp.exe\"\n| where RemotePort in (135, 445, 5985, 5986)\n| project Timestamp, DeviceId, DeviceName, ReportId, RemoteIP, RemoteUrl, RemotePort,\n    InitiatingProcessFileName, InitiatingProcessCommandLine\n| order by Timestamp desc\n",
+      "platforms": [
+        "defender-xdr",
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Google Threat Intelligence Group documented PLUME CASTLE using compromised IIS and SharePoint infrastructure for lateral movement and specifically recommends restricting IIS worker processes from initiating SMB, WinRM, and RPC connections to internal infrastructure. This hunt identifies network connections made by w3wp.exe to those management ports. A match is an investigation lead: validate the server role, destination, application-pool purpose, request history, and related process or authentication activity before attribution.",
+      "techniques": [
+        "T1021.002",
+        "T1021.006"
+      ],
+      "title": "IIS worker connections to internal management ports",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-20-iis-worker-internal-management-ports",
+      "validated": "syntax"
+    },
+    {
       "cves": [],
       "date": "2026-12-20",
       "examples": {
