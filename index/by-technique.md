@@ -1,5 +1,17 @@
 # 144 Cybersecurity · Hunts by MITRE ATT&CK technique
 
+## [T1021.002](https://attack.mitre.org/techniques/T1021/002/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-20 | [TH-2026-0038](../hunts/2026/2026-12-20-iis-worker-internal-management-ports) | IIS worker connections to internal management ports | high |
+
+## [T1021.006](https://attack.mitre.org/techniques/T1021/006/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-20 | [TH-2026-0038](../hunts/2026/2026-12-20-iis-worker-internal-management-ports) | IIS worker connections to internal management ports | high |
+
 ## [T1033](https://attack.mitre.org/techniques/T1033/)
 
 | Date | ID | Hunt | Severity |

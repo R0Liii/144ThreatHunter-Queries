@@ -1,0 +1,11 @@
+// TH-2026-0038 IIS worker connections to internal management ports
+// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.
+// MITRE ATT&CK: T1021.002, T1021.006
+let Lookback = 7d;
+DeviceNetworkEvents
+| where Timestamp >= ago(Lookback)
+| where InitiatingProcessFileName =~ "w3wp.exe"
+| where RemotePort in (135, 445, 5985, 5986)
+| project Timestamp, DeviceId, DeviceName, ReportId, RemoteIP, RemoteUrl, RemotePort,
+    InitiatingProcessFileName, InitiatingProcessCommandLine
+| order by Timestamp desc
