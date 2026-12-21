@@ -1355,6 +1355,23 @@
       "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
       "weight": 1.5
     },
+    "url:https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/": {
+      "cves": [
+        "CVE-2020-1472",
+        "CVE-2025-54309"
+      ],
+      "kev": false,
+      "key": "url:https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/",
+      "publishable": true,
+      "published": "2026-12-14T14:44:06+00:00",
+      "ransomware": true,
+      "seen_at": "2026-12-21T17:57:43.286652+00:00",
+      "source": "The DFIR Report",
+      "summary": "Key Takeaways The threat actor gained initial access by exploiting CVE-2025-54309 on a public-facing CrushFTP server and creating a new administrative account. SimpleHelp and AnyDesk were used for persistent remote access, while SoftPerfect Network Scanner supported internal network discovery. Credential access included Mimikatz, DonPAPI, Pass-the-Hash, Zerologon (CVE-2020-1472), and the collection of NTDS.dit from a domain [&#8230;] The post CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware appeared first on The DFIR Report .",
+      "title": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
+      "url": "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/",
+      "weight": 1.6
+    },
     "url:https://therecord.media/accenture-foxconn-ransomware-cyber": {
       "cves": [],
       "kev": false,
@@ -1777,6 +1794,20 @@
       "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
       "weight": 1.0
     },
+    "url:https://therecord.media/eurostar-cyberattack-europe-trains": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/eurostar-cyberattack-europe-trains",
+      "publishable": true,
+      "published": "2026-12-21T13:15:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-21T17:57:43.920587+00:00",
+      "source": "The Record",
+      "summary": "European high-speed rail operator Eurostar disclosed that some customers\u2019 personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider.",
+      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+      "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+      "weight": 1.0
+    },
     "url:https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front": {
       "cves": [],
       "kev": false,
@@ -2043,6 +2074,20 @@
       "url": "https://therecord.media/lg-energy-cyberattack-factories",
       "weight": 1.0
     },
+    "url:https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+      "publishable": true,
+      "published": "2026-12-21T15:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-21T17:57:43.920584+00:00",
+      "source": "The Record",
+      "summary": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
+      "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+      "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+      "weight": 1.0
+    },
     "url:https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms": {
       "cves": [],
       "kev": false,
@@ -2265,6 +2310,20 @@
       "summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
       "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
       "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/quest-cyberattack-data-sec": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/quest-cyberattack-data-sec",
+      "publishable": true,
+      "published": "2026-12-21T16:15:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-21T17:57:43.920577+00:00",
+      "source": "The Record",
+      "summary": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.",
+      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+      "url": "https://therecord.media/quest-cyberattack-data-sec",
       "weight": 1.0
     },
     "url:https://therecord.media/radnet-radiology-company-reports-cyberattacks": {
@@ -3911,6 +3970,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "publishable": true,
+      "published": "2026-12-21T15:26:55+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-21T17:57:43.828303+00:00",
+      "source": "BleepingComputer",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+      "title": "Coinbase data breach exposes customer KYC verification information",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/": {
       "cves": [],
       "kev": false,
@@ -4191,6 +4264,20 @@
       "summary": "The European Commission has fined TikTok a record \u20ac1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
       "title": "TikTok fined $2 bilion in Europe over addictive design",
       "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "publishable": true,
+      "published": "2026-12-21T11:38:02+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-21T17:57:43.828311+00:00",
+      "source": "BleepingComputer",
+      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+      "title": "European railway operator Eurostar discloses data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/": {
@@ -4899,6 +4986,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "publishable": true,
+      "published": "2026-12-21T16:01:21+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-21T17:57:43.828296+00:00",
+      "source": "BleepingComputer",
+      "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/": {
       "cves": [],
       "kev": false,
@@ -5109,6 +5210,20 @@
       "summary": "Nestl\u00e9 has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
       "title": "Nestl\u00e9 confirms cyberattack impacting customer, partner data",
       "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "publishable": true,
+      "published": "2026-12-21T12:56:24+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-21T17:57:43.828308+00:00",
+      "source": "BleepingComputer",
+      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestl\u00e9 stole the email addresses and other personal information of more than 1 million accounts. [...]",
+      "title": "Nestl\u00e9 data breach exposed information of 1 million accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/": {
@@ -5979,6 +6094,20 @@
       "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
       "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
       "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "publishable": true,
+      "published": "2026-12-21T15:01:11+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-21T17:57:43.828306+00:00",
+      "source": "BleepingComputer",
+      "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/": {
@@ -7442,6 +7571,20 @@
       "url": "https://www.huntress.com/blog/ad-rms-the-forgery-crosses-the-trust",
       "weight": 1.4
     },
+    "url:https://www.huntress.com/blog/ai-agent-governance-human-oversight": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.huntress.com/blog/ai-agent-governance-human-oversight",
+      "publishable": true,
+      "published": "2026-12-21T08:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-21T17:57:43.734986+00:00",
+      "source": "Huntress Blog",
+      "summary": "AI agents need clear limits, audit trails, and a human who can intervene. Huntress proposes a practical governance test for small organizations.",
+      "title": "AI Agent Governance Needs Human Oversight | Huntress",
+      "url": "https://www.huntress.com/blog/ai-agent-governance-human-oversight",
+      "weight": 1.4
+    },
     "url:https://www.huntress.com/blog/aurora-ransomware": {
       "cves": [],
       "kev": false,
@@ -8050,5 +8193,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-21T05:49:28.969605+00:00"
+  "updated": "2026-12-21T17:57:43.920801+00:00"
 }
