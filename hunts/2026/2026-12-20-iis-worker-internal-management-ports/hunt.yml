@@ -1,0 +1,51 @@
+{
+  "id": "TH-2026-0038",
+  "title": "IIS worker connections to internal management ports",
+  "date": "2026-12-20",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceNetworkEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0008"
+    ],
+    "techniques": [
+      "T1021.002",
+      "T1021.006"
+    ]
+  },
+  "threat": {
+    "name": "PLUME CASTLE COLDSTART activity",
+    "cves": [
+      "CVE-2026-56164"
+    ],
+    "actors": [
+      "PLUME CASTLE"
+    ]
+  },
+  "summary": "Google Threat Intelligence Group documented PLUME CASTLE using compromised IIS and SharePoint infrastructure for lateral movement and specifically recommends restricting IIS worker processes from initiating SMB, WinRM, and RPC connections to internal infrastructure. This hunt identifies network connections made by w3wp.exe to those management ports. A match is an investigation lead: validate the server role, destination, application-pool purpose, request history, and related process or authentication activity before attribution.",
+  "sources": [
+    "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicenetworkevents-table",
+    "https://attack.mitre.org/techniques/T1021/002/",
+    "https://attack.mitre.org/techniques/T1021/006/"
+  ],
+  "false_positives": [
+    "Approved IIS or SharePoint integrations that legitimately access internal file shares, WinRM endpoints, or RPC services.",
+    "Backup, deployment, monitoring, or application-management components intentionally hosted in an IIS application pool."
+  ],
+  "tuning": "Requires Microsoft Defender for Endpoint network-connection telemetry with initiating-process and remote-port fields. Use the Sentinel variant only where DeviceNetworkEvents is ingested. Scope to known IIS, SharePoint, or StoreFront servers and retain the w3wp.exe plus ports 135, 445, 5985, and 5986 predicates together. Baseline approved application-pool integrations by destination and maintenance window before suppressing. This hunt cannot determine whether the connection succeeded or prove lateral movement without supporting network, authentication, and endpoint telemetry.",
+  "triage": [
+    "Confirm w3wp.exe initiated the connection, then record the server, application pool or service account, destination IP or URL, port, command line, and event time.",
+    "Determine whether the destination and port are required by an approved IIS-hosted application, deployment, backup, or monitoring workflow; review recent change records and the application-pool configuration.",
+    "For unexplained activity, review nearby IIS and SharePoint requests, child processes, web-root or temporary ASP.NET file changes, authentication events, and network connections under incident-response procedures."
+  ],
+  "validated": "syntax"
+}
