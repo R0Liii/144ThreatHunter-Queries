@@ -3969,6 +3969,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "publishable": true,
+      "published": "2026-12-21T03:53:54+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-21T05:49:28.827992+00:00",
+      "source": "BleepingComputer",
+      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/": {
       "cves": [],
       "kev": false,
@@ -8036,5 +8050,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-20T23:39:49.925008+00:00"
+  "updated": "2026-12-21T05:49:28.969605+00:00"
 }
