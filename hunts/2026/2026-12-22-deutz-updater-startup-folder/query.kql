@@ -1,0 +1,12 @@
+// TH-2026-0039 Deutz updater writes to all-users Startup folder
+// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.
+// MITRE ATT&CK: T1195.002, T1547.001
+let Lookback = 30d;
+DeviceFileEvents
+| where Timestamp >= ago(Lookback)
+| where InitiatingProcessFileName =~ "DeutzUpdateTool.exe"
+| where FolderPath contains @"\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup"
+| project Timestamp, DeviceId, DeviceName, ReportId, ActionType, FileName, FolderPath, SHA1,
+    InitiatingProcessFileName, InitiatingProcessFolderPath, InitiatingProcessCommandLine,
+    InitiatingProcessAccountDomain, InitiatingProcessAccountName
+| order by Timestamp desc
