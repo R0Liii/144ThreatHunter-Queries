@@ -4,6 +4,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-22 | [TH-2026-0041](../hunts/2026/2026-12-22-pythonw-clientpy-reverse-tunnel) | Pythonw launching client.py reverse tunnel | high |
 | 2026-12-22 | [TH-2026-0040](../hunts/2026/2026-12-22-wpnagentmanager-reverse-tunnel-connection) | WpnAgentManager reverse tunnel connection | high |
 | 2026-12-20 | [TH-2026-0038](../hunts/2026/2026-12-20-iis-worker-internal-management-ports) | IIS worker connections to internal management ports | high |
 | 2026-12-20 | [TH-2026-0035](../hunts/2026/2026-12-20-iis-worker-vbc-compiler) | IIS worker spawning Visual Basic compiler | high |
@@ -33,6 +34,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-22 | [TH-2026-0041](../hunts/2026/2026-12-22-pythonw-clientpy-reverse-tunnel) | Pythonw launching client.py reverse tunnel | high |
 | 2026-12-22 | [TH-2026-0040](../hunts/2026/2026-12-22-wpnagentmanager-reverse-tunnel-connection) | WpnAgentManager reverse tunnel connection | high |
 | 2026-12-20 | [TH-2026-0036](../hunts/2026/2026-12-20-barracuda-esg-exploitation-infrastructure) | Barracuda ESG logs containing exploitation infrastructure | high |
 | 2026-12-20 | [TH-2026-0038](../hunts/2026/2026-12-20-iis-worker-internal-management-ports) | IIS worker connections to internal management ports | high |
