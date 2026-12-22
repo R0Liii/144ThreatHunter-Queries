@@ -1,0 +1,25 @@
+title: Deutz Updater Writes to All-Users Startup Folder
+id: 1c378ab6-12bd-4310-9f3b-a2d0bfb81ab3
+status: experimental
+description: Detects the reported DeutzUpdateTool.exe updater writing a file to the all-users Startup folder during the SerDia supply-chain attack.
+author: 144 Cybersecurity
+date: 2026-12-22
+references:
+  - https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/
+tags:
+  - attack.initial-access
+  - attack.persistence
+  - attack.t1195.002
+  - attack.t1547.001
+logsource:
+  product: windows
+  category: file_event
+detection:
+  selection_image:
+    Image|endswith: '\\DeutzUpdateTool.exe'
+  selection_target:
+    TargetFilename|contains: '\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\'
+  condition: selection_image and selection_target
+falsepositives:
+  - Approved Deutz or Sontheim deployment activity that places a signed startup component in the all-users Startup folder
+level: high
