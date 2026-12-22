@@ -1,0 +1,11 @@
+// TH-2026-0040 WpnAgentManager reverse tunnel connection
+// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.
+// MITRE ATT&CK: T1090
+let Lookback = 30d;
+DeviceNetworkEvents
+| where Timestamp >= ago(Lookback)
+| where InitiatingProcessFileName =~ "WpnAgentManager.exe"
+| where RemoteIP == "136.0.213.165"
+| project Timestamp, DeviceId, DeviceName, ReportId, RemoteIP, RemoteUrl, RemotePort,
+    InitiatingProcessFileName, InitiatingProcessCommandLine
+| order by Timestamp desc
