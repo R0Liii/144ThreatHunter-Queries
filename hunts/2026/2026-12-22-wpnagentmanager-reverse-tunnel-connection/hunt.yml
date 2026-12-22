@@ -1,0 +1,43 @@
+{
+  "id": "TH-2026-0040",
+  "title": "WpnAgentManager reverse tunnel connection",
+  "date": "2026-12-22",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceNetworkEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0011"
+    ],
+    "techniques": [
+      "T1090"
+    ]
+  },
+  "threat": {
+    "name": "Aurora ransomware incident"
+  },
+  "summary": "Huntress documented an Aurora ransomware incident in which a reverse-tunnel implant named WpnAgentManager.exe connected to 136.0.213.165 and persisted through a scheduled task. This hunt identifies that exact process-and-destination pairing in Defender endpoint network telemetry. A match is an investigation lead: validate the binary, endpoint role, outbound connection, scheduled-task context, and nearby remote-access activity before attribution.",
+  "sources": [
+    "https://www.huntress.com/blog/aurora-ransomware",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicenetworkevents-table",
+    "https://attack.mitre.org/techniques/T1090/"
+  ],
+  "false_positives": [
+    "A legitimate or laboratory program deliberately using the same executable name and destination IP address.",
+    "Telemetry attribution errors where an unrelated process is recorded with this exact process name and destination; validate the full command line and binary hash."
+  ],
+  "tuning": "Requires Microsoft Defender for Endpoint DeviceNetworkEvents telemetry with initiating-process and remote-IP fields. Use the Sentinel variant only where that table is ingested. Retain the exact process-name and destination-IP predicates together; do not broadly suppress the process name. If an approved exception is identified, scope it to the verified signed binary, device group, and documented change window.",
+  "triage": [
+    "Confirm the device, event time, process name, complete command line, remote IP, remote port, and any available process hash; determine whether the executable is expected on that endpoint.",
+    "Review nearby scheduled-task creation or modification, process creation, file events, DNS or network telemetry, and remote-access activity to establish the binary's origin and persistence context.",
+    "For unexplained activity, preserve relevant telemetry and investigate the endpoint, account, and outbound destination under incident-response procedures; contain the device as appropriate."
+  ],
+  "validated": "syntax"
+}
