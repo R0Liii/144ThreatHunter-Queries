@@ -64,6 +64,12 @@
 | 2026-12-18 | [TH-2026-0028](../hunts/2026/2026-12-18-com-entra-signin-infrastructure) | Entra user sign-ins from Com campaign infrastructure | high |
 | 2026-11-28 | [TH-2026-0004](../hunts/2026/2026-11-28-entra-service-principal-sign-ins-from-new-ips) | Entra service principal sign-ins from new IPs | medium |
 
+## [T1090](https://attack.mitre.org/techniques/T1090/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-22 | [TH-2026-0040](../hunts/2026/2026-12-22-wpnagentmanager-reverse-tunnel-connection) | WpnAgentManager reverse tunnel connection | high |
+
 ## [T1098](https://attack.mitre.org/techniques/T1098/)
 
 | Date | ID | Hunt | Severity |
