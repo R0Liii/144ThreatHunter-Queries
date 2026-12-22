@@ -1,0 +1,90 @@
+{
+  "id": "TH-2026-0039",
+  "question": "Did DeutzUpdateTool.exe write a file into the all-users Windows Startup folder?",
+  "interpretation": "A match is a targeted investigation lead, not proof of compromise. Validate the updater's approved path and provenance, the affected file and hash, software-distribution history, and nearby script, process, and network events before attribution.",
+  "window_days": 30,
+  "cases": [
+    {
+      "case": "Updater writes startup script",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "FileName": "startup-helper.vbs",
+          "FolderPath": "C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\Start Menu\\\\Programs\\\\Startup",
+          "SHA1": "1111111111111111111111111111111111111111",
+          "InitiatingProcessFileName": "DeutzUpdateTool.exe",
+          "InitiatingProcessFolderPath": "C:\\\\Program Files (x86)\\\\Sontheim\\\\DeutzUpdateTool",
+          "InitiatingProcessCommandLine": "DeutzUpdateTool.exe /update",
+          "ReportId": 3901
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 3901
+        }
+      ]
+    },
+    {
+      "case": "Updater writes outside Startup",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "FileName": "release-notes.txt",
+          "FolderPath": "C:\\\\ProgramData\\\\Sontheim\\\\DeutzUpdateTool",
+          "InitiatingProcessFileName": "DeutzUpdateTool.exe",
+          "InitiatingProcessCommandLine": "DeutzUpdateTool.exe /update",
+          "ReportId": 3902
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Different updater writes Startup file",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "FileName": "approved-startup.lnk",
+          "FolderPath": "C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\Start Menu\\\\Programs\\\\Startup",
+          "InitiatingProcessFileName": "TrustedInstaller.exe",
+          "InitiatingProcessCommandLine": "TrustedInstaller.exe /apply",
+          "ReportId": 3903
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Mixed-case updater and Startup path",
+      "events": [
+        {
+          "ActionType": "FileModified",
+          "FileName": "startup-helper.lnk",
+          "FolderPath": "C:\\\\PROGRAMDATA\\\\MICROSOFT\\\\WINDOWS\\\\START MENU\\\\PROGRAMS\\\\STARTUP",
+          "InitiatingProcessFileName": "DEUTZUPDATETOOL.EXE",
+          "InitiatingProcessCommandLine": "DEUTZUPDATETOOL.EXE /UPDATE",
+          "ReportId": 3904
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 3904
+        }
+      ]
+    },
+    {
+      "case": "Stale updater Startup write",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "FileName": "old-startup.vbs",
+          "FolderPath": "C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\Start Menu\\\\Programs\\\\Startup",
+          "InitiatingProcessFileName": "DeutzUpdateTool.exe",
+          "InitiatingProcessCommandLine": "DeutzUpdateTool.exe /update",
+          "ReportId": 3905,
+          "age_seconds": 2592001
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}
