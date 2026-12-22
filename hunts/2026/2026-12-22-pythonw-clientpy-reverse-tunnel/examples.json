@@ -1,0 +1,93 @@
+{
+  "id": "TH-2026-0041",
+  "question": "Did pythonw.exe launch a client.py script associated with a reverse-tunnel pattern?",
+  "interpretation": "A match is an investigation lead, not proof of tunneling. Validate the interpreter and script path, parent process, account, network activity, persistence context, and approved application history. All fixtures are synthetic.",
+  "window_days": 14,
+  "cases": [
+    {
+      "case": "Pythonw launches client script",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "pythonw.exe",
+          "FolderPath": "C:\\\\Fixture\\\\Python",
+          "ProcessCommandLine": "C:\\\\Fixture\\\\Python\\\\pythonw.exe C:\\\\Fixture\\\\client.py",
+          "InitiatingProcessFileName": "launcher.exe",
+          "InitiatingProcessCommandLine": "launcher.exe --fixture",
+          "ReportId": 4101
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 4101
+        }
+      ]
+    },
+    {
+      "case": "Python console launches client script",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "python.exe",
+          "FolderPath": "C:\\\\Fixture\\\\Python",
+          "ProcessCommandLine": "C:\\\\Fixture\\\\Python\\\\python.exe C:\\\\Fixture\\\\client.py",
+          "InitiatingProcessFileName": "launcher.exe",
+          "InitiatingProcessCommandLine": "launcher.exe --fixture",
+          "ReportId": 4102
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Pythonw launches unrelated script",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "pythonw.exe",
+          "FolderPath": "C:\\\\Fixture\\\\Python",
+          "ProcessCommandLine": "C:\\\\Fixture\\\\Python\\\\pythonw.exe C:\\\\Fixture\\\\approved_tool.py",
+          "InitiatingProcessFileName": "launcher.exe",
+          "InitiatingProcessCommandLine": "launcher.exe --fixture",
+          "ReportId": 4103
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Case boundary Pythonw client script",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "PYTHONW.EXE",
+          "FolderPath": "C:\\\\Fixture\\\\Python",
+          "ProcessCommandLine": "C:\\\\Fixture\\\\Python\\\\PYTHONW.EXE C:\\\\Fixture\\\\CLIENT.PY",
+          "InitiatingProcessFileName": "LAUNCHER.EXE",
+          "InitiatingProcessCommandLine": "LAUNCHER.EXE --fixture",
+          "ReportId": 4104
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 4104
+        }
+      ]
+    },
+    {
+      "case": "Stale Pythonw client script",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "pythonw.exe",
+          "FolderPath": "C:\\\\Fixture\\\\Python",
+          "ProcessCommandLine": "C:\\\\Fixture\\\\Python\\\\pythonw.exe C:\\\\Fixture\\\\client.py",
+          "InitiatingProcessFileName": "launcher.exe",
+          "InitiatingProcessCommandLine": "launcher.exe --fixture",
+          "ReportId": 4105,
+          "age_seconds": 1209660
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}
