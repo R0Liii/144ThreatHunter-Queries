@@ -1,0 +1,12 @@
+// TH-2026-0041 Pythonw launching client.py reverse tunnel
+// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.
+// MITRE ATT&CK: T1090
+let Lookback = 14d;
+DeviceProcessEvents
+| where Timestamp >= ago(Lookback)
+| where ActionType == "ProcessCreated"
+| where FileName =~ "pythonw.exe"
+| where ProcessCommandLine has "client.py"
+| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, ProcessCommandLine,
+    InitiatingProcessFileName, InitiatingProcessCommandLine
+| order by Timestamp desc

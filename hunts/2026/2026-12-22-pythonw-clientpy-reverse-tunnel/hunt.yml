@@ -1,0 +1,43 @@
+{
+  "id": "TH-2026-0041",
+  "title": "Pythonw launching client.py reverse tunnel",
+  "date": "2026-12-22",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceProcessEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0011"
+    ],
+    "techniques": [
+      "T1090"
+    ]
+  },
+  "threat": {
+    "name": "TerminalFix campaign"
+  },
+  "summary": "Microsoft documented a TerminalFix campaign that deployed a Python-based reverse-tunnel implant and launched client.py through pythonw.exe without a visible window. This hunt identifies pythonw.exe process creation whose command line references client.py in Defender endpoint telemetry. A result is an investigation lead: validate the interpreter path, script origin, command line, related network activity, and persistence context before attribution.",
+  "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/08/28/terminalfix-campaign-deploys-reverse-tunnel-through-multistage-intrusion/",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table",
+    "https://attack.mitre.org/techniques/T1090/"
+  ],
+  "false_positives": [
+    "Approved desktop automation, engineering, or administration tools that deliberately launch a client.py script with pythonw.exe.",
+    "Internal Python applications that use pythonw.exe to run a background client component; validate the signed interpreter, script path, account, and expected network destinations."
+  ],
+  "tuning": "Requires Microsoft Defender for Endpoint process-creation telemetry. Retain both the pythonw.exe image and client.py command-line predicates. Baseline approved Python background applications by signed interpreter, script path, device group, account, and destination before suppressing. Use the Sentinel variant only where DeviceProcessEvents is ingested.",
+  "triage": [
+    "Review the full pythonw.exe command line, file path, parent process, account, device role, script location, and available hash or signer data.",
+    "Inspect nearby DeviceNetworkEvents, file creation, scheduled-task, registry-run-key, and PowerShell activity to determine whether the script and interpreter were introduced by an approved workflow.",
+    "For unexplained activity, preserve relevant endpoint and network telemetry, assess possible proxy or tunnel exposure, and investigate the endpoint and accessible credentials under incident-response procedures."
+  ],
+  "validated": "syntax"
+}

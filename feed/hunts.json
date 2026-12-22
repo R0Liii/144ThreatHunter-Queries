@@ -6,6 +6,30 @@
       "examples": {
         "exchangeAdapter": false,
         "kql": 5,
+        "sigma": 4
+      },
+      "id": "TH-2026-0041",
+      "kql": "// TH-2026-0041 Pythonw launching client.py reverse tunnel\n// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.\n// MITRE ATT&CK: T1090\nlet Lookback = 14d;\nDeviceProcessEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"ProcessCreated\"\n| where FileName =~ \"pythonw.exe\"\n| where ProcessCommandLine has \"client.py\"\n| project Timestamp, DeviceId, DeviceName, ReportId, FileName, FolderPath, ProcessCommandLine,\n    InitiatingProcessFileName, InitiatingProcessCommandLine\n| order by Timestamp desc\n",
+      "platforms": [
+        "defender-xdr",
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Microsoft documented a TerminalFix campaign that deployed a Python-based reverse-tunnel implant and launched client.py through pythonw.exe without a visible window. This hunt identifies pythonw.exe process creation whose command line references client.py in Defender endpoint telemetry. A result is an investigation lead: validate the interpreter path, script origin, command line, related network activity, and persistence context before attribution.",
+      "techniques": [
+        "T1090"
+      ],
+      "title": "Pythonw launching client.py reverse tunnel",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-22-pythonw-clientpy-reverse-tunnel",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
+      "date": "2026-12-22",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 5,
         "sigma": 0
       },
       "id": "TH-2026-0040",
