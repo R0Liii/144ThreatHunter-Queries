@@ -1,0 +1,46 @@
+{
+  "id": "TH-2026-0039",
+  "title": "Deutz updater writes to all-users Startup folder",
+  "date": "2026-12-22",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceFileEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0003",
+      "TA0005"
+    ],
+    "techniques": [
+      "T1195.002",
+      "T1547.001"
+    ]
+  },
+  "threat": {
+    "name": "SerDia supply-chain attack"
+  },
+  "summary": "Microsoft Threat Intelligence reported that the compromised SerDia DeutzUpdateTool.exe updater wrote malicious scripts, a launcher, a shortcut, and DLLs to the all-users Startup folder during a software supply-chain attack. This hunt identifies file-system events where that named updater writes to the documented Startup location. A match is an investigation lead: validate the updater path and provenance, affected files and hashes, software-distribution history, and nearby script or process execution before attribution.",
+  "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicefileevents-table",
+    "https://attack.mitre.org/techniques/T1195/002/",
+    "https://attack.mitre.org/techniques/T1547/001/"
+  ],
+  "false_positives": [
+    "An approved Deutz or Sontheim software deployment that legitimately places a signed startup component in the all-users Startup folder.",
+    "Endpoint-management or migration activity that invokes a file with the same process name and intentionally creates startup artifacts."
+  ],
+  "tuning": "Requires Microsoft Defender for Endpoint file telemetry with FolderPath and InitiatingProcessFileName populated; use the Sentinel variant only where DeviceFileEvents is ingested. Keep the DeutzUpdateTool.exe and all-users Startup-folder predicates together. Baseline approved updater versions, paths, deployment windows, and expected startup artifacts before suppressing. DeviceFileEvents can record multiple file actions, so validate the ActionType, file hash, and surrounding process evidence before concluding that a payload was written.",
+  "triage": [
+    "Confirm the initiating process is DeutzUpdateTool.exe, record its full path, command line, account, signer or hash where available, and verify whether it is an approved updater instance.",
+    "Review the created or modified Startup-folder file, its hash, name, path, and action type; compare it with approved software inventory and deployment records.",
+    "For unexplained activity, investigate nearby Windows Script Host, PowerShell, rundll32, and network events, preserve relevant endpoint evidence, and follow incident-response procedures."
+  ],
+  "validated": "syntax"
+}
