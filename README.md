@@ -28,6 +28,7 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 <!-- latest-hunts:start -->
 | Date | ID | Hunt | ATT&CK | Severity |
 | --- | --- | --- | --- | --- |
+| 2026-12-22 | [TH-2026-0040](hunts/2026/2026-12-22-wpnagentmanager-reverse-tunnel-connection) | WpnAgentManager reverse tunnel connection | T1090 | high |
 | 2026-12-20 | [TH-2026-0038](hunts/2026/2026-12-20-iis-worker-internal-management-ports) | IIS worker connections to internal management ports | T1021.002, T1021.006 | high |
 | 2026-12-20 | [TH-2026-0037](hunts/2026/2026-12-20-terminalfix-headless-conhost-powershell) | Headless console launching PowerShell download commands | T1059.001, T1105 | high |
 | 2026-12-20 | [TH-2026-0036](hunts/2026/2026-12-20-barracuda-esg-exploitation-infrastructure) | Barracuda ESG logs containing exploitation infrastructure | T1190 | high |
@@ -37,7 +38,6 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 | 2026-12-19 | [TH-2026-0032](hunts/2026/2026-12-19-serdia-wscript-powershell) | Windows Script Host launching SerDia credential-recovery PowerShell | T1059.001, T1059.005, T1555 | high |
 | 2026-12-19 | [TH-2026-0031](hunts/2026/2026-12-19-sorry-ransomware-file-extension) | Sorry ransomware encrypted file extension | T1486 | high |
 | 2026-12-19 | [TH-2026-0030](hunts/2026/2026-12-19-edge-itkeyhelp-c2) | Edge connections to itkeyhelp malicious-extension C2 | T1071.001, T1555.003 | high |
-| 2026-12-18 | [TH-2026-0029](hunts/2026/2026-12-18-booba-file-extension) | Booba Project encrypted file extension | T1486 | high |
 <!-- latest-hunts:end -->
 
 ## Use a hunt

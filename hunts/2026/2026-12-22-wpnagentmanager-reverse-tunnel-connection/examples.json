@@ -1,0 +1,88 @@
+{
+  "id": "TH-2026-0040",
+  "question": "Did WpnAgentManager.exe connect to the destination reported in the Aurora ransomware incident?",
+  "interpretation": "A match is an investigation lead, not proof of ransomware activity. Validate the binary hash and command line, endpoint role, scheduled-task context, outbound connection, and nearby remote-access activity. The synthetic cases contain invented telemetry only.",
+  "window_days": 30,
+  "cases": [
+    {
+      "case": "Matching reverse tunnel connection",
+      "events": [
+        {
+          "RemoteIP": "136.0.213.165",
+          "RemoteUrl": "fixture-tunnel.invalid",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "WpnAgentManager.exe",
+          "InitiatingProcessCommandLine": "WpnAgentManager.exe --fixture",
+          "ReportId": 4001
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 4001
+        }
+      ]
+    },
+    {
+      "case": "Same process to different destination",
+      "events": [
+        {
+          "RemoteIP": "198.51.100.25",
+          "RemoteUrl": "approved.example.test",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "WpnAgentManager.exe",
+          "InitiatingProcessCommandLine": "WpnAgentManager.exe --fixture",
+          "ReportId": 4002
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Different process to reported destination",
+      "events": [
+        {
+          "RemoteIP": "136.0.213.165",
+          "RemoteUrl": "fixture-tunnel.invalid",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "servicehost.exe",
+          "InitiatingProcessCommandLine": "servicehost.exe --fixture",
+          "ReportId": 4003
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Case boundary exact pairing",
+      "events": [
+        {
+          "RemoteIP": "136.0.213.165",
+          "RemoteUrl": "fixture-tunnel.invalid",
+          "RemotePort": 8443,
+          "InitiatingProcessFileName": "WPNAGENTMANAGER.EXE",
+          "InitiatingProcessCommandLine": "WPNAGENTMANAGER.EXE --fixture",
+          "ReportId": 4004
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 4004
+        }
+      ]
+    },
+    {
+      "case": "Stale matching connection",
+      "events": [
+        {
+          "RemoteIP": "136.0.213.165",
+          "RemoteUrl": "fixture-tunnel.invalid",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "WpnAgentManager.exe",
+          "InitiatingProcessCommandLine": "WpnAgentManager.exe --fixture",
+          "ReportId": 4005,
+          "age_seconds": 2592060
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}
