@@ -384,6 +384,22 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
       "weight": 2.0
     },
+    "kev:CVE-2026-125615": {
+      "cves": [
+        "CVE-2026-125615"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-125615",
+      "publishable": true,
+      "published": "2026-12-23T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T19:04:43.220686+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "title": "CVE-2026-125615 Six Apart Movable Type: Six Apart Movable Type OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "weight": 2.0
+    },
     "kev:CVE-2026-129243": {
       "cves": [
         "CVE-2026-129243"
@@ -736,6 +752,22 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
       "weight": 2.0
     },
+    "kev:CVE-2026-144980": {
+      "cves": [
+        "CVE-2026-144980"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-144980",
+      "publishable": true,
+      "published": "2026-12-23T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T19:04:43.220688+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "title": "CVE-2026-144980 Six Apart Movable Type: Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+      "weight": 2.0
+    },
     "kev:CVE-2026-145459": {
       "cves": [
         "CVE-2026-145459"
@@ -1006,6 +1038,38 @@
       "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
       "title": "CVE-2026-155117 Mitel MiCollab: Mitel MiCollab Untrusted Search Path Vulnerability",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-156441": {
+      "cves": [
+        "CVE-2026-156441"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-156441",
+      "publishable": true,
+      "published": "2026-12-23T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T19:04:43.220683+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "title": "CVE-2026-156441 Quantum CatDV: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-156442": {
+      "cves": [
+        "CVE-2026-156442"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-156442",
+      "publishable": true,
+      "published": "2026-12-23T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T19:04:43.220672+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "title": "CVE-2026-156442 Quantum CatDV: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
       "weight": 2.0
     },
     "kev:CVE-2026-23871": {
@@ -1412,6 +1476,20 @@
       "summary": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
       "title": "International law enforcement maneuver takes down Akira ransomware gang",
       "url": "https://therecord.media/akira-ransomware-takedown",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+      "publishable": true,
+      "published": "2026-12-23T15:20:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T19:04:46.816151+00:00",
+      "source": "The Record",
+      "summary": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday \u2014 the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
+      "title": "Suspected scam compound boss extradited to US from Japan",
+      "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
       "weight": 1.0
     },
     "url:https://therecord.media/american-bar-extended-website-outage-ai-attacks": {
@@ -1822,6 +1900,20 @@
       "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
       "weight": 1.0
     },
+    "url:https://therecord.media/fidelity-uk-investment-platform-data-breach": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/fidelity-uk-investment-platform-data-breach",
+      "publishable": true,
+      "published": "2026-12-23T16:30:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T19:04:46.816141+00:00",
+      "source": "The Record",
+      "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+      "title": "Fidelity becomes latest UK investment platform to report data breach",
+      "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+      "weight": 1.0
+    },
     "url:https://therecord.media/fifa-data-breach-limited": {
       "cves": [],
       "kev": false,
@@ -1988,6 +2080,20 @@
       "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
       "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
       "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+      "publishable": true,
+      "published": "2026-12-23T14:33:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T19:04:46.816155+00:00",
+      "source": "The Record",
+      "summary": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was \u201cinvestigating a security problem\" affecting two of its services.",
+      "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+      "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
       "weight": 1.0
     },
     "url:https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate": {
@@ -4364,6 +4470,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "publishable": true,
+      "published": "2026-12-23T17:40:49+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T19:04:46.750029+00:00",
+      "source": "BleepingComputer",
+      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": {
       "cves": [],
       "kev": false,
@@ -4686,6 +4806,20 @@
       "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
       "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy",
       "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "publishable": true,
+      "published": "2026-12-23T13:54:39+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T19:04:46.750035+00:00",
+      "source": "BleepingComputer",
+      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/": {
@@ -5096,6 +5230,20 @@
       "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
       "title": "HPE warns of hardcoded credentials in Networking COP platform",
       "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "publishable": true,
+      "published": "2026-12-23T15:00:10+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T19:04:46.750032+00:00",
+      "source": "BleepingComputer",
+      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/": {
@@ -6362,6 +6510,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "publishable": true,
+      "published": "2026-12-23T18:33:14+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T19:04:46.750020+00:00",
+      "source": "BleepingComputer",
+      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/": {
       "cves": [],
       "kev": false,
@@ -6587,23 +6749,6 @@
       "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
       "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
       "weight": 1.0
-    },
-    "url:https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog": {
-      "cves": [
-        "CVE-2026-133968",
-        "CVE-2026-134624"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "publishable": true,
-      "published": "2026-11-23T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.495125+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133968 Project MONAI MONAI Label Path Traversal Vulnerability &nbsp; CVE-2026-134624 N-able Mail Assure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring ac",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "weight": 1.8
     },
     "url:https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog": {
       "cves": [
@@ -6948,6 +7093,25 @@
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD",
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog": {
+      "cves": [
+        "CVE-2026-125615",
+        "CVE-2026-144980",
+        "CVE-2026-156441",
+        "CVE-2026-156442"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "publishable": true,
+      "published": "2026-12-23T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T19:04:45.302205+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.&nbsp; CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability&nbsp; CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability&nbsp; CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability&nbsp; CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability&nbsp; These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.&nbsp; Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk ",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
       "weight": 1.8
     },
     "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01": {
@@ -8092,20 +8256,6 @@
       "url": "https://www.huntress.com/blog/endpoint-security-in-a-macos-world",
       "weight": 1.4
     },
-    "url:https://www.huntress.com/blog/eu-data-hosting": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/eu-data-hosting",
-      "publishable": true,
-      "published": "2026-11-23T15:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.345622+00:00",
-      "source": "Huntress Blog",
-      "summary": "Huntress has kicked off EU data hosting. See what\u2019s stored in Frankfurt in Phase 1, what stays in the US, and what\u2019s planned for Phase 2.",
-      "title": "Huntress EU Data Hosting: What Phase 1 Means",
-      "url": "https://www.huntress.com/blog/eu-data-hosting",
-      "weight": 1.4
-    },
     "url:https://www.huntress.com/blog/global-kerberos-spn-krbdsvc": {
       "cves": [],
       "kev": false,
@@ -8330,20 +8480,6 @@
       "summary": "Learn how three real-world attacks turn ordinary user actions into full Microsoft 365 compromise, and what to fix before they land in your inbox.",
       "title": "Three Attacks, Zero Exploits in Microsoft 365",
       "url": "https://www.huntress.com/blog/three-attacks-zero-exploits-microsoft-365",
-      "weight": 1.4
-    },
-    "url:https://www.huntress.com/blog/tradecraft-tuesday-clickfix-lures-and-infrastructure": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/tradecraft-tuesday-clickfix-lures-and-infrastructure",
-      "publishable": true,
-      "published": "2026-11-23T14:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.345630+00:00",
-      "source": "Huntress Blog",
-      "summary": "Tradecraft Tuesday recap: convincing ClickFix lures, the infrastructure behind fake verification pages, varied payloads, and how to stop the paste.",
-      "title": "A Buffet of ClickFix: Lures, Infrastructure & Payloads",
-      "url": "https://www.huntress.com/blog/tradecraft-tuesday-clickfix-lures-and-infrastructure",
       "weight": 1.4
     },
     "url:https://www.huntress.com/blog/tragic-quadrant-everyday-pests": {
@@ -8660,5 +8796,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-23T11:34:33.182224+00:00"
+  "updated": "2026-12-23T19:04:46.816391+00:00"
 }
