@@ -1,0 +1,15 @@
+// TH-2026-0043 Ivanti-linked service principal failures across applications
+// Platform: Microsoft Sentinel
+// MITRE ATT&CK: T1078.004
+let Lookback = 7d;
+AADServicePrincipalSignInLogs
+| where TimeGenerated >= ago(Lookback)
+| where ResultType =~ "Failure"
+| where ServicePrincipalName has "Ivanti"
+| summarize FailedSignIns = count(), DistinctApplications = dcount(AppId),
+    FirstSeen = min(TimeGenerated), LastSeen = max(TimeGenerated)
+    by IPAddress
+| where DistinctApplications >= 3
+| project IPAddress, FailedSignIns, DistinctApplications, FirstSeen, LastSeen
+| order by FailedSignIns desc
+| take 100
