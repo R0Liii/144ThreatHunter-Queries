@@ -15,12 +15,13 @@ logsource:
   product: windows
   category: process_creation
 detection:
-  selection:
-    CommandLine|contains:
-      - 'PDFViewerMaintenance'
-      - '\PDFViewer\run-ai.ps1'
-      - '\PDFViewer\maintenance\maintenance.ps1'
-  condition: selection
+  selection_task:
+    CommandLine|contains: 'PDFViewerMaintenance'
+  selection_runner:
+    CommandLine|re: '(?i)PDFViewer.*run-ai[.]ps1'
+  selection_maintenance:
+    CommandLine|re: '(?i)PDFViewer.*maintenance.*maintenance[.]ps1'
+  condition: 1 of selection_*
 falsepositives:
   - Approved automation using the documented task name or PDFViewer runner paths
 level: high
