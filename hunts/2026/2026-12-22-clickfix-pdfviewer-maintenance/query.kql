@@ -1,0 +1,13 @@
+// TH-2026-0042 ClickFix PDFViewer maintenance and AI-runner execution
+// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.
+// MITRE ATT&CK: T1053.005, T1059.001
+let Lookback = 30d;
+DeviceProcessEvents
+| where Timestamp >= ago(Lookback)
+| where ProcessCommandLine contains "PDFViewerMaintenance"
+    or ProcessCommandLine contains @"\\PDFViewer\\run-ai.ps1"
+    or ProcessCommandLine contains @"\\PDFViewer\\maintenance\\maintenance.ps1"
+| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,
+    FileName, FolderPath, ProcessCommandLine, InitiatingProcessFileName,
+    InitiatingProcessCommandLine
+| top 100 by Timestamp desc
