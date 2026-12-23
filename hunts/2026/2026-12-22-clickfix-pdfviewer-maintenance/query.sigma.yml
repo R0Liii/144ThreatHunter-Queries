@@ -18,8 +18,8 @@ detection:
   selection:
     CommandLine|contains:
       - 'PDFViewerMaintenance'
-      - '\\PDFViewer\\run-ai.ps1'
-      - '\\PDFViewer\\maintenance\\maintenance.ps1'
+      - '\PDFViewer\run-ai.ps1'
+      - '\PDFViewer\maintenance\maintenance.ps1'
   condition: selection
 falsepositives:
   - Approved automation using the documented task name or PDFViewer runner paths
