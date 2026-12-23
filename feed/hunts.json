@@ -2,6 +2,29 @@
   "hunts": [
     {
       "cves": [],
+      "date": "2026-12-23",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 4,
+        "sigma": 0
+      },
+      "id": "TH-2026-0043",
+      "kql": "// TH-2026-0043 Ivanti-linked service principal failures across applications\n// Platform: Microsoft Sentinel\n// MITRE ATT&CK: T1078.004\nlet Lookback = 7d;\nAADServicePrincipalSignInLogs\n| where TimeGenerated >= ago(Lookback)\n| where ResultType =~ \"Failure\"\n| where ServicePrincipalName has \"Ivanti\"\n| summarize FailedSignIns = count(), DistinctApplications = dcount(AppId),\n    FirstSeen = min(TimeGenerated), LastSeen = max(TimeGenerated)\n    by IPAddress\n| where DistinctApplications >= 3\n| project IPAddress, FailedSignIns, DistinctApplications, FirstSeen, LastSeen\n| order by FailedSignIns desc\n| take 100\n",
+      "platforms": [
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Microsoft documented Storm-3429 attempting service-principal authentication across Ivanti-linked applications while using compromised or invalid credentials. This Sentinel hunt identifies one source IP with failed sign-ins to three or more Ivanti-named service-principal applications in seven days. A result is an investigation lead, not proof of compromise.",
+      "techniques": [
+        "T1078.004"
+      ],
+      "title": "Ivanti-linked service principal failures across applications",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-23-ivanti-service-principal-failures",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
       "date": "2026-12-22",
       "examples": {
         "exchangeAdapter": false,

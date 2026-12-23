@@ -28,6 +28,7 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 <!-- latest-hunts:start -->
 | Date | ID | Hunt | ATT&CK | Severity |
 | --- | --- | --- | --- | --- |
+| 2026-12-23 | [TH-2026-0043](hunts/2026/2026-12-23-ivanti-service-principal-failures) | Ivanti-linked service principal failures across applications | T1078.004 | high |
 | 2026-12-22 | [TH-2026-0042](hunts/2026/2026-12-22-clickfix-pdfviewer-maintenance) | ClickFix PDFViewer maintenance and AI-runner execution | T1053.005, T1059.001 | high |
 | 2026-12-22 | [TH-2026-0041](hunts/2026/2026-12-22-pythonw-clientpy-reverse-tunnel) | Pythonw launching client.py reverse tunnel | T1090 | high |
 | 2026-12-22 | [TH-2026-0040](hunts/2026/2026-12-22-wpnagentmanager-reverse-tunnel-connection) | WpnAgentManager reverse tunnel connection | T1090 | high |
@@ -37,7 +38,6 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 | 2026-12-20 | [TH-2026-0035](hunts/2026/2026-12-20-iis-worker-vbc-compiler) | IIS worker spawning Visual Basic compiler | T1190, T1059.005 | high |
 | 2026-12-19 | [TH-2026-0034](hunts/2026/2026-12-19-serdia-script-host-update-host) | Windows Script Host connections to breached SerDia update host | T1071.001 | high |
 | 2026-12-19 | [TH-2026-0033](hunts/2026/2026-12-19-deutz-updater-breached-update-host) | Deutz updater connections to breached SerDia update host | T1105 | high |
-| 2026-12-19 | [TH-2026-0032](hunts/2026/2026-12-19-serdia-wscript-powershell) | Windows Script Host launching SerDia credential-recovery PowerShell | T1059.001, T1059.005, T1555 | high |
 <!-- latest-hunts:end -->
 
 ## Use a hunt
