@@ -5294,6 +5294,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "publishable": true,
+      "published": "2026-12-23T08:30:49+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T11:34:33.050901+00:00",
+      "source": "BleepingComputer",
+      "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/": {
       "cves": [],
       "kev": false,
@@ -5984,6 +5998,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "publishable": true,
+      "published": "2026-12-23T09:34:17+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T11:34:33.050898+00:00",
+      "source": "BleepingComputer",
+      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/": {
       "cves": [],
       "kev": false,
@@ -6318,6 +6346,20 @@
       "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
       "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
       "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "publishable": true,
+      "published": "2026-12-23T10:40:05+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T11:34:33.050891+00:00",
+      "source": "BleepingComputer",
+      "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/": {
@@ -8064,6 +8106,20 @@
       "url": "https://www.huntress.com/blog/eu-data-hosting",
       "weight": 1.4
     },
+    "url:https://www.huntress.com/blog/global-kerberos-spn-krbdsvc": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.huntress.com/blog/global-kerberos-spn-krbdsvc",
+      "publishable": true,
+      "published": "2026-12-22T21:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T11:34:32.961105+00:00",
+      "source": "Huntress Blog",
+      "summary": "Windows Server 2028 previews add krbdsvc, a new Kerberos service account. I turned the feature on, forged a ticket, and show what to watch for.",
+      "title": "Global Kerberos SPN in Server 2028: krbdsvc Explained",
+      "url": "https://www.huntress.com/blog/global-kerberos-spn-krbdsvc",
+      "weight": 1.4
+    },
     "url:https://www.huntress.com/blog/gta-vi-malware": {
       "cves": [],
       "kev": false,
@@ -8132,6 +8188,20 @@
       "summary": "A signed binary, a 3-byte patch, a payload written in War and Peace, and a C2 hidden in bitmaps. How an unreported branch of the Lorem Ipsum loader evades detection.",
       "title": "Inside the Lorem Ipsum Loader",
       "url": "https://www.huntress.com/blog/inside-lorem-ipsum-loader",
+      "weight": 1.4
+    },
+    "url:https://www.huntress.com/blog/itdr-adversary-infrastructure": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.huntress.com/blog/itdr-adversary-infrastructure",
+      "publishable": true,
+      "published": "2026-12-22T18:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T11:34:32.961114+00:00",
+      "source": "Huntress Blog",
+      "summary": "Adversary Infrastructure is a new Managed ITDR feature that blocks attackers at Microsoft 365 sign-in, turning one tenant\u2019s attack into fleet-wide protection.",
+      "title": "Adversary Infrastructure New Huntress ITDR Feature",
+      "url": "https://www.huntress.com/blog/itdr-adversary-infrastructure",
       "weight": 1.4
     },
     "url:https://www.huntress.com/blog/macos-tcc-privacy-controls": {
@@ -8302,20 +8372,6 @@
       "summary": "Huntress breaks down threat hunting, how the process works, which methodologies matter, and why human-led detection catches what automation misses.",
       "title": "Threat Hunting: What It Is, How It Works, & Why It Matters",
       "url": "https://www.huntress.com/blog/what-is-threat-hunting",
-      "weight": 1.4
-    },
-    "url:https://www.huntress.com/blog/why-resilience-has-to-come-first": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/why-resilience-has-to-come-first",
-      "publishable": true,
-      "published": "2026-11-23T08:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.345633+00:00",
-      "source": "Huntress Blog",
-      "summary": "Recent outages at Microsoft, the FAA and major banks show why recovery planning matters more than blame. Learn how to define downtime, test alternatives and keep the business running.",
-      "title": "Why Resilience Has to Come First",
-      "url": "https://www.huntress.com/blog/why-resilience-has-to-come-first",
       "weight": 1.4
     },
     "url:https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/": {
@@ -8572,7 +8628,37 @@
       "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
       "weight": 1.5
+    },
+    "url:https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/": {
+      "cves": [
+        "CVE-2026-143945"
+      ],
+      "kev": false,
+      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "publishable": true,
+      "published": "2026-12-23T02:43:08+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T11:34:31.589086+00:00",
+      "source": "Microsoft Security Blog",
+      "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog .",
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "weight": 1.5
+    },
+    "url:https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "publishable": true,
+      "published": "2026-12-23T03:35:12+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T11:34:31.589078+00:00",
+      "source": "Microsoft Security Blog",
+      "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on Microsoft Security Blog .",
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "weight": 1.5
     }
   },
-  "updated": "2026-12-23T00:32:23.416471+00:00"
+  "updated": "2026-12-23T11:34:33.182224+00:00"
 }
