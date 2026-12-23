@@ -22,12 +22,14 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-22 | [TH-2026-0042](../hunts/2026/2026-12-22-clickfix-pdfviewer-maintenance) | ClickFix PDFViewer maintenance and AI-runner execution | high |
 | 2026-11-27 | [TH-2026-0003](../hunts/2026/2026-11-27-scheduled-tasks-launching-encoded-powershell) | Scheduled tasks launching encoded PowerShell | medium |
 
 ## [T1059.001](https://attack.mitre.org/techniques/T1059/001/)
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-22 | [TH-2026-0042](../hunts/2026/2026-12-22-clickfix-pdfviewer-maintenance) | ClickFix PDFViewer maintenance and AI-runner execution | high |
 | 2026-12-20 | [TH-2026-0037](../hunts/2026/2026-12-20-terminalfix-headless-conhost-powershell) | Headless console launching PowerShell download commands | high |
 | 2026-12-19 | [TH-2026-0032](../hunts/2026/2026-12-19-serdia-wscript-powershell) | Windows Script Host launching SerDia credential-recovery PowerShell | high |
 | 2026-12-14 | [TH-2026-0019](../hunts/2026/2026-12-14-sql-server-spawning-encoded-powershell) | SQL Server spawning encoded PowerShell | high |

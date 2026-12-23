@@ -1,0 +1,97 @@
+{
+  "id": "TH-2026-0042",
+  "question": "Did a process execute the ClickFix PDFViewer maintenance task or documented AI-runner paths?",
+  "interpretation": "A match is an investigation lead, not proof of compromise. Validate task registration, script provenance, parent process, account, browser changes, and nearby network activity. All fixtures are synthetic.",
+  "window_days": 30,
+  "cases": [
+    {
+      "case": "Maintenance task command line",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "powershell.exe",
+          "FolderPath": "C:\\\\Fixture\\\\WindowsPowerShell",
+          "ProcessCommandLine": "powershell.exe -File C:\\\\Fixture\\\\PDFViewer\\\\maintenance.ps1 -Task PDFViewerMaintenance",
+          "InitiatingProcessFileName": "taskeng.exe",
+          "InitiatingProcessCommandLine": "taskeng.exe {fixture}",
+          "ReportId": 4201
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 4201
+        }
+      ]
+    },
+    {
+      "case": "AI runner path",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "powershell.exe",
+          "FolderPath": "C:\\\\Fixture\\\\WindowsPowerShell",
+          "ProcessCommandLine": "powershell.exe -File C:\\\\Fixture\\\\PDFViewer\\\\run-ai.ps1",
+          "InitiatingProcessFileName": "explorer.exe",
+          "InitiatingProcessCommandLine": "explorer.exe",
+          "ReportId": 4202
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 4202
+        }
+      ]
+    },
+    {
+      "case": "Unrelated PDF viewer script",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "powershell.exe",
+          "FolderPath": "C:\\\\Fixture\\\\WindowsPowerShell",
+          "ProcessCommandLine": "powershell.exe -File C:\\\\Fixture\\\\ApprovedPdfTools\\\\render.ps1",
+          "InitiatingProcessFileName": "explorer.exe",
+          "InitiatingProcessCommandLine": "explorer.exe",
+          "ReportId": 4203
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Case boundary maintenance task",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "POWERSHELL.EXE",
+          "FolderPath": "C:\\\\Fixture\\\\WindowsPowerShell",
+          "ProcessCommandLine": "POWERSHELL.EXE -FILE C:\\\\FIXTURE\\\\PDFVIEWER\\\\RUN-AI.PS1",
+          "InitiatingProcessFileName": "EXPLORER.EXE",
+          "InitiatingProcessCommandLine": "EXPLORER.EXE",
+          "ReportId": 4204
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 4204
+        }
+      ]
+    },
+    {
+      "case": "Stale AI runner path",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "FileName": "powershell.exe",
+          "FolderPath": "C:\\\\Fixture\\\\WindowsPowerShell",
+          "ProcessCommandLine": "powershell.exe -File C:\\\\Fixture\\\\PDFViewer\\\\run-ai.ps1",
+          "InitiatingProcessFileName": "explorer.exe",
+          "InitiatingProcessCommandLine": "explorer.exe",
+          "ReportId": 4205,
+          "age_seconds": 2592060
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}
