@@ -1,0 +1,44 @@
+{
+  "id": "TH-2026-0043",
+  "question": "Which source IPs have recently failed to sign in to three or more Ivanti-linked service-principal applications?",
+  "interpretation": "A result highlights a concentrated authentication pattern requiring validation of the applications, source IP, and credential-rotation context. It does not establish compromise.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "matching-failures-across-three-applications",
+      "events": [
+        {"table": "AADServicePrincipalSignInLogs", "age_seconds": 300, "TimeGenerated": "2026-01-31T11:55:00Z", "ResultType": "Failure", "IPAddress": "198.51.100.24", "ServicePrincipalName": "Ivanti ITSM Email", "AppId": "10000000-0000-0000-0000-000000000001"},
+        {"table": "AADServicePrincipalSignInLogs", "age_seconds": 240, "TimeGenerated": "2026-01-31T11:56:00Z", "ResultType": "Failure", "IPAddress": "198.51.100.24", "ServicePrincipalName": "Ivanti Entra ID Connector", "AppId": "10000000-0000-0000-0000-000000000002"},
+        {"table": "AADServicePrincipalSignInLogs", "age_seconds": 180, "TimeGenerated": "2026-01-31T11:57:00Z", "ResultType": "Failure", "IPAddress": "198.51.100.24", "ServicePrincipalName": "Ivanti Service Manager", "AppId": "10000000-0000-0000-0000-000000000003"}
+      ],
+      "expect": [{"IPAddress": "198.51.100.24", "FailedSignIns": 3, "DistinctApplications": 3}]
+    },
+    {
+      "case": "nonmatching-successful-signins",
+      "events": [
+        {"table": "AADServicePrincipalSignInLogs", "age_seconds": 180, "TimeGenerated": "2026-01-31T11:57:00Z", "ResultType": "Success", "IPAddress": "198.51.100.25", "ServicePrincipalName": "Ivanti ITSM Email", "AppId": "20000000-0000-0000-0000-000000000001"},
+        {"table": "AADServicePrincipalSignInLogs", "age_seconds": 120, "TimeGenerated": "2026-01-31T11:58:00Z", "ResultType": "Success", "IPAddress": "198.51.100.25", "ServicePrincipalName": "Ivanti Entra ID Connector", "AppId": "20000000-0000-0000-0000-000000000002"},
+        {"table": "AADServicePrincipalSignInLogs", "age_seconds": 60, "TimeGenerated": "2026-01-31T11:59:00Z", "ResultType": "Success", "IPAddress": "198.51.100.25", "ServicePrincipalName": "Ivanti Service Manager", "AppId": "20000000-0000-0000-0000-000000000003"}
+      ],
+      "expect": []
+    },
+    {
+      "case": "boundary-two-distinct-applications",
+      "events": [
+        {"table": "AADServicePrincipalSignInLogs", "age_seconds": 180, "TimeGenerated": "2026-01-31T11:57:00Z", "ResultType": "Failure", "IPAddress": "198.51.100.26", "ServicePrincipalName": "Ivanti ITSM Email", "AppId": "30000000-0000-0000-0000-000000000001"},
+        {"table": "AADServicePrincipalSignInLogs", "age_seconds": 120, "TimeGenerated": "2026-01-31T11:58:00Z", "ResultType": "Failure", "IPAddress": "198.51.100.26", "ServicePrincipalName": "Ivanti ITSM Email", "AppId": "30000000-0000-0000-0000-000000000001"},
+        {"table": "AADServicePrincipalSignInLogs", "age_seconds": 60, "TimeGenerated": "2026-01-31T11:59:00Z", "ResultType": "Failure", "IPAddress": "198.51.100.26", "ServicePrincipalName": "Ivanti Entra ID Connector", "AppId": "30000000-0000-0000-0000-000000000002"}
+      ],
+      "expect": []
+    },
+    {
+      "case": "stale-failures-outside-lookback",
+      "events": [
+        {"table": "AADServicePrincipalSignInLogs", "age_seconds": 691200, "TimeGenerated": "2026-01-23T12:00:00Z", "ResultType": "Failure", "IPAddress": "198.51.100.27", "ServicePrincipalName": "Ivanti ITSM Email", "AppId": "40000000-0000-0000-0000-000000000001"},
+        {"table": "AADServicePrincipalSignInLogs", "age_seconds": 691140, "TimeGenerated": "2026-01-23T12:01:00Z", "ResultType": "Failure", "IPAddress": "198.51.100.27", "ServicePrincipalName": "Ivanti Entra ID Connector", "AppId": "40000000-0000-0000-0000-000000000002"},
+        {"table": "AADServicePrincipalSignInLogs", "age_seconds": 691080, "TimeGenerated": "2026-01-23T12:02:00Z", "ResultType": "Failure", "IPAddress": "198.51.100.27", "ServicePrincipalName": "Ivanti Service Manager", "AppId": "40000000-0000-0000-0000-000000000003"}
+      ],
+      "expect": []
+    }
+  ]
+}
