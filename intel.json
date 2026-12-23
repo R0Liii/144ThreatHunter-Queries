@@ -592,38 +592,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
       "weight": 2.0
     },
-    "kev:CVE-2026-133968": {
-      "cves": [
-        "CVE-2026-133968"
-      ],
-      "kev": true,
-      "key": "kev:CVE-2026-133968",
-      "publishable": true,
-      "published": "2026-11-23T00:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.265781+00:00",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "summary": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
-      "title": "CVE-2026-133968 Project MONAI MONAI Label: Project MONAI MONAI Label Path Traversal Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
-      "weight": 2.0
-    },
-    "kev:CVE-2026-134624": {
-      "cves": [
-        "CVE-2026-134624"
-      ],
-      "kev": true,
-      "key": "kev:CVE-2026-134624",
-      "publishable": true,
-      "published": "2026-11-23T00:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.265782+00:00",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "summary": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
-      "title": "CVE-2026-134624 N-able MailAssure: N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134624",
-      "weight": 2.0
-    },
     "kev:CVE-2026-136716": {
       "cves": [
         "CVE-2026-136716"
@@ -2008,6 +1976,20 @@
       "url": "https://therecord.media/guadeloupe-ransomware-hospital-cyber",
       "weight": 1.0
     },
+    "url:https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+      "publishable": true,
+      "published": "2026-12-22T18:51:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T00:32:23.416248+00:00",
+      "source": "The Record",
+      "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
+      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+      "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+      "weight": 1.0
+    },
     "url:https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate": {
       "cves": [],
       "kev": false,
@@ -3016,6 +2998,20 @@
       "summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .",
       "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
       "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+      "weight": 1.5
+    },
+    "url:https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+      "publishable": true,
+      "published": "2026-12-22T23:00:48+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T00:32:22.089831+00:00",
+      "source": "Unit 42",
+      "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 .",
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
       "weight": 1.5
     },
     "url:https://unit42.paloaltonetworks.com/future-of-oauth-threats/": {
@@ -4834,6 +4830,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "publishable": true,
+      "published": "2026-12-22T21:25:12+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T00:32:23.071486+00:00",
+      "source": "BleepingComputer",
+      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/": {
       "cves": [],
       "kev": false,
@@ -5114,6 +5124,20 @@
       "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
       "title": "Insurance giant MetLife discloses breach of groups benefits portals",
       "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "publishable": true,
+      "published": "2026-12-22T22:32:06+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T00:32:23.071477+00:00",
+      "source": "BleepingComputer",
+      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/": {
@@ -6867,6 +6891,23 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
       "weight": 1.8
     },
+    "url:https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog": {
+      "cves": [
+        "CVE-2026-138442",
+        "CVE-2026-145459"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "publishable": true,
+      "published": "2026-12-22T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-23T00:32:19.036348+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "weight": 1.8
+    },
     "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01": {
       "cves": [
         "CVE-2026-127280"
@@ -8533,5 +8574,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-22T19:24:46.748221+00:00"
+  "updated": "2026-12-23T00:32:23.416471+00:00"
 }
