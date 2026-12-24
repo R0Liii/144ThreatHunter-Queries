@@ -2692,6 +2692,20 @@
       "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
       "weight": 1.0
     },
+    "url:https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+      "publishable": true,
+      "published": "2026-12-24T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-24T11:37:42.654003+00:00",
+      "source": "The Record",
+      "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
+      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+      "weight": 1.0
+    },
     "url:https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat": {
       "cves": [],
       "kev": false,
@@ -4380,6 +4394,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "publishable": true,
+      "published": "2026-12-24T09:49:51+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-24T11:37:42.138291+00:00",
+      "source": "BleepingComputer",
+      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/": {
       "cves": [],
       "kev": false,
@@ -5518,6 +5546,20 @@
       "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
       "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "publishable": true,
+      "published": "2026-12-24T10:50:25+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-24T11:37:42.138284+00:00",
+      "source": "BleepingComputer",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/": {
@@ -8138,6 +8180,20 @@
       "url": "https://www.huntress.com/blog/ai-agent-governance-human-oversight",
       "weight": 1.4
     },
+    "url:https://www.huntress.com/blog/an-msp-incident-response-playbook": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.huntress.com/blog/an-msp-incident-response-playbook",
+      "publishable": true,
+      "published": "2026-12-23T14:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-24T11:37:41.935258+00:00",
+      "source": "Huntress Blog",
+      "summary": "Your incident response plan is written, but what happens when you actually have to use it? Learn incident response best practices and what MSPs can expect during and after an incident.",
+      "title": "When the Plan Becomes Real: An MSP's Incident Response Playbook",
+      "url": "https://www.huntress.com/blog/an-msp-incident-response-playbook",
+      "weight": 1.4
+    },
     "url:https://www.huntress.com/blog/aurora-ransomware": {
       "cves": [],
       "kev": false,
@@ -8832,5 +8888,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-24T00:27:51.848701+00:00"
+  "updated": "2026-12-24T11:37:42.654177+00:00"
 }
