@@ -448,54 +448,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
       "weight": 2.0
     },
-    "kev:CVE-2026-131914": {
-      "cves": [
-        "CVE-2026-131914"
-      ],
-      "kev": true,
-      "key": "kev:CVE-2026-131914",
-      "publishable": true,
-      "published": "2026-11-24T00:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.265779+00:00",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "summary": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
-      "title": "CVE-2026-131914 Idunno AntiCsrf: Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
-      "weight": 2.0
-    },
-    "kev:CVE-2026-132165": {
-      "cves": [
-        "CVE-2026-132165"
-      ],
-      "kev": true,
-      "key": "kev:CVE-2026-132165",
-      "publishable": true,
-      "published": "2026-11-24T00:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.265780+00:00",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "summary": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
-      "title": "CVE-2026-132165 Drupal Core: Drupal Core Remote Code Execution Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-      "weight": 2.0
-    },
-    "kev:CVE-2026-132224": {
-      "cves": [
-        "CVE-2026-132224"
-      ],
-      "kev": true,
-      "key": "kev:CVE-2026-132224",
-      "publishable": true,
-      "published": "2026-11-24T00:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:02.265777+00:00",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "summary": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result in attacker-controlled JavaScript being distributed through Optimizely-hosted assets and executed in browsers visiting affected customer websites.",
-      "title": "CVE-2026-132224 Optimizely Web Experimentation: Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
-      "weight": 2.0
-    },
     "kev:CVE-2026-133146": {
       "cves": [
         "CVE-2026-133146"
@@ -2278,6 +2230,20 @@
       "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
       "weight": 1.0
     },
+    "url:https://therecord.media/moneygram-new-york-state-5-million-settlement": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "publishable": true,
+      "published": "2026-12-23T21:25:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-24T00:27:51.848485+00:00",
+      "source": "The Record",
+      "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "weight": 1.0
+    },
     "url:https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment": {
       "cves": [],
       "kev": false,
@@ -2388,6 +2354,20 @@
       "summary": "On Tuesday night, officials with Douglas County and the city of Omaha \u2014 the county seat \u2014 said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.",
       "title": "City of Omaha and surrounding county government offices closed after cyberattack",
       "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/omaha-cyberattack-ransomware-nebraska": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+      "publishable": true,
+      "published": "2026-12-23T20:00:00+00:00",
+      "ransomware": true,
+      "seen_at": "2026-12-24T00:27:51.848492+00:00",
+      "source": "The Record",
+      "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city\u2019s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
       "weight": 1.0
     },
     "url:https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare": {
@@ -2963,6 +2943,20 @@
       "title": "Warner plans AI focus as Senate Intel Committee chair",
       "url": "https://therecord.media/warner-senate-intelligence-ai",
       "weight": 1.0
+    },
+    "url:https://unit42.paloaltonetworks.com/2026-insights-wrapped/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+      "publishable": true,
+      "published": "2026-12-23T23:00:36+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-24T00:27:51.115023+00:00",
+      "source": "Unit 42",
+      "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 .",
+      "title": "2026 Wrapped: Unit 42 Insights Edition",
+      "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+      "weight": 1.5
     },
     "url:https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/": {
       "cves": [],
@@ -3976,6 +3970,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "publishable": true,
+      "published": "2026-12-23T20:19:22+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-24T00:27:51.767102+00:00",
+      "source": "BleepingComputer",
+      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/": {
       "cves": [],
       "kev": false,
@@ -4072,6 +4080,20 @@
       "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
       "title": "Canada says AI-driven attack breached its export permit system",
       "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "publishable": true,
+      "published": "2026-12-23T20:56:29+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-24T00:27:51.767095+00:00",
+      "source": "BleepingComputer",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/": {
@@ -8794,7 +8816,21 @@
       "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
       "weight": 1.5
+    },
+    "url:https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "publishable": true,
+      "published": "2026-12-23T22:22:29+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-24T00:27:49.646995+00:00",
+      "source": "Microsoft Security Blog",
+      "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers\u2019 own conversations reveal appeared first on Microsoft Security Blog .",
+      "title": "Behind the prompts: What agentic attackers\u2019 own conversations reveal",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "weight": 1.5
     }
   },
-  "updated": "2026-12-23T19:04:46.816391+00:00"
+  "updated": "2026-12-24T00:27:51.848701+00:00"
 }
