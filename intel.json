@@ -1141,20 +1141,6 @@
       "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
       "weight": 1.5
     },
-    "url:https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/",
-      "publishable": true,
-      "published": "2026-11-25T11:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:04.946248+00:00",
-      "source": "Cisco Talos",
-      "summary": "Pierre takes us back to his early days on help desks in the 90s, where learning to correlate logs between Windows and Unix systems sparked the curiosity that eventually led him to security.",
-      "title": "Securing Grandma's groceries with Pierre Cadieux",
-      "url": "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/",
-      "weight": 1.5
-    },
     "url:https://blog.talosintelligence.com/the-good-chocolate/": {
       "cves": [],
       "kev": false,
@@ -1167,20 +1153,6 @@
       "summary": "Who can resist skipping straight to the \"Good Chocolate\" in an advent calendar? Hazel and Nick Biasini show you how to do the same with agentic defense, finding the most practical guardrails and deception tactics that move the needle.",
       "title": "The Good Chocolate",
       "url": "https://blog.talosintelligence.com/the-good-chocolate/",
-      "weight": 1.5
-    },
-    "url:https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/",
-      "publishable": true,
-      "published": "2026-11-25T11:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:04.946245+00:00",
-      "source": "Cisco Talos",
-      "summary": "The OpenAI-linked swarm activity in 2026 is fully traceable through public records. This blog analyzes its tradecraft and compares it to early signals and behaviors from current agentic attack activity seen in the wild.",
-      "title": "The Great Escape: Tradecraft insights from an agentic swarm",
-      "url": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/",
       "weight": 1.5
     },
     "url:https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/": {
@@ -3150,20 +3122,6 @@
       "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-      "publishable": true,
-      "published": "2026-11-25T09:02:57+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.421175+00:00",
-      "source": "BleepingComputer",
-      "summary": "Microsoft has confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability. [...]",
-      "title": "Microsoft confirms authentication issues after November updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/": {
       "cves": [],
       "kev": false,
@@ -3218,20 +3176,6 @@
       "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
       "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-blank-dialog-that-made-microsoft-365-office-apps-unusable/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-blank-dialog-that-made-microsoft-365-office-apps-unusable/",
-      "publishable": true,
-      "published": "2026-11-25T11:16:32+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.421172+00:00",
-      "source": "BleepingComputer",
-      "summary": "Earlier this week, Microsoft resolved a known issue that was preventing some Microsoft 365 customers from accessing Office applications. [...]",
-      "title": "Microsoft fixes Microsoft 365 bug blocking access to Office apps",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-blank-dialog-that-made-microsoft-365-office-apps-unusable/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/": {
@@ -4924,20 +4868,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-      "publishable": true,
-      "published": "2026-11-25T10:10:20+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.421174+00:00",
-      "source": "BleepingComputer",
-      "summary": "The Drupal security team has confirmed that a critical vulnerability that lets attackers hijack unpatched sites has been actively exploited since at least Thursday. [...]",
-      "title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/": {
       "cves": [],
       "kev": false,
@@ -4992,20 +4922,6 @@
       "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
       "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/",
-      "publishable": true,
-      "published": "2026-11-25T07:45:03+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.421177+00:00",
-      "source": "BleepingComputer",
-      "summary": "Unknown attackers have reportedly breached an open-source intelligence analysis system at the US Central Intelligence Agency (CIA) [...]",
-      "title": "Hackers reportedly breached CIA intelligence analysis system",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/": {
@@ -8276,20 +8192,6 @@
       "url": "https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion",
       "weight": 1.4
     },
-    "url:https://www.huntress.com/blog/three-attacks-zero-exploits-microsoft-365": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/three-attacks-zero-exploits-microsoft-365",
-      "publishable": true,
-      "published": "2026-11-25T08:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T13:58:11.295698+00:00",
-      "source": "Huntress Blog",
-      "summary": "Learn how three real-world attacks turn ordinary user actions into full Microsoft 365 compromise, and what to fix before they land in your inbox.",
-      "title": "Three Attacks, Zero Exploits in Microsoft 365",
-      "url": "https://www.huntress.com/blog/three-attacks-zero-exploits-microsoft-365",
-      "weight": 1.4
-    },
     "url:https://www.huntress.com/blog/tragic-quadrant-everyday-pests": {
       "cves": [],
       "kev": false,
@@ -8618,5 +8520,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-25T00:19:48.725944+00:00"
+  "updated": "2026-12-25T11:36:38.708464+00:00"
 }
