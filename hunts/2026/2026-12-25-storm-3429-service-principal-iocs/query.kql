@@ -1,0 +1,14 @@
+// TH-2026-0044 Storm-3429 service-principal sign-ins from published IPs
+// Platform: Microsoft Sentinel
+// MITRE ATT&CK: T1078.004
+let Lookback = 30d;
+let Storm3429IPs = dynamic(["43.162.217.241", "43.162.133.89", "119.28.10.96", "101.32.76.2", "43.132.115.221", "43.132.131.52", "43.162.132.81", "101.32.72.225", "43.132.193.105", "43.154.207.124", "101.32.207.229", "43.135.19.148", "43.129.162.44", "43.132.192.10", "101.32.202.214", "43.132.198.185", "43.135.41.35", "43.135.15.21", "43.135.87.132", "43.159.193.195", "129.226.120.225", "150.109.104.46", "124.156.107.54"]);
+AADServicePrincipalSignInLogs
+| where TimeGenerated >= ago(Lookback)
+| where ResultType in~ ("0", "Success")
+| where IPAddress in (Storm3429IPs)
+| summarize SignIns = count(), FirstSeen = min(TimeGenerated), LastSeen = max(TimeGenerated),
+    Resources = make_set(ResourceDisplayName, 20)
+    by AADTenantId, ServicePrincipalName, ServicePrincipalId, AppId, IPAddress
+| order by LastSeen desc
+| take 100

@@ -2,6 +2,29 @@
   "hunts": [
     {
       "cves": [],
+      "date": "2026-12-25",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 4,
+        "sigma": 0
+      },
+      "id": "TH-2026-0044",
+      "kql": "// TH-2026-0044 Storm-3429 service-principal sign-ins from published IPs\n// Platform: Microsoft Sentinel\n// MITRE ATT&CK: T1078.004\nlet Lookback = 30d;\nlet Storm3429IPs = dynamic([\"43.162.217.241\", \"43.162.133.89\", \"119.28.10.96\", \"101.32.76.2\", \"43.132.115.221\", \"43.132.131.52\", \"43.162.132.81\", \"101.32.72.225\", \"43.132.193.105\", \"43.154.207.124\", \"101.32.207.229\", \"43.135.19.148\", \"43.129.162.44\", \"43.132.192.10\", \"101.32.202.214\", \"43.132.198.185\", \"43.135.41.35\", \"43.135.15.21\", \"43.135.87.132\", \"43.159.193.195\", \"129.226.120.225\", \"150.109.104.46\", \"124.156.107.54\"]);\nAADServicePrincipalSignInLogs\n| where TimeGenerated >= ago(Lookback)\n| where ResultType in~ (\"0\", \"Success\")\n| where IPAddress in (Storm3429IPs)\n| summarize SignIns = count(), FirstSeen = min(TimeGenerated), LastSeen = max(TimeGenerated),\n    Resources = make_set(ResourceDisplayName, 20)\n    by AADTenantId, ServicePrincipalName, ServicePrincipalId, AppId, IPAddress\n| order by LastSeen desc\n| take 100\n",
+      "platforms": [
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Microsoft published IP addresses used by Storm-3429 for successful service-principal sign-ins while targeting Ivanti ITSM integrations. This Sentinel hunt identifies successful service-principal sign-ins from those published addresses during a bounded 30-day window. A match is an investigation lead and must be checked with the application, source, and follow-on activity.",
+      "techniques": [
+        "T1078.004"
+      ],
+      "title": "Storm-3429 service-principal sign-ins from published IPs",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-25-storm-3429-service-principal-iocs",
+      "validated": "syntax"
+    },
+    {
+      "cves": [],
       "date": "2026-12-23",
       "examples": {
         "exchangeAdapter": false,
