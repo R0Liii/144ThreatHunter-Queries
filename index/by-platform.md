@@ -35,6 +35,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-25 | [TH-2026-0044](../hunts/2026/2026-12-25-storm-3429-service-principal-iocs) | Storm-3429 service-principal sign-ins from published IPs | high |
 | 2026-12-23 | [TH-2026-0043](../hunts/2026/2026-12-23-ivanti-service-principal-failures) | Ivanti-linked service principal failures across applications | high |
 | 2026-12-22 | [TH-2026-0042](../hunts/2026/2026-12-22-clickfix-pdfviewer-maintenance) | ClickFix PDFViewer maintenance and AI-runner execution | high |
 | 2026-12-22 | [TH-2026-0041](../hunts/2026/2026-12-22-pythonw-clientpy-reverse-tunnel) | Pythonw launching client.py reverse tunnel | high |
