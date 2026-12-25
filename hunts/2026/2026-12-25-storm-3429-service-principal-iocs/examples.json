@@ -1,0 +1,86 @@
+{
+  "id": "TH-2026-0044",
+  "question": "Which service principals successfully signed in from IP addresses Microsoft associated with Storm-3429?",
+  "interpretation": "A result is a lead to verify against the application owner, known integration egress, and related Entra activity. An IP match alone does not establish compromise.",
+  "window_days": 30,
+  "cases": [
+    {
+      "case": "matching-published-ip-success",
+      "events": [
+        {
+          "table": "AADServicePrincipalSignInLogs",
+          "age_seconds": 180,
+          "TimeGenerated": "2026-01-31T11:57:00Z",
+          "ResultType": "Success",
+          "IPAddress": "43.162.217.241",
+          "AADTenantId": "11111111-1111-1111-1111-111111111111",
+          "ServicePrincipalName": "Ivanti Entra ID Connector",
+          "ServicePrincipalId": "22222222-2222-2222-2222-222222222222",
+          "AppId": "33333333-3333-3333-3333-333333333333",
+          "ResourceDisplayName": "Microsoft Graph"
+        }
+      ],
+      "expect": [
+        {
+          "IPAddress": "43.162.217.241",
+          "SignIns": 1,
+          "ServicePrincipalName": "Ivanti Entra ID Connector"
+        }
+      ]
+    },
+    {
+      "case": "nonmatching-ip-success",
+      "events": [
+        {
+          "table": "AADServicePrincipalSignInLogs",
+          "age_seconds": 120,
+          "TimeGenerated": "2026-01-31T11:58:00Z",
+          "ResultType": "Success",
+          "IPAddress": "203.0.113.24",
+          "AADTenantId": "11111111-1111-1111-1111-111111111111",
+          "ServicePrincipalName": "Ivanti Entra ID Connector",
+          "ServicePrincipalId": "22222222-2222-2222-2222-222222222222",
+          "AppId": "33333333-3333-3333-3333-333333333333",
+          "ResourceDisplayName": "Microsoft Graph"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "published-ip-failure-boundary",
+      "events": [
+        {
+          "table": "AADServicePrincipalSignInLogs",
+          "age_seconds": 60,
+          "TimeGenerated": "2026-01-31T11:59:00Z",
+          "ResultType": "Failure",
+          "IPAddress": "43.162.217.241",
+          "AADTenantId": "11111111-1111-1111-1111-111111111111",
+          "ServicePrincipalName": "Ivanti Entra ID Connector",
+          "ServicePrincipalId": "22222222-2222-2222-2222-222222222222",
+          "AppId": "33333333-3333-3333-3333-333333333333",
+          "ResourceDisplayName": "Microsoft Graph"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "stale-published-ip-success",
+      "events": [
+        {
+          "table": "AADServicePrincipalSignInLogs",
+          "age_seconds": 2592001,
+          "TimeGenerated": "2025-12-31T11:59:00Z",
+          "ResultType": "Success",
+          "IPAddress": "43.162.217.241",
+          "AADTenantId": "11111111-1111-1111-1111-111111111111",
+          "ServicePrincipalName": "Ivanti Entra ID Connector",
+          "ServicePrincipalId": "22222222-2222-2222-2222-222222222222",
+          "AppId": "33333333-3333-3333-3333-333333333333",
+          "ResourceDisplayName": "Microsoft Graph"
+        }
+      ],
+      "expect": []
+    }
+  ]
+}
