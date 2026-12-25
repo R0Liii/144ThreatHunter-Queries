@@ -1,0 +1,45 @@
+{
+  "id": "TH-2026-0044",
+  "title": "Storm-3429 service-principal sign-ins from published IPs",
+  "date": "2026-12-25",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "sentinel"
+  ],
+  "tables": [
+    "AADServicePrincipalSignInLogs"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0001"
+    ],
+    "techniques": [
+      "T1078.004"
+    ]
+  },
+  "threat": {
+    "name": "Storm-3429 Ivanti ITSM credential targeting",
+    "actors": [
+      "Storm-3429"
+    ]
+  },
+  "summary": "Microsoft published IP addresses used by Storm-3429 for successful service-principal sign-ins while targeting Ivanti ITSM integrations. This Sentinel hunt identifies successful service-principal sign-ins from those published addresses during a bounded 30-day window. A match is an investigation lead and must be checked with the application, source, and follow-on activity.",
+  "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+    "https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/AADServicePrincipalSignInLogs",
+    "https://attack.mitre.org/techniques/T1078/004/"
+  ],
+  "false_positives": [
+    "A NAT, proxy, or cloud-hosted address can be reassigned or shared; an IP match alone does not establish compromise.",
+    "Historical retained events can predate the current campaign response and require time-context validation."
+  ],
+  "tuning": "Restrict the lookback to the documented campaign window when investigating the December 2026 activity. Do not exclude a published address solely because it resolves to a cloud provider; validate the service principal, resource, and ownership first.",
+  "triage": [
+    "Confirm the service principal, source IP, sign-in result, and accessed resources against the application's expected integration behavior.",
+    "Review related service-principal sign-ins and Entra audit activity for unauthorized credentials, owners, consent grants, or role changes.",
+    "Preserve relevant sign-in and audit evidence, then follow the vendor and identity-response guidance before changing application access."
+  ],
+  "validated": "syntax"
+}
