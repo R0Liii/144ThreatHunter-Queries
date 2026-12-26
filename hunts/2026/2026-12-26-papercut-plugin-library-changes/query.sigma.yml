@@ -14,7 +14,7 @@ logsource:
   category: file_event
 detection:
   selection_path:
-    TargetFilename|contains: '\\server\\lib-ext\\'
+    TargetFilename|contains: '\\server\\lib-ext'
   condition: selection_path
 falsepositives:
   - Approved PaperCut plugin installation, update, or removal
