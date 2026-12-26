@@ -1,0 +1,23 @@
+title: PaperCut Plugin Library File Changes
+id: 8c9c6d01-1b50-44e1-b913-76b8b2a61894
+status: experimental
+description: Detects file changes in the PaperCut Application Server plugin library directory, which PaperCut identifies as a compromise-review location during targeted exploitation.
+author: 144 Cybersecurity
+date: 2026-12-26
+references:
+  - https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/
+tags:
+  - attack.persistence
+  - attack.t1505
+logsource:
+  product: windows
+  category: file_event
+detection:
+  path_server:
+    TargetFilename|contains: 'server'
+  path_library:
+    TargetFilename|contains: 'lib-ext'
+  condition: path_server and path_library
+falsepositives:
+  - Approved PaperCut plugin installation, update, or removal
+level: high

@@ -1,0 +1,44 @@
+{
+  "id": "TH-2026-0046",
+  "title": "PaperCut plugin library file changes",
+  "date": "2026-12-26",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceFileEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0003"
+    ],
+    "techniques": [
+      "T1505"
+    ]
+  },
+  "threat": {
+    "name": "PaperCut NG/MF targeted exploitation",
+    "cves": []
+  },
+  "summary": "PaperCut advised customers facing targeted exploitation to review plugin files they did not install in the application server's server/lib-ext directory. This hunt identifies file creations or modifications in that directory using Defender endpoint file telemetry. A match is an investigation lead: confirm the PaperCut server role, the installed plugin inventory, the responsible account and process, related service changes, and the approved change record before attributing it to compromise.",
+  "sources": [
+    "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicefileevents-table",
+    "https://attack.mitre.org/techniques/T1505/"
+  ],
+  "false_positives": [
+    "Approved PaperCut plugin installation, update, or removal activity.",
+    "Administrative maintenance that modifies an existing PaperCut plugin library."
+  ],
+  "tuning": "Scope to PaperCut application servers and maintain an approved plugin inventory. Retain the server/lib-ext directory predicate, then allowlist only reviewed plugin deployments after confirming the signer or hash, initiating process, service account, maintenance window, and change record.",
+  "triage": [
+    "Validate that the device hosts the PaperCut Application Server and determine whether the affected file is part of the approved plugin inventory.",
+    "Review the initiating account and process, file hash, adjacent file events, service restarts, and configuration changes for the same host.",
+    "Correlate with PaperCut account and administrator changes, application logs, and unusual outbound connections; preserve relevant evidence under the incident process."
+  ],
+  "validated": "syntax"
+}
