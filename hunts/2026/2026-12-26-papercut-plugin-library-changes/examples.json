@@ -1,0 +1,91 @@
+{
+  "id": "TH-2026-0046",
+  "question": "Did a PaperCut Application Server plugin library receive a file creation or modification?",
+  "interpretation": "Confirm the host is a PaperCut Application Server, validate the affected file against the approved plugin inventory, and review the initiating process, account, change record, nearby service activity, PaperCut account changes, and outbound connections. Approved plugin deployment and maintenance can match.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "New PaperCut plugin library file",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "FileName": "unapproved-plugin.jar",
+          "FolderPath": "C:\\\\Program Files\\\\PaperCut NG\\\\server\\\\lib-ext",
+          "SHA1": "1111111111111111111111111111111111111111",
+          "InitiatingProcessFileName": "java.exe",
+          "InitiatingProcessCommandLine": "java.exe -jar app-server.jar",
+          "ReportId": 4601
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 4601
+        }
+      ]
+    },
+    {
+      "case": "Modified PaperCut plugin library file",
+      "events": [
+        {
+          "ActionType": "FileModified",
+          "FileName": "workflow-extension.jar",
+          "FolderPath": "D:\\\\PaperCut\\\\server\\\\lib-ext",
+          "SHA1": "2222222222222222222222222222222222222222",
+          "InitiatingProcessFileName": "msiexec.exe",
+          "InitiatingProcessCommandLine": "msiexec.exe /i approved-plugin.msi",
+          "ReportId": 4602
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 4602
+        }
+      ]
+    },
+    {
+      "case": "Non-plugin PaperCut library file",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "FileName": "core-library.jar",
+          "FolderPath": "C:\\\\Program Files\\\\PaperCut NG\\\\server\\\\lib",
+          "InitiatingProcessFileName": "java.exe",
+          "ReportId": 4603
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Mixed case plugin directory",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "FileName": "review-plugin.jar",
+          "FolderPath": "C:\\\\PAPERCUT\\\\SERVER\\\\LIB-EXT",
+          "InitiatingProcessFileName": "java.exe",
+          "ReportId": 4604
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 4604
+        }
+      ]
+    },
+    {
+      "case": "Stale plugin library change",
+      "events": [
+        {
+          "ActionType": "FileCreated",
+          "FileName": "old-plugin.jar",
+          "FolderPath": "C:\\\\Program Files\\\\PaperCut NG\\\\server\\\\lib-ext",
+          "InitiatingProcessFileName": "java.exe",
+          "ReportId": 4605,
+          "age_seconds": 604801
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}
