@@ -1,0 +1,17 @@
+// TH-2026-0045 IIS worker spawning MSBuild
+// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.
+// MITRE ATT&CK: T1190, T1127
+let Lookback = 7d;
+DeviceProcessEvents
+| where Timestamp >= ago(Lookback)
+| where ActionType == "ProcessCreated"
+| where FileName =~ "MSBuild.exe"
+| where InitiatingProcessFileName =~ "w3wp.exe"
+| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,
+    FileName, FolderPath, SHA1, ProcessCommandLine, ProcessId,
+    InitiatingProcessFileName, InitiatingProcessFolderPath,
+    InitiatingProcessCommandLine, InitiatingProcessId,
+    InitiatingProcessAccountDomain, InitiatingProcessAccountName,
+    InitiatingProcessIntegrityLevel
+| order by Timestamp desc
+| take 100

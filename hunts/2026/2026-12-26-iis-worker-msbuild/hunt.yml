@@ -1,0 +1,49 @@
+{
+  "id": "TH-2026-0045",
+  "title": "IIS worker spawning MSBuild",
+  "date": "2026-12-26",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceProcessEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0001",
+      "TA0002"
+    ],
+    "techniques": [
+      "T1190",
+      "T1127"
+    ]
+  },
+  "threat": {
+    "name": "NemesIIS exploitation",
+    "cves": [
+      "CVE-2026-142748"
+    ]
+  },
+  "summary": "Unit 42 observed NemesIIS exploitation use an IIS worker process to start MSBuild while loading ransomware in memory. This hunt identifies MSBuild launched directly by w3wp.exe in Defender endpoint process telemetry. A match is an investigation lead: validate the IIS or Exchange role, application pool, command line, build inputs, nearby processes, and web activity before attributing it to exploitation.",
+  "sources": [
+    "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table",
+    "https://attack.mitre.org/techniques/T1190/",
+    "https://attack.mitre.org/techniques/T1127/"
+  ],
+  "false_positives": [
+    "Approved IIS-hosted applications or deployment workflows that directly invoke MSBuild.",
+    "Custom build automation running under an IIS application-pool identity."
+  ],
+  "tuning": "Scope to IIS and Exchange servers where MSBuild is not an approved child process. Retain the direct w3wp.exe parent predicate, baseline sanctioned deployment behavior, and suppress only reviewed applications after validating the pool identity, command line, build inputs, and change record.",
+  "triage": [
+    "Confirm the device is an IIS or Exchange server, identify the w3wp.exe application pool, and review patch status and internet exposure.",
+    "Review the MSBuild command line, path, hash, project or response-file inputs, child processes, and nearby process events.",
+    "Correlate with IIS, WAF, and proxy logs for unusual requests or errors; if suspicious, preserve telemetry and contain the server through the incident-response process."
+  ],
+  "validated": "syntax"
+}

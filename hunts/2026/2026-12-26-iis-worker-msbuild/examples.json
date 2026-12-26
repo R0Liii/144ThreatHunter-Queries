@@ -1,0 +1,89 @@
+{
+  "id": "TH-2026-0045",
+  "question": "Did an IIS worker directly launch MSBuild?",
+  "interpretation": "Review the application pool, MSBuild command line and inputs, server role, surrounding web requests, and related process activity. Approved IIS-hosted build or deployment workflows can create matches, so validate ownership and change history before attributing a result to exploitation.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "IIS worker MSBuild launch",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "InitiatingProcessFolderPath": "C:\\\\Windows\\\\System32\\\\inetsrv",
+          "FileName": "MSBuild.exe",
+          "FolderPath": "C:\\\\Windows\\\\Microsoft.NET\\\\Framework64\\\\v4.0.30319",
+          "ProcessCommandLine": "MSBuild.exe C:\\\\Windows\\\\Temp\\\\site-build.proj",
+          "ReportId": 4501
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 4501
+        }
+      ]
+    },
+    {
+      "case": "Command shell MSBuild launch",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "cmd.exe",
+          "FileName": "MSBuild.exe",
+          "FolderPath": "C:\\\\Windows\\\\Microsoft.NET\\\\Framework64\\\\v4.0.30319",
+          "ProcessCommandLine": "MSBuild.exe C:\\\\Build\\\\approved.proj",
+          "ReportId": 4502
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "IIS worker Visual Basic compiler launch",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "vbc.exe",
+          "FolderPath": "C:\\\\Windows\\\\Microsoft.NET\\\\Framework64\\\\v4.0.30319",
+          "ProcessCommandLine": "vbc.exe C:\\\\Build\\\\approved.vb",
+          "ReportId": 4503
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Mixed case IIS MSBuild launch",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "W3WP.EXE",
+          "FileName": "MSBUILD.EXE",
+          "FolderPath": "C:\\\\Windows\\\\Microsoft.NET\\\\Framework\\\\v4.0.30319",
+          "ProcessCommandLine": "MSBUILD.EXE C:\\\\Windows\\\\Temp\\\\build.proj",
+          "ReportId": 4504
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 4504
+        }
+      ]
+    },
+    {
+      "case": "Stale IIS MSBuild launch",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "MSBuild.exe",
+          "FolderPath": "C:\\\\Windows\\\\Microsoft.NET\\\\Framework64\\\\v4.0.30319",
+          "ProcessCommandLine": "MSBuild.exe C:\\\\Windows\\\\Temp\\\\old.proj",
+          "ReportId": 4505,
+          "age_seconds": 604801
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}
