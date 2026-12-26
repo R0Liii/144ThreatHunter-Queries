@@ -1099,20 +1099,6 @@
       "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
       "weight": 1.5
     },
-    "url:https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
-      "publishable": true,
-      "published": "2026-11-25T19:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:04.946235+00:00",
-      "source": "Cisco Talos",
-      "summary": "In true Thanksgiving fashion, David has a few thank-yous to give to the cybersecurity community (and a few choice words for threat actors).",
-      "title": "Oh, is it Thanksgiving? I hadn\u2019t noticed!",
-      "url": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
-      "weight": 1.5
-    },
     "url:https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/": {
       "cves": [],
       "kev": false,
@@ -1338,20 +1324,6 @@
       "summary": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.",
       "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
       "url": "https://therecord.media/belarus-silver-fox-china-malware",
-      "weight": 1.0
-    },
-    "url:https://therecord.media/britain-delays-national-cyber-action-plan-again": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/britain-delays-national-cyber-action-plan-again",
-      "publishable": true,
-      "published": "2026-11-26T00:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T13:58:11.469512+00:00",
-      "source": "The Record",
-      "summary": "Officials, who had planned to publish the document in mid-November, now aim to unveil the strategy for defending the wider economy against state-backed and criminal hackers on December 9.",
-      "title": "UK\u2019s long-awaited National Cyber Action Plan delayed until December",
-      "url": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
       "weight": 1.0
     },
     "url:https://therecord.media/british-brands-report-wave-of-christmas-breaches": {
@@ -1664,20 +1636,6 @@
       "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
       "weight": 1.0
     },
-    "url:https://therecord.media/fifa-data-breach-limited": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/fifa-data-breach-limited",
-      "publishable": true,
-      "published": "2026-11-25T20:40:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.667728+00:00",
-      "source": "The Record",
-      "summary": "The Switzerland-based international governing body for soccer says it's working with relevant authorities and law enforcement to investigate a recent breach.",
-      "title": "FIFA says hackers accessed \u2018limited set of personal and business information\u2019",
-      "url": "https://therecord.media/fifa-data-breach-limited",
-      "weight": 1.0
-    },
     "url:https://therecord.media/flock-safety-cameras-layoffs": {
       "cves": [],
       "kev": false,
@@ -1984,20 +1942,6 @@
       "summary": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now \u201coperational and stable.\u201d",
       "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
       "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-      "weight": 1.0
-    },
-    "url:https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool",
-      "publishable": true,
-      "published": "2026-11-25T21:18:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.667721+00:00",
-      "source": "The Record",
-      "summary": "An AI tool implicated in several high-profile breaches is rapidly being integrated into the hacking suites of groups from China and North Korea, Microsoft said.",
-      "title": "Microsoft: China\u2019s Salt Typhoon hackers are using Artex",
-      "url": "https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool",
       "weight": 1.0
     },
     "url:https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record": {
@@ -3358,20 +3302,6 @@
       "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
       "title": "Windows 11 KB5135566 & KB5131087\u00a0cumulative updates released",
       "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
-      "publishable": true,
-      "published": "2026-11-25T21:33:33+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.421164+00:00",
-      "source": "BleepingComputer",
-      "summary": "1Password has disclosed a data breach after a an employee's corporate GitHub account was hacked and used to deploy malicious code to the company's backend services to steal customer data. [...]",
-      "title": "1Password customer data stolen after employee GitHub account breach",
-      "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/": {
@@ -5022,20 +4952,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
-      "publishable": true,
-      "published": "2026-11-25T19:39:31+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.421166+00:00",
-      "source": "BleepingComputer",
-      "summary": "Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector. [...]",
-      "title": "Italy and Switzerland warn of autonomous AI-driven cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/": {
       "cves": [],
       "kev": false,
@@ -5570,20 +5486,6 @@
       "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
       "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
       "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/",
-      "publishable": true,
-      "published": "2026-11-25T22:05:09+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-26T05:01:05.421158+00:00",
-      "source": "BleepingComputer",
-      "summary": "Threat actors are chaining exploits for the PHP2Shell and Fragnesia vulnerabilities to target Palo Alto Networks devices with management interfaces exposed to the internet. [...]",
-      "title": "Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/": {
@@ -8383,5 +8285,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-25T18:46:13.501377+00:00"
+  "updated": "2026-12-26T00:10:00.494258+00:00"
 }
