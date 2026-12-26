@@ -1,0 +1,37 @@
+{
+  "id": "TH-2026-0047",
+  "title": "IIS worker spawning reconnaissance shells",
+  "date": "2026-12-26",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": ["defender-xdr", "sentinel"],
+  "tables": ["DeviceProcessEvents"],
+  "attack": {
+    "tactics": ["TA0002", "TA0007"],
+    "techniques": ["T1059.003", "T1087", "T1016"]
+  },
+  "threat": {
+    "name": "NemesIIS post-exploitation",
+    "cves": ["CVE-2026-142748"]
+  },
+  "summary": "Rapid7 observed active NemesIIS incidents in which IIS worker processes launched command shells for immediate host, identity, network, and share reconnaissance. This hunt identifies w3wp.exe directly spawning cmd.exe, powershell.exe, or pwsh.exe with a focused reconnaissance command marker. A result is an investigation lead: validate the application pool, approved automation, full command line, and related web telemetry before attribution.",
+  "sources": [
+    "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero/",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table",
+    "https://attack.mitre.org/techniques/T1059/003/",
+    "https://attack.mitre.org/techniques/T1087/",
+    "https://attack.mitre.org/techniques/T1016/"
+  ],
+  "false_positives": [
+    "Approved IIS-hosted diagnostics, deployment tools, or application maintenance that invokes a shell.",
+    "Custom web applications that deliberately run approved host or network inventory commands."
+  ],
+  "tuning": "Restrict to IIS or Exchange servers and retain both the direct w3wp.exe parent and reconnaissance-marker predicates. Baseline sanctioned application-pool behavior, then suppress only documented maintenance workflows after validating the pool identity, command line, and change record.",
+  "triage": [
+    "Confirm the endpoint role and identify the w3wp.exe application pool, service account, patch state, and internet exposure.",
+    "Review the full shell command line, parent command line, children, and nearby process and network events for follow-on activity.",
+    "Correlate suspicious results with IIS, WAF, and proxy logs; preserve relevant evidence and contain the server under the incident-response process."
+  ],
+  "validated": "syntax"
+}
