@@ -93,6 +93,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-26 | [TH-2026-0045](../hunts/2026/2026-12-26-iis-worker-msbuild) | IIS worker spawning MSBuild | high |
 | 2026-12-16 | [TH-2026-0022](../hunts/2026/2026-12-16-iis-worker-starting-msbuild) | IIS worker starting MSBuild | high |
 
 ## [T1136.003](https://attack.mitre.org/techniques/T1136/003/)
@@ -105,6 +106,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-26 | [TH-2026-0045](../hunts/2026/2026-12-26-iis-worker-msbuild) | IIS worker spawning MSBuild | high |
 | 2026-12-20 | [TH-2026-0036](../hunts/2026/2026-12-20-barracuda-esg-exploitation-infrastructure) | Barracuda ESG logs containing exploitation infrastructure | high |
 | 2026-12-20 | [TH-2026-0035](../hunts/2026/2026-12-20-iis-worker-vbc-compiler) | IIS worker spawning Visual Basic compiler | high |
 

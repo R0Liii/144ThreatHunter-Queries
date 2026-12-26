@@ -1,6 +1,33 @@
 {
   "hunts": [
     {
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "date": "2026-12-26",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 5,
+        "sigma": 4
+      },
+      "id": "TH-2026-0045",
+      "kql": "// TH-2026-0045 IIS worker spawning MSBuild\n// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.\n// MITRE ATT&CK: T1190, T1127\nlet Lookback = 7d;\nDeviceProcessEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"ProcessCreated\"\n| where FileName =~ \"MSBuild.exe\"\n| where InitiatingProcessFileName =~ \"w3wp.exe\"\n| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,\n    FileName, FolderPath, SHA1, ProcessCommandLine, ProcessId,\n    InitiatingProcessFileName, InitiatingProcessFolderPath,\n    InitiatingProcessCommandLine, InitiatingProcessId,\n    InitiatingProcessAccountDomain, InitiatingProcessAccountName,\n    InitiatingProcessIntegrityLevel\n| order by Timestamp desc\n| take 100\n",
+      "platforms": [
+        "defender-xdr",
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Unit 42 observed NemesIIS exploitation use an IIS worker process to start MSBuild while loading ransomware in memory. This hunt identifies MSBuild launched directly by w3wp.exe in Defender endpoint process telemetry. A match is an investigation lead: validate the IIS or Exchange role, application pool, command line, build inputs, nearby processes, and web activity before attributing it to exploitation.",
+      "techniques": [
+        "T1190",
+        "T1127"
+      ],
+      "title": "IIS worker spawning MSBuild",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-26-iis-worker-msbuild",
+      "validated": "syntax"
+    },
+    {
       "cves": [],
       "date": "2026-12-25",
       "examples": {
