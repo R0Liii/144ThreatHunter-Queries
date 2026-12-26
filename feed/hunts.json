@@ -1,6 +1,34 @@
 {
   "hunts": [
     {
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "date": "2026-12-26",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 5,
+        "sigma": 4
+      },
+      "id": "TH-2026-0047",
+      "kql": "// TH-2026-0047 IIS worker spawning reconnaissance shells\n// MITRE ATT&CK: T1059.003, T1087, T1016\nlet Lookback = 7d;\nDeviceProcessEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"ProcessCreated\"\n| where InitiatingProcessFileName =~ \"w3wp.exe\"\n| where FileName in~ (\"cmd.exe\", \"powershell.exe\", \"pwsh.exe\")\n| where ProcessCommandLine has_any (\"whoami\", \"quser\", \"ipconfig\", \"net view\", \"net share\", \"net user\", \"net group\", \"systeminfo\", \"nslookup\", \"ping\", \"appcmd.exe\")\n| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,\n    FileName, FolderPath, SHA1, ProcessCommandLine, ProcessId,\n    InitiatingProcessFileName, InitiatingProcessFolderPath,\n    InitiatingProcessCommandLine, InitiatingProcessId,\n    InitiatingProcessAccountDomain, InitiatingProcessAccountName,\n    InitiatingProcessIntegrityLevel\n| order by Timestamp desc\n| take 100\n",
+      "platforms": [
+        "defender-xdr",
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Rapid7 observed active NemesIIS incidents in which IIS worker processes launched command shells for immediate host, identity, network, and share reconnaissance. This hunt identifies w3wp.exe directly spawning cmd.exe, powershell.exe, or pwsh.exe with a focused reconnaissance command marker. A result is an investigation lead: validate the application pool, approved automation, full command line, and related web telemetry before attribution.",
+      "techniques": [
+        "T1059.003",
+        "T1087",
+        "T1016"
+      ],
+      "title": "IIS worker spawning reconnaissance shells",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-26-iis-worker-reconnaissance-shells",
+      "validated": "syntax"
+    },
+    {
       "cves": [],
       "date": "2026-12-26",
       "examples": {
