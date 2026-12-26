@@ -1,0 +1,17 @@
+// TH-2026-0047 IIS worker spawning reconnaissance shells
+// MITRE ATT&CK: T1059.003, T1087, T1016
+let Lookback = 7d;
+DeviceProcessEvents
+| where Timestamp >= ago(Lookback)
+| where ActionType == "ProcessCreated"
+| where InitiatingProcessFileName =~ "w3wp.exe"
+| where FileName in~ ("cmd.exe", "powershell.exe", "pwsh.exe")
+| where ProcessCommandLine has_any ("whoami", "quser", "ipconfig", "net view", "net share", "net user", "net group", "systeminfo", "nslookup", "ping", "appcmd.exe")
+| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,
+    FileName, FolderPath, SHA1, ProcessCommandLine, ProcessId,
+    InitiatingProcessFileName, InitiatingProcessFolderPath,
+    InitiatingProcessCommandLine, InitiatingProcessId,
+    InitiatingProcessAccountDomain, InitiatingProcessAccountName,
+    InitiatingProcessIntegrityLevel
+| order by Timestamp desc
+| take 100
