@@ -1,0 +1,81 @@
+{
+  "id": "TH-2026-0047",
+  "question": "Did an IIS worker directly launch a command shell for focused reconnaissance?",
+  "interpretation": "Validate the IIS application pool, full command line, server role, surrounding web requests, and approved maintenance history. A result is an investigation lead; sanctioned web-application diagnostics can create matches.",
+  "window_days": 7,
+  "cases": [
+    {
+      "case": "IIS worker command-shell identity discovery",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "InitiatingProcessFolderPath": "C:\\Windows\\System32\\inetsrv",
+          "FileName": "cmd.exe",
+          "FolderPath": "C:\\Windows\\System32",
+          "ProcessCommandLine": "cmd.exe /c whoami",
+          "ReportId": 4701
+        }
+      ],
+      "expect": [{"ReportId": 4701}]
+    },
+    {
+      "case": "IIS worker command shell without reconnaissance marker",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "cmd.exe",
+          "FolderPath": "C:\\Windows\\System32",
+          "ProcessCommandLine": "cmd.exe /c echo approved-maintenance",
+          "ReportId": 4702
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Non-IIS PowerShell reconnaissance",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "services.exe",
+          "FileName": "powershell.exe",
+          "FolderPath": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0",
+          "ProcessCommandLine": "powershell.exe -NoProfile ipconfig",
+          "ReportId": 4703
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Mixed case IIS network discovery",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "W3WP.EXE",
+          "FileName": "CMD.EXE",
+          "FolderPath": "C:\\Windows\\System32",
+          "ProcessCommandLine": "CMD.EXE /C IPCONFIG /ALL",
+          "ReportId": 4704
+        }
+      ],
+      "expect": [{"ReportId": 4704}]
+    },
+    {
+      "case": "Stale IIS shell reconnaissance",
+      "events": [
+        {
+          "ActionType": "ProcessCreated",
+          "InitiatingProcessFileName": "w3wp.exe",
+          "FileName": "cmd.exe",
+          "FolderPath": "C:\\Windows\\System32",
+          "ProcessCommandLine": "cmd.exe /c whoami",
+          "ReportId": 4705,
+          "age_seconds": 604801
+        }
+      ],
+      "expect": [],
+      "sigma": "skip"
+    }
+  ]
+}
