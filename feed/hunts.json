@@ -1,6 +1,30 @@
 {
   "hunts": [
     {
+      "cves": [],
+      "date": "2026-12-26",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 5,
+        "sigma": 4
+      },
+      "id": "TH-2026-0046",
+      "kql": "// TH-2026-0046 PaperCut plugin library file changes\n// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.\n// MITRE ATT&CK: T1505\nlet Lookback = 7d;\nDeviceFileEvents\n| where Timestamp >= ago(Lookback)\n| where ActionType == \"FileCreated\" or ActionType == \"FileModified\"\n| where FolderPath contains \"server\" and FolderPath contains \"lib-ext\"\n| project Timestamp, DeviceId, DeviceName, ReportId, ActionType, FileName, FolderPath, SHA1, SHA256,\n    InitiatingProcessFileName, InitiatingProcessFolderPath, InitiatingProcessCommandLine,\n    InitiatingProcessId, InitiatingProcessAccountDomain, InitiatingProcessAccountName\n| order by Timestamp desc\n| take 100\n",
+      "platforms": [
+        "defender-xdr",
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "PaperCut advised customers facing targeted exploitation to review plugin files they did not install in the application server's server/lib-ext directory. This hunt identifies file creations or modifications in that directory using Defender endpoint file telemetry. A match is an investigation lead: confirm the PaperCut server role, the installed plugin inventory, the responsible account and process, related service changes, and the approved change record before attributing it to compromise.",
+      "techniques": [
+        "T1505"
+      ],
+      "title": "PaperCut plugin library file changes",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-26-papercut-plugin-library-changes",
+      "validated": "syntax"
+    },
+    {
       "cves": [
         "CVE-2026-142748"
       ],

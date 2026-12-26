@@ -28,6 +28,7 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 <!-- latest-hunts:start -->
 | Date | ID | Hunt | ATT&CK | Severity |
 | --- | --- | --- | --- | --- |
+| 2026-12-26 | [TH-2026-0046](hunts/2026/2026-12-26-papercut-plugin-library-changes) | PaperCut plugin library file changes | T1505 | high |
 | 2026-12-26 | [TH-2026-0045](hunts/2026/2026-12-26-iis-worker-msbuild) | IIS worker spawning MSBuild | T1190, T1127 | high |
 | 2026-12-25 | [TH-2026-0044](hunts/2026/2026-12-25-storm-3429-service-principal-iocs) | Storm-3429 service-principal sign-ins from published IPs | T1078.004 | high |
 | 2026-12-23 | [TH-2026-0043](hunts/2026/2026-12-23-ivanti-service-principal-failures) | Ivanti-linked service principal failures across applications | T1078.004 | high |
@@ -37,7 +38,6 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 | 2026-12-20 | [TH-2026-0038](hunts/2026/2026-12-20-iis-worker-internal-management-ports) | IIS worker connections to internal management ports | T1021.002, T1021.006 | high |
 | 2026-12-20 | [TH-2026-0037](hunts/2026/2026-12-20-terminalfix-headless-conhost-powershell) | Headless console launching PowerShell download commands | T1059.001, T1105 | high |
 | 2026-12-20 | [TH-2026-0036](hunts/2026/2026-12-20-barracuda-esg-exploitation-infrastructure) | Barracuda ESG logs containing exploitation infrastructure | T1190 | high |
-| 2026-12-20 | [TH-2026-0035](hunts/2026/2026-12-20-iis-worker-vbc-compiler) | IIS worker spawning Visual Basic compiler | T1190, T1059.005 | high |
 <!-- latest-hunts:end -->
 
 ## Use a hunt
