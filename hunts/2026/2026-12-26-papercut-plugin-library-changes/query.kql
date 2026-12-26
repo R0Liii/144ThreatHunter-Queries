@@ -4,8 +4,8 @@
 let Lookback = 7d;
 DeviceFileEvents
 | where Timestamp >= ago(Lookback)
-| where ActionType in~ ("FileCreated", "FileModified")
-| where FolderPath contains @"\server\lib-ext"
+| where ActionType == "FileCreated" or ActionType == "FileModified"
+| where FolderPath endswith @"\server\lib-ext" or FolderPath contains @"\server\lib-ext\"
 | project Timestamp, DeviceId, DeviceName, ReportId, ActionType, FileName, FolderPath, SHA1, SHA256,
     InitiatingProcessFileName, InitiatingProcessFolderPath, InitiatingProcessCommandLine,
     InitiatingProcessId, InitiatingProcessAccountDomain, InitiatingProcessAccountName
