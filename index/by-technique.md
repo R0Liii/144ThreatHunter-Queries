@@ -1,5 +1,11 @@
 # 144 Cybersecurity · Hunts by MITRE ATT&CK technique
 
+## [T1016](https://attack.mitre.org/techniques/T1016/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-26 | [TH-2026-0047](../hunts/2026/2026-12-26-iis-worker-reconnaissance-shells) | IIS worker spawning reconnaissance shells | high |
+
 ## [T1021.002](https://attack.mitre.org/techniques/T1021/002/)
 
 | Date | ID | Hunt | Severity |
@@ -40,6 +46,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-26 | [TH-2026-0047](../hunts/2026/2026-12-26-iis-worker-reconnaissance-shells) | IIS worker spawning reconnaissance shells | high |
 | 2026-11-26 | [TH-2026-0001](../hunts/2026/2026-11-26-web-server-spawning-shells) | Web server worker processes spawning shells and recon tools | high |
 
 ## [T1059.005](https://attack.mitre.org/techniques/T1059/005/)
@@ -67,6 +74,12 @@
 | 2026-12-23 | [TH-2026-0043](../hunts/2026/2026-12-23-ivanti-service-principal-failures) | Ivanti-linked service principal failures across applications | high |
 | 2026-12-18 | [TH-2026-0028](../hunts/2026/2026-12-18-com-entra-signin-infrastructure) | Entra user sign-ins from Com campaign infrastructure | high |
 | 2026-11-28 | [TH-2026-0004](../hunts/2026/2026-11-28-entra-service-principal-sign-ins-from-new-ips) | Entra service principal sign-ins from new IPs | medium |
+
+## [T1087](https://attack.mitre.org/techniques/T1087/)
+
+| Date | ID | Hunt | Severity |
+| --- | --- | --- | --- |
+| 2026-12-26 | [TH-2026-0047](../hunts/2026/2026-12-26-iis-worker-reconnaissance-shells) | IIS worker spawning reconnaissance shells | high |
 
 ## [T1090](https://attack.mitre.org/techniques/T1090/)
 
