@@ -1,6 +1,30 @@
 {
   "hunts": [
     {
+      "cves": [],
+      "date": "2026-12-27",
+      "examples": {
+        "exchangeAdapter": false,
+        "kql": 5,
+        "sigma": 0
+      },
+      "id": "TH-2026-0048",
+      "kql": "// TH-2026-0048 Open VSX extension payload-server connections\n// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.\n// MITRE ATT&CK: T1105\nlet Lookback = 14d;\nDeviceNetworkEvents\n| where Timestamp >= ago(Lookback)\n| where RemoteIP in (\n    \"91.108.240.156\", \"107.189.16.215\", \"107.189.27.46\",\n    \"107.189.27.233\", \"178.16.54.222\", \"193.57.9.17\",\n    \"193.57.9.155\", \"216.126.231.122\", \"158.173.51.187\")\n    or RemoteUrl =~ \"vault88x.secure-efficient2.su\"\n| project Timestamp, DeviceId, DeviceName, ReportId, RemoteIP, RemoteUrl, RemotePort,\n    InitiatingProcessFileName, InitiatingProcessCommandLine\n| order by Timestamp desc\n| take 100\n",
+      "platforms": [
+        "defender-xdr",
+        "sentinel"
+      ],
+      "severity": "high",
+      "status": "experimental",
+      "summary": "Unit 42 reported 16 malicious Open VSX extensions that retrieved a next-stage payload from attacker-controlled infrastructure. This hunt identifies endpoint network connections to the published payload-server domain or IP addresses in Defender endpoint telemetry. A result is an investigation lead: validate the initiating process and command line, developer-tool and extension inventory, destination, downloaded content, and related persistence before attributing it to this campaign.",
+      "techniques": [
+        "T1105"
+      ],
+      "title": "Open VSX extension payload-server connections",
+      "url": "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/hunts/2026/2026-12-27-open-vsx-payload-server-connections",
+      "validated": "syntax"
+    },
+    {
       "cves": [
         "CVE-2026-142748"
       ],

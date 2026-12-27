@@ -28,6 +28,7 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 <!-- latest-hunts:start -->
 | Date | ID | Hunt | ATT&CK | Severity |
 | --- | --- | --- | --- | --- |
+| 2026-12-27 | [TH-2026-0048](hunts/2026/2026-12-27-open-vsx-payload-server-connections) | Open VSX extension payload-server connections | T1105 | high |
 | 2026-12-26 | [TH-2026-0047](hunts/2026/2026-12-26-iis-worker-reconnaissance-shells) | IIS worker spawning reconnaissance shells | T1059.003, T1087, T1016 | high |
 | 2026-12-26 | [TH-2026-0046](hunts/2026/2026-12-26-papercut-plugin-library-changes) | PaperCut plugin library file changes | T1505 | high |
 | 2026-12-26 | [TH-2026-0045](hunts/2026/2026-12-26-iis-worker-msbuild) | IIS worker spawning MSBuild | T1190, T1127 | high |
@@ -37,7 +38,6 @@ Browse the full catalog by [platform](index/by-platform.md) or [MITRE ATT&CK tec
 | 2026-12-22 | [TH-2026-0041](hunts/2026/2026-12-22-pythonw-clientpy-reverse-tunnel) | Pythonw launching client.py reverse tunnel | T1090 | high |
 | 2026-12-22 | [TH-2026-0040](hunts/2026/2026-12-22-wpnagentmanager-reverse-tunnel-connection) | WpnAgentManager reverse tunnel connection | T1090 | high |
 | 2026-12-20 | [TH-2026-0038](hunts/2026/2026-12-20-iis-worker-internal-management-ports) | IIS worker connections to internal management ports | T1021.002, T1021.006 | high |
-| 2026-12-20 | [TH-2026-0037](hunts/2026/2026-12-20-terminalfix-headless-conhost-powershell) | Headless console launching PowerShell download commands | T1059.001, T1105 | high |
 <!-- latest-hunts:end -->
 
 ## Use a hunt
