@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "why-threat-map-queries-return-no-results",
+    "date": "2026-12-27",
+    "topic": "Threat Map",
+    "focus": "Microsoft Defender",
+    "title": "Why a Threat Map query can return zero results",
+    "summary": "A blank result can mean a search had nothing to look for. Here’s how to tell an incomplete lead from a search that actually ran against your data.",
+    "sections": [
+      [
+        "Start with the evidence",
+        "A public report names a supplier. The article describes a disruption, but it gives no technical evidence of where the activity came from. You open the corresponding network hunt and find a list with no domains in it. What should go into the case record?",
+        "Write down that the report supplied no verified network indicator. Leave the search narrow. Adding the supplier’s own domain would bring back your staff’s routine visits and turn a gap in the reporting into a queue of false leads."
+      ],
+      [
+        "What 144 found in 2,539 reports",
+        "In a December 2026 review of a saved 144 Threat Map snapshot, 517 reports and 12 outages produced deliberately empty KQL starters. Those 529 entries explain why some searches returned nothing in the replay. The number describes one saved snapshot and says nothing about the likelihood of compromise at any organization.",
+        "A different group of 1,925 records asked whether the software inventory listed a particular vulnerability. A device returned by that search deserves a version and patch check. The inventory cannot tell you whether anyone exploited it."
+      ],
+      [
+        "Three checks before you close the tab",
+        "Read the query inputs. If a required indicator list is empty, return to the original advisory. Check that the relevant data source has recent, expected events for the devices and period in scope. Then record exactly what the search covered, including gaps.",
+        "A useful handoff might read “The report names a vendor. No network indicators were published. We checked affected versions against Tuesday’s inventory and asked the service owner to confirm the remaining devices.” A second analyst can see the next action without guessing what a quiet screen meant."
+      ]
+    ],
+    "takeaway": "Record missing evidence separately from a completed search with no matches.",
+    "refs": [
+      [
+        "144 Research · Threat Map coverage and replay results",
+        "https://github.com/R0Liii/144ThreatHunter-Queries/blob/main/research/2026-12-17-map-coverage.md"
+      ],
+      [
+        "Microsoft Learn · Software vulnerability inventory",
+        "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicetvmsoftwarevulnerabilities-table"
+      ]
+    ]
+  },
+  {
+    "slug": "check-cve-exposure-in-microsoft-defender",
+    "date": "2026-12-27",
+    "topic": "Vulnerability management",
+    "focus": "CVE-2021-44228",
+    "title": "How to check CVE exposure in Microsoft Defender",
+    "summary": "Use a familiar Log4j example to trace a CVE from a public advisory to an inventory check and a clear decision for the system owner.",
+    "sections": [
+      [
+        "Pick one question for the inventory",
+        "Open CVE-2021-44228 on the 144 Cyber Threat Map. Use the record as a worked example, even if your organization finished its Log4j review years ago. The first question is which managed devices have an installed software record associated with that CVE.",
+        "In an authorized Microsoft Defender workspace, the DeviceTvmSoftwareVulnerabilities table relates a CVE identifier to a device and software inventory record. Filter on the exact CVE identifier. Keep the device ID, product, vendor and installed version together so the owner can reproduce the finding."
+      ],
+      [
+        "Resolve conflicting evidence",
+        "Imagine a server appeared in yesterday’s inventory. The owner says a fix went in overnight. Both statements can be accurate. Compare the time of the inventory observation with the change record, then ask for a fresh version check on the affected system.",
+        "Also check the denominator. An empty result across the enrolled endpoints leaves an unanswered question about systems the inventory does not cover. Include that limitation when communicating a device count."
+      ],
+      [
+        "Leave a decision the next shift can use",
+        "Record a short disposition for each candidate. For example, “The inventory predates the update. Platform team will confirm the installed version after the next sync.” Put systems with missing coverage on a separate list.",
+        "If there is independent evidence of suspicious activity, follow the incident process for that evidence. Keep the exposure review open until the affected version and remediation state have been reconciled."
+      ]
+    ],
+    "takeaway": "Compare the inventory timestamp with the patch time before asking a team to repeat remediation.",
+    "refs": [
+      [
+        "Microsoft Learn · DeviceTvmSoftwareVulnerabilities",
+        "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicetvmsoftwarevulnerabilities-table"
+      ],
+      [
+        "NIST · CVE-2021-44228",
+        "https://nvd.nist.gov/vuln/detail/CVE-2021-44228"
+      ]
+    ]
+  },
+  {
+    "slug": "test-kql-and-sigma-with-near-misses",
+    "date": "2026-12-27",
+    "topic": "Detection engineering",
+    "focus": "Microsoft Defender",
+    "title": "How to test KQL and Sigma rules with near misses",
+    "summary": "Two folders can share a prefix and serve very different purposes. A small test set caught eight unexpected outcomes in 144’s defensive research.",
+    "sections": [
+      [
+        "Decide what the rule should detect",
+        "Imagine a rule meant to identify a script written into a particular Startup folder. A synthetic example puts a file of the same name in Startup-Archive. Should the analyst see an alert? For a rule scoped to the exact folder, the answer is no.",
+        "Write that expectation down before running the query. It gives both reviewers a shared standard, even if one works in Microsoft Defender and the other reviews Sigma rules."
+      ],
+      [
+        "Change one field at a time",
+        "Keep the process and time fixed. First, test one valid example. Next, change just the parent folder. Restore it, then change the file extension. Include an ordinary filename that resembles the expected one. Use invented data throughout.",
+        "Record each outcome alongside the expected result. If the first test fails, check the input fields. If the second fails, compare how each rule treats the directory boundary. An unexpected match is useful because it points to the part of the rule that needs review."
+      ],
+      [
+        "Report the limits of the test",
+        "144 replayed 90 KQL examples and 64 Sigma assertions. The initial run missed one KQL expectation and seven Sigma expectations. All 154 checks agreed with their expected outcomes after correction.",
+        "That result measures the examples in the published set. A production rollout still needs confirmation that the required fields arrive, that local naming conventions behave as expected and that someone owns review of the results. Keep each regression case when the rule changes again."
+      ]
+    ],
+    "takeaway": "Pair every known match with a similar example that should stay quiet.",
+    "refs": [
+      [
+        "144 Research · KQL and Sigma test results",
+        "https://github.com/R0Liii/144ThreatHunter-Queries/blob/main/research/2026-12-17-hunt-validation.md"
+      ],
+      [
+        "144 Cybersecurity · Test method",
+        "https://github.com/R0Liii/144ThreatHunter-Queries/tree/main/tests/kql"
+      ]
+    ]
+  }
+]
