@@ -1,0 +1,43 @@
+{
+  "id": "TH-2026-0048",
+  "title": "Open VSX extension payload-server connections",
+  "date": "2026-12-27",
+  "author": "144 Cybersecurity",
+  "status": "experimental",
+  "severity": "high",
+  "platforms": [
+    "defender-xdr",
+    "sentinel"
+  ],
+  "tables": [
+    "DeviceNetworkEvents"
+  ],
+  "attack": {
+    "tactics": [
+      "TA0011"
+    ],
+    "techniques": [
+      "T1105"
+    ]
+  },
+  "threat": {
+    "name": "Malicious Open VSX Solidity extensions"
+  },
+  "summary": "Unit 42 reported 16 malicious Open VSX extensions that retrieved a next-stage payload from attacker-controlled infrastructure. This hunt identifies endpoint network connections to the published payload-server domain or IP addresses in Defender endpoint telemetry. A result is an investigation lead: validate the initiating process and command line, developer-tool and extension inventory, destination, downloaded content, and related persistence before attributing it to this campaign.",
+  "sources": [
+    "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+    "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicenetworkevents-table",
+    "https://attack.mitre.org/techniques/T1105/"
+  ],
+  "false_positives": [
+    "A legitimate system connecting to a reassigned or repurposed published IP address.",
+    "Endpoint or proxy telemetry where an unrelated process is attributed to the destination; validate the full process context and destination ownership."
+  ],
+  "tuning": "Requires Microsoft Defender for Endpoint DeviceNetworkEvents telemetry with Timestamp, RemoteIP, RemoteUrl, and initiating-process fields. Use the Sentinel variant only where that table is ingested. Keep the destination predicates specific to the published indicators; investigate confirmed reassignment before retaining or suppressing an IP-based match.",
+  "triage": [
+    "Confirm the device, event time, remote IP or URL, port, initiating process name, and complete command line; determine whether the process and destination are expected.",
+    "Review installed Open VSX-compatible editor extensions and developer tooling on the device, then inspect nearby process, file, persistence, and network telemetry for related activity.",
+    "For unexplained activity, preserve relevant telemetry and investigate the endpoint, account, and outbound destination under incident-response procedures; contain the device as appropriate."
+  ],
+  "validated": "syntax"
+}

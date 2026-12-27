@@ -98,6 +98,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-27 | [TH-2026-0048](../hunts/2026/2026-12-27-open-vsx-payload-server-connections) | Open VSX extension payload-server connections | high |
 | 2026-12-20 | [TH-2026-0037](../hunts/2026/2026-12-20-terminalfix-headless-conhost-powershell) | Headless console launching PowerShell download commands | high |
 | 2026-12-19 | [TH-2026-0033](../hunts/2026/2026-12-19-deutz-updater-breached-update-host) | Deutz updater connections to breached SerDia update host | high |
 | 2026-12-18 | [TH-2026-0026](../hunts/2026/2026-12-18-iis-worker-certutil-download) | IIS worker launching Certutil for web download | high |

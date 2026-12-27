@@ -1,0 +1,15 @@
+// TH-2026-0048 Open VSX extension payload-server connections
+// Platform: Microsoft Defender XDR advanced hunting and Microsoft Sentinel in the Defender portal.
+// MITRE ATT&CK: T1105
+let Lookback = 14d;
+DeviceNetworkEvents
+| where Timestamp >= ago(Lookback)
+| where RemoteIP in (
+    "91.108.240.156", "107.189.16.215", "107.189.27.46",
+    "107.189.27.233", "178.16.54.222", "193.57.9.17",
+    "193.57.9.155", "216.126.231.122", "158.173.51.187")
+    or RemoteUrl =~ "vault88x.secure-efficient2.su"
+| project Timestamp, DeviceId, DeviceName, ReportId, RemoteIP, RemoteUrl, RemotePort,
+    InitiatingProcessFileName, InitiatingProcessCommandLine
+| order by Timestamp desc
+| take 100

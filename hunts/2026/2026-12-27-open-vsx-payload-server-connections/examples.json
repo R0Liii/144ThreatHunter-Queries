@@ -1,0 +1,91 @@
+{
+  "id": "TH-2026-0048",
+  "question": "Did an endpoint connect to a payload-server destination published for the malicious Open VSX extension campaign?",
+  "interpretation": "A match is an investigation lead, not proof that a malicious extension was installed. Validate the destination, initiating process and command line, developer-tool and extension inventory, downloaded content, and related persistence. The synthetic cases contain invented telemetry only.",
+  "window_days": 14,
+  "cases": [
+    {
+      "case": "Matching published IP connection",
+      "events": [
+        {
+          "RemoteIP": "91.108.240.156",
+          "RemoteUrl": "fixture-payload.invalid",
+          "RemotePort": 3000,
+          "InitiatingProcessFileName": "node.exe",
+          "InitiatingProcessCommandLine": "node.exe fixture-extension",
+          "ReportId": 4801
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 4801
+        }
+      ]
+    },
+    {
+      "case": "Matching published payload domain",
+      "events": [
+        {
+          "RemoteIP": "198.51.100.60",
+          "RemoteUrl": "vault88x.secure-efficient2.su",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "node.exe",
+          "InitiatingProcessCommandLine": "node.exe fixture-extension",
+          "ReportId": 4802
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 4802
+        }
+      ]
+    },
+    {
+      "case": "Different destination",
+      "events": [
+        {
+          "RemoteIP": "198.51.100.61",
+          "RemoteUrl": "approved.example.test",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "node.exe",
+          "InitiatingProcessCommandLine": "node.exe fixture-extension",
+          "ReportId": 4803
+        }
+      ],
+      "expect": []
+    },
+    {
+      "case": "Case boundary published domain",
+      "events": [
+        {
+          "RemoteIP": "198.51.100.62",
+          "RemoteUrl": "VAULT88X.SECURE-EFFICIENT2.SU",
+          "RemotePort": 443,
+          "InitiatingProcessFileName": "node.exe",
+          "InitiatingProcessCommandLine": "node.exe fixture-extension",
+          "ReportId": 4804
+        }
+      ],
+      "expect": [
+        {
+          "ReportId": 4804
+        }
+      ]
+    },
+    {
+      "case": "Stale matching IP connection",
+      "events": [
+        {
+          "RemoteIP": "91.108.240.156",
+          "RemoteUrl": "fixture-payload.invalid",
+          "RemotePort": 3000,
+          "InitiatingProcessFileName": "node.exe",
+          "InitiatingProcessCommandLine": "node.exe fixture-extension",
+          "ReportId": 4805,
+          "age_seconds": 1209660
+        }
+      ],
+      "expect": []
+    }
+  ]
+}

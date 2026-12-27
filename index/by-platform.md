@@ -4,6 +4,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-27 | [TH-2026-0048](../hunts/2026/2026-12-27-open-vsx-payload-server-connections) | Open VSX extension payload-server connections | high |
 | 2026-12-26 | [TH-2026-0045](../hunts/2026/2026-12-26-iis-worker-msbuild) | IIS worker spawning MSBuild | high |
 | 2026-12-26 | [TH-2026-0047](../hunts/2026/2026-12-26-iis-worker-reconnaissance-shells) | IIS worker spawning reconnaissance shells | high |
 | 2026-12-26 | [TH-2026-0046](../hunts/2026/2026-12-26-papercut-plugin-library-changes) | PaperCut plugin library file changes | high |
@@ -38,6 +39,7 @@
 
 | Date | ID | Hunt | Severity |
 | --- | --- | --- | --- |
+| 2026-12-27 | [TH-2026-0048](../hunts/2026/2026-12-27-open-vsx-payload-server-connections) | Open VSX extension payload-server connections | high |
 | 2026-12-26 | [TH-2026-0045](../hunts/2026/2026-12-26-iis-worker-msbuild) | IIS worker spawning MSBuild | high |
 | 2026-12-26 | [TH-2026-0047](../hunts/2026/2026-12-26-iis-worker-reconnaissance-shells) | IIS worker spawning reconnaissance shells | high |
 | 2026-12-26 | [TH-2026-0046](../hunts/2026/2026-12-26-papercut-plugin-library-changes) | PaperCut plugin library file changes | high |
