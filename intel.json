@@ -272,22 +272,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
       "weight": 2.0
     },
-    "kev:CVE-2026-120705": {
-      "cves": [
-        "CVE-2026-120705"
-      ],
-      "kev": true,
-      "key": "kev:CVE-2026-120705",
-      "publishable": true,
-      "published": "2026-11-27T00:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-28T00:05:34.795316+00:00",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
-      "title": "CVE-2026-120705 OSGeo GeoServer: OSGeo GeoServer XML Injection Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
-      "weight": 2.0
-    },
     "kev:CVE-2026-123903": {
       "cves": [
         "CVE-2026-123903"
@@ -336,22 +320,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
       "weight": 2.0
     },
-    "kev:CVE-2026-129243": {
-      "cves": [
-        "CVE-2026-129243"
-      ],
-      "kev": true,
-      "key": "kev:CVE-2026-129243",
-      "publishable": true,
-      "published": "2026-11-27T00:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-28T00:05:34.795327+00:00",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
-      "title": "CVE-2026-129243 OSGeo GeoServer: OSGeo GeoServer Incorrect Authorization Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-      "weight": 2.0
-    },
     "kev:CVE-2026-131524": {
       "cves": [
         "CVE-2026-131524"
@@ -398,22 +366,6 @@
       "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
       "title": "CVE-2026-133146 Ping Identity PingAM: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-      "weight": 2.0
-    },
-    "kev:CVE-2026-136716": {
-      "cves": [
-        "CVE-2026-136716"
-      ],
-      "kev": true,
-      "key": "kev:CVE-2026-136716",
-      "publishable": true,
-      "published": "2026-11-27T00:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-28T00:05:34.795329+00:00",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
-      "title": "CVE-2026-136716 Drupal Core: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
       "weight": 2.0
     },
     "kev:CVE-2026-136858": {
@@ -1650,20 +1602,6 @@
       "url": "https://therecord.media/flock-safety-cameras-layoffs",
       "weight": 1.0
     },
-    "url:https://therecord.media/france-afp-hit-by-cyberattack": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/france-afp-hit-by-cyberattack",
-      "publishable": true,
-      "published": "2026-11-27T00:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-27T13:57:47.477468+00:00",
-      "source": "The Record",
-      "summary": "French international news agency Agence France-Presse was hit by a cyberattack Thursday, forcing it to take offline one of its main platforms for distributing news content to media organizations worldwide.",
-      "title": "Cyberattack disrupts global news distribution platform at France\u2019s AFP",
-      "url": "https://therecord.media/france-afp-hit-by-cyberattack",
-      "weight": 1.0
-    },
     "url:https://therecord.media/france-cyberattack-bred-breach": {
       "cves": [],
       "kev": false,
@@ -2544,20 +2482,6 @@
       "summary": "Britain\u2019s National Cyber Security Centre said that a new threat to encryption affects algorithms \u201ccurrently in use\u201d and is independent from the theoretical attack on next-generation cryptography Anthropic warned about this week.",
       "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
       "url": "https://therecord.media/uk-cryptography-cyber-encryption",
-      "weight": 1.0
-    },
-    "url:https://therecord.media/uk-department-work-pensions-cyber-incident": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/uk-department-work-pensions-cyber-incident",
-      "publishable": true,
-      "published": "2026-11-27T00:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-11-27T13:57:47.477469+00:00",
-      "source": "The Record",
-      "summary": "The Department for Work and Pensions said Friday that it had experienced a cyber incident, with several services taken down as a precaution.",
-      "title": "British government takes services offline following \u2018cyber incident\u2019",
-      "url": "https://therecord.media/uk-department-work-pensions-cyber-incident",
       "weight": 1.0
     },
     "url:https://therecord.media/uk-labor-party-data-breach": {
@@ -8257,5 +8181,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-26T23:43:44.784982+00:00"
+  "updated": "2026-12-27T05:54:31.810794+00:00"
 }
