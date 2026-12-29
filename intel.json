@@ -3066,6 +3066,20 @@
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "publishable": true,
+      "published": "2026-12-29T10:56:50+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-29T12:41:55.116209+00:00",
+      "source": "BleepingComputer",
+      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/": {
       "cves": [],
       "kev": false,
@@ -3822,6 +3836,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "publishable": true,
+      "published": "2026-12-29T09:16:32+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-29T12:41:55.116210+00:00",
+      "source": "BleepingComputer",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/": {
       "cves": [],
       "kev": false,
@@ -3934,6 +3962,20 @@
       "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
       "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "publishable": true,
+      "published": "2026-12-29T08:14:58+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-29T12:41:55.116212+00:00",
+      "source": "BleepingComputer",
+      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/": {
@@ -5680,6 +5722,20 @@
       "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
       "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
       "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "publishable": true,
+      "published": "2026-12-29T12:28:42+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-29T12:41:55.116205+00:00",
+      "source": "BleepingComputer",
+      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/": {
@@ -7645,6 +7701,34 @@
       "url": "https://www.huntress.com/blog/cmmc-change-control",
       "weight": 1.4
     },
+    "url:https://www.huntress.com/blog/cybercrime-trends-2027": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.huntress.com/blog/cybercrime-trends-2027",
+      "publishable": true,
+      "published": "2026-12-29T05:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-29T12:41:55.037284+00:00",
+      "source": "Huntress Blog",
+      "summary": "New Huntress survey data shows nearly 1 in 5 organizations saw attacks on their AI infrastructure this year. Discover 9 cybercrime trends shaping 2027.",
+      "title": "2027 Cybercrime Report",
+      "url": "https://www.huntress.com/blog/cybercrime-trends-2027",
+      "weight": 1.4
+    },
+    "url:https://www.huntress.com/blog/data-breach-statistics": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.huntress.com/blog/data-breach-statistics",
+      "publishable": true,
+      "published": "2026-12-28T17:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-29T12:41:55.037299+00:00",
+      "source": "Huntress Blog",
+      "summary": "Wondering what attackers target most? Explore key data breach statistics, real cleanup costs, and practical steps you can take to keep your business safe.",
+      "title": "90+ Data Breach Statistics for 2027 (+ What They Mean)",
+      "url": "https://www.huntress.com/blog/data-breach-statistics",
+      "weight": 1.4
+    },
     "url:https://www.huntress.com/blog/declassified-apac-follow-the-money": {
       "cves": [],
       "kev": false,
@@ -7997,6 +8081,20 @@
       "url": "https://www.huntress.com/blog/what-is-threat-hunting",
       "weight": 1.4
     },
+    "url:https://www.huntress.com/blog/why-hackers-don't-need-passwords-anymore": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.huntress.com/blog/why-hackers-don't-need-passwords-anymore",
+      "publishable": true,
+      "published": "2026-12-28T17:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-29T12:41:55.037296+00:00",
+      "source": "Huntress Blog",
+      "summary": "Cookie hijacking lets attackers skip passwords and MFA with a stolen session cookie. Learn how these attacks work, the tools behind them, and how to stop them.",
+      "title": "What Is Cookie Hijacking? Attacks & Prevention",
+      "url": "https://www.huntress.com/blog/why-hackers-don't-need-passwords-anymore",
+      "weight": 1.4
+    },
     "url:https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/": {
       "cves": [],
       "kev": false,
@@ -8269,5 +8367,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-29T03:01:37.895622+00:00"
+  "updated": "2026-12-29T12:41:55.315861+00:00"
 }
