@@ -272,6 +272,38 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
       "weight": 2.0
     },
+    "kev:CVE-2026-107101": {
+      "cves": [
+        "CVE-2026-107101"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-107101",
+      "publishable": true,
+      "published": "2026-12-30T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T17:33:09.325256+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+      "title": "CVE-2026-107101 Trellix Trellix HX Console: Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-107105": {
+      "cves": [
+        "CVE-2026-107105"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-107105",
+      "publishable": true,
+      "published": "2026-12-30T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T17:33:09.325242+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+      "title": "CVE-2026-107105 Trellix Trellix HX Console: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+      "weight": 2.0
+    },
     "kev:CVE-2026-120017": {
       "cves": [
         "CVE-2026-120017"
@@ -366,6 +398,22 @@
       "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
       "title": "CVE-2026-133146 Ping Identity PingAM: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-13403": {
+      "cves": [
+        "CVE-2026-13403"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-13403",
+      "publishable": true,
+      "published": "2026-12-30T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T17:33:09.325254+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+      "title": "CVE-2026-13403 Trellix Trellix HX Console: Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
       "weight": 2.0
     },
     "kev:CVE-2026-136858": {
@@ -704,6 +752,22 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
       "weight": 2.0
     },
+    "kev:CVE-2026-149566": {
+      "cves": [
+        "CVE-2026-149566"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-149566",
+      "publishable": true,
+      "published": "2026-12-30T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T17:33:09.325252+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+      "title": "CVE-2026-149566 Broadcom VMware vCenter: Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+      "weight": 2.0
+    },
     "kev:CVE-2026-151754": {
       "cves": [
         "CVE-2026-151754"
@@ -880,6 +944,54 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
       "weight": 2.0
     },
+    "kev:CVE-2026-160616": {
+      "cves": [
+        "CVE-2026-160616"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-160616",
+      "publishable": true,
+      "published": "2026-12-30T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T17:33:09.325259+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+      "title": "CVE-2026-160616 PaperCut PaperCut NG/MF: PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-160618": {
+      "cves": [
+        "CVE-2026-160618"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-160618",
+      "publishable": true,
+      "published": "2026-12-30T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T17:33:09.325260+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+      "title": "CVE-2026-160618 PaperCut NG/MF: PaperCut MF External Control of File Name or Path Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-160619": {
+      "cves": [
+        "CVE-2026-160619"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-160619",
+      "publishable": true,
+      "published": "2026-12-30T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T17:33:09.325262+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+      "title": "CVE-2026-160619 PaperCut MF: PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+      "weight": 2.0
+    },
     "kev:CVE-2026-161211": {
       "cves": [
         "CVE-2026-161211"
@@ -1054,6 +1166,22 @@
       "summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
       "title": "CVE-2026-87887 Acronis Acronis Backup: Acronis Acronis Backup Incorrect Authorization Vulnerability",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+      "weight": 2.0
+    },
+    "kev:CVE-2026-94182": {
+      "cves": [
+        "CVE-2026-94182"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-94182",
+      "publishable": true,
+      "published": "2026-12-30T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T17:33:09.325257+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+      "title": "CVE-2026-94182 PaperCut PaperCut NG/MF: PaperCut NG/MF Weak Authentication Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
       "weight": 2.0
     },
     "url:https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/": {
@@ -1244,6 +1372,20 @@
       "summary": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx \u2014 its flagship smart farming and autonomous system \u2014 since November.",
       "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
       "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+      "publishable": true,
+      "published": "2026-12-30T13:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T17:33:13.286552+00:00",
+      "source": "The Record",
+      "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan\u2019s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
+      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
       "weight": 1.0
     },
     "url:https://therecord.media/akira-ransomware-takedown": {
@@ -1582,20 +1724,6 @@
       "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn\u2019t taken up by Congress \u2014 and it\u2019s unclear whether she will be before Democrats retake the majority in January.",
       "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
       "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
-      "weight": 1.0
-    },
-    "url:https://therecord.media/cyberattack-college-board-ai": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/cyberattack-college-board-ai",
-      "publishable": true,
-      "published": "2026-11-30T16:45:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:38.755209+00:00",
-      "source": "The Record",
-      "summary": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using \u201csophisticated AI tools.\u201d",
-      "title": "College Board says \u2018sophisticated AI tools\u2019 used to breach user accounts",
-      "url": "https://therecord.media/cyberattack-college-board-ai",
       "weight": 1.0
     },
     "url:https://therecord.media/cyberattack-disrupts-access-to-science-journals": {
@@ -1974,20 +2102,6 @@
       "summary": "Japan\u2019s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
       "title": "Japanese opposition party discloses data breach affecting hundreds of members",
       "url": "https://therecord.media/japan-cyberattack-political-party",
-      "weight": 1.0
-    },
-    "url:https://therecord.media/kazakhstan-bilimclass-second-breach": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/kazakhstan-bilimclass-second-breach",
-      "publishable": true,
-      "published": "2026-11-30T15:55:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:38.755210+00:00",
-      "source": "The Record",
-      "summary": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
-      "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
-      "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
       "weight": 1.0
     },
     "url:https://therecord.media/krakow-poland-cyberattack-outages": {
@@ -2438,20 +2552,6 @@
       "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
       "weight": 1.0
     },
-    "url:https://therecord.media/russia-post-cyberattack-sentencing": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/russia-post-cyberattack-sentencing",
-      "publishable": true,
-      "published": "2026-11-30T15:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:38.755211+00:00",
-      "source": "The Record",
-      "summary": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia\u2019s state-owned postal service.",
-      "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
-      "url": "https://therecord.media/russia-post-cyberattack-sentencing",
-      "weight": 1.0
-    },
     "url:https://therecord.media/russian-hacker-artem-revenskii-sentenced": {
       "cves": [],
       "kev": false,
@@ -2506,6 +2606,20 @@
       "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
       "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
       "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/slovakia-cyberattack-government-office": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/slovakia-cyberattack-government-office",
+      "publishable": true,
+      "published": "2026-12-30T13:15:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T17:33:13.286545+00:00",
+      "source": "The Record",
+      "summary": "Slovakia\u2019s Government Office \u2014 a body supporting the prime minister and cabinet \u2014 has taken some services offline as a precaution following a cyberattack.",
+      "title": "Slovakia confirms cyberattack on government systems",
+      "url": "https://therecord.media/slovakia-cyberattack-government-office",
       "weight": 1.0
     },
     "url:https://therecord.media/social-security-cuts-links-to-state-systems-unemployment": {
@@ -3126,6 +3240,20 @@
       "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "publishable": true,
+      "published": "2026-12-30T12:51:52+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T17:33:13.104925+00:00",
+      "source": "BleepingComputer",
+      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/": {
       "cves": [],
       "kev": false,
@@ -3532,20 +3660,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "publishable": true,
-      "published": "2026-11-30T15:01:11+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:38.665732+00:00",
-      "source": "BleepingComputer",
-      "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
-      "title": "AI agents can cut security corners\u2014and you wouldn\u2019t even notice",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/": {
       "cves": [],
       "kev": false,
@@ -3614,20 +3728,6 @@
       "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
       "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-      "publishable": true,
-      "published": "2026-11-30T12:39:54+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:38.665735+00:00",
-      "source": "BleepingComputer",
-      "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/": {
@@ -3740,6 +3840,20 @@
       "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
       "title": "Hidden Claude Code data collector used on less than 10% of users",
       "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "publishable": true,
+      "published": "2026-12-30T13:58:29+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T17:33:13.104922+00:00",
+      "source": "BleepingComputer",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/": {
@@ -4178,18 +4292,18 @@
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/": {
+    "url:https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/": {
       "cves": [],
       "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "key": "url:https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
       "publishable": true,
-      "published": "2026-11-30T11:24:10+00:00",
+      "published": "2026-12-30T09:16:32+00:00",
       "ransomware": false,
-      "seen_at": "2026-12-01T02:24:38.665737+00:00",
+      "seen_at": "2026-12-30T17:33:13.104926+00:00",
       "source": "BleepingComputer",
-      "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
-      "title": "Com group leader gets 14.5 years for blackmailing young girls",
-      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/": {
@@ -4418,20 +4532,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "publishable": true,
-      "published": "2026-11-30T08:53:56+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:38.665739+00:00",
-      "source": "BleepingComputer",
-      "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/": {
       "cves": [],
       "kev": false,
@@ -4556,6 +4656,20 @@
       "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
       "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "publishable": true,
+      "published": "2026-12-30T15:26:18+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T17:33:13.104920+00:00",
+      "source": "BleepingComputer",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/": {
@@ -4928,22 +5042,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/": {
-      "cves": [
-        "CVE-2026-125812"
-      ],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "publishable": true,
-      "published": "2026-11-30T16:20:14+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:38.665731+00:00",
-      "source": "BleepingComputer",
-      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/": {
       "cves": [],
       "kev": false,
@@ -5180,20 +5278,6 @@
       "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
       "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
       "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-      "publishable": true,
-      "published": "2026-11-30T13:08:08+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:38.665734+00:00",
-      "source": "BleepingComputer",
-      "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/": {
@@ -5562,6 +5646,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "publishable": true,
+      "published": "2026-12-30T08:14:11+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T17:33:13.104927+00:00",
+      "source": "BleepingComputer",
+      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/": {
       "cves": [],
       "kev": false,
@@ -5828,6 +5926,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "publishable": true,
+      "published": "2026-12-30T16:31:42+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T17:33:13.104912+00:00",
+      "source": "BleepingComputer",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/": {
       "cves": [],
       "kev": false,
@@ -5924,20 +6036,6 @@
       "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
       "title": "Rogers warns of data breach impacting internet and TV customers",
       "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-      "publishable": true,
-      "published": "2026-11-30T10:10:14+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:38.665738+00:00",
-      "source": "BleepingComputer",
-      "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/": {
@@ -6318,6 +6416,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "publishable": true,
+      "published": "2026-12-30T13:10:18+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T17:33:13.104924+00:00",
+      "source": "BleepingComputer",
+      "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/": {
       "cves": [],
       "kev": false,
@@ -6515,37 +6627,6 @@
       "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
       "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
       "weight": 1.0
-    },
-    "url:https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog": {
-      "cves": [
-        "CVE-2026-125160",
-        "CVE-2026-61500"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "publishable": true,
-      "published": "2026-11-30T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:36.315054+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS Information Disclosure Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, whi",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-      "publishable": true,
-      "published": "2026-11-30T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:36.315063+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activities. As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations. Actions to Take AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target. Instead, AOFs enable cyber threat actors to operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued. Organizat",
-      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-      "weight": 1.8
     },
     "url:https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog": {
       "cves": [
@@ -8190,6 +8271,20 @@
       "url": "https://www.huntress.com/blog/quickbooks-tech-support-scam",
       "weight": 1.4
     },
+    "url:https://www.huntress.com/blog/sdr-career-growth-launchpad": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.huntress.com/blog/sdr-career-growth-launchpad",
+      "publishable": true,
+      "published": "2026-12-30T13:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T17:33:12.953136+00:00",
+      "source": "Huntress Blog",
+      "summary": "14 Huntress SDRs moved into new roles in 2026, from sales to ops to engineering. See how six alumni got there and what the team does to make it happen.",
+      "title": "SDR Career Path: How Huntress SDRs Get Promoted",
+      "url": "https://www.huntress.com/blog/sdr-career-growth-launchpad",
+      "weight": 1.4
+    },
     "url:https://www.huntress.com/blog/shadow-ai-msp-security-conversation": {
       "cves": [],
       "kev": false,
@@ -8518,5 +8613,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-30T06:42:12.891991+00:00"
+  "updated": "2026-12-30T17:33:13.286733+00:00"
 }
