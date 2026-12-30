@@ -1936,20 +1936,6 @@
       "url": "https://therecord.media/germany-android-malware-infection",
       "weight": 1.0
     },
-    "url:https://therecord.media/ghana-cyberattack-financial-system": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/ghana-cyberattack-financial-system",
-      "publishable": true,
-      "published": "2026-11-30T21:15:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:38.755207+00:00",
-      "source": "The Record",
-      "summary": "Ghana\u2019s financial system is facing multiple cybersecurity incidents that have impacted dozens of banks, the country\u2019s central bank warned.",
-      "title": "Ghana warns of cyberattacks on financial system amid banking disruptions",
-      "url": "https://therecord.media/ghana-cyberattack-financial-system",
-      "weight": 1.0
-    },
     "url:https://therecord.media/google-ai-overview-ftc": {
       "cves": [],
       "kev": false,
@@ -1962,20 +1948,6 @@
       "summary": "Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the Federal Trade Commission.",
       "title": "Google agrees to $1 billion fine for requiring AI search for children",
       "url": "https://therecord.media/google-ai-overview-ftc",
-      "weight": 1.0
-    },
-    "url:https://therecord.media/google-allows-search-history-users-opt-out-ai-training": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
-      "publishable": true,
-      "published": "2026-11-30T21:30:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:38.755201+00:00",
-      "source": "The Record",
-      "summary": "Since the summer, Google users who didn't want their search results to train AI have lost those results. After protests, the company says it has a new, user-friendly policy.",
-      "title": "Google to stop blocking search history for users who opt not to share it for AI training",
-      "url": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
       "weight": 1.0
     },
     "url:https://therecord.media/google-gemini-cyberattack-ai": {
@@ -2286,6 +2258,20 @@
       "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
       "weight": 1.0
     },
+    "url:https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+      "publishable": true,
+      "published": "2026-12-30T22:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T22:13:35.929933+00:00",
+      "source": "The Record",
+      "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
+      "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+      "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+      "weight": 1.0
+    },
     "url:https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data": {
       "cves": [],
       "kev": false,
@@ -2510,6 +2496,20 @@
       "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
       "weight": 1.0
     },
+    "url:https://therecord.media/rhode-island-cancels-court-dates-after-incident": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+      "publishable": true,
+      "published": "2026-12-30T19:55:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T22:13:35.929943+00:00",
+      "source": "The Record",
+      "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court\u2019s Chief Justice to issue an executive order suspending court dates until January 6.",
+      "title": "Rhode Island cancels New Year court dates after cyberattack",
+      "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+      "weight": 1.0
+    },
     "url:https://therecord.media/rotterdam-port-cyberattack-data": {
       "cves": [],
       "kev": false,
@@ -2608,6 +2608,20 @@
       "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
       "weight": 1.0
     },
+    "url:https://therecord.media/singapore-cyberattacks-hiv-ai": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/singapore-cyberattacks-hiv-ai",
+      "publishable": true,
+      "published": "2026-12-30T18:30:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T22:13:35.929944+00:00",
+      "source": "The Record",
+      "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
+      "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+      "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+      "weight": 1.0
+    },
     "url:https://therecord.media/slovakia-cyberattack-government-office": {
       "cves": [],
       "kev": false,
@@ -2620,6 +2634,20 @@
       "summary": "Slovakia\u2019s Government Office \u2014 a body supporting the prime minister and cabinet \u2014 has taken some services offline as a precaution following a cyberattack.",
       "title": "Slovakia confirms cyberattack on government systems",
       "url": "https://therecord.media/slovakia-cyberattack-government-office",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+      "publishable": true,
+      "published": "2026-12-30T20:52:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T22:13:35.929941+00:00",
+      "source": "The Record",
+      "summary": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
+      "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+      "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
       "weight": 1.0
     },
     "url:https://therecord.media/social-security-cuts-links-to-state-systems-unemployment": {
@@ -3014,20 +3042,6 @@
       "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
       "weight": 1.5
     },
-    "url:https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
-      "publishable": true,
-      "published": "2026-11-30T22:00:04+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:37.956554+00:00",
-      "source": "Unit 42",
-      "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
-      "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
-      "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
-      "weight": 1.5
-    },
     "url:https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/": {
       "cves": [],
       "kev": false,
@@ -3182,6 +3196,20 @@
       "summary": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse With RMMs: The Needle in a Haystack appeared first on Unit 42 .",
       "title": "Abuse With RMMs: The Needle in a Haystack",
       "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+      "weight": 1.5
+    },
+    "url:https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+      "publishable": true,
+      "published": "2026-12-30T21:00:43+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T22:13:34.302130+00:00",
+      "source": "Unit 42",
+      "summary": "Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits. The post Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails appeared first on Unit 42 .",
+      "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+      "url": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
       "weight": 1.5
     },
     "url:https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/": {
@@ -4814,20 +4842,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-      "publishable": true,
-      "published": "2026-11-30T20:18:59+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:38.665730+00:00",
-      "source": "BleepingComputer",
-      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
-      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/": {
       "cves": [],
       "kev": false,
@@ -6234,20 +6248,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-      "publishable": true,
-      "published": "2026-11-30T21:26:26+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:38.665728+00:00",
-      "source": "BleepingComputer",
-      "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
-      "title": "Turnitin confirms student data exposed in education platform breach",
-      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/": {
       "cves": [],
       "kev": false,
@@ -6935,6 +6935,29 @@
       "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identifi",
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog": {
+      "cves": [
+        "CVE-2026-107101",
+        "CVE-2026-107105",
+        "CVE-2026-13403",
+        "CVE-2026-149566",
+        "CVE-2026-160616",
+        "CVE-2026-160618",
+        "CVE-2026-160619",
+        "CVE-2026-94182"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "publishable": true,
+      "published": "2026-12-30T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-30T22:13:32.804187+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware vCenter OS Command Injection Vulnerability CVE-2026-160616 PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability CVE-2026-160618 PaperCut MF External Control of File Name or Path Vulnerability CVE-2026-160619 PaperCut MF Deserialization of Untrusted Data Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates ",
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
       "weight": 1.8
     },
     "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01": {
@@ -8613,5 +8636,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-30T17:33:13.286733+00:00"
+  "updated": "2026-12-30T22:13:35.930137+00:00"
 }
