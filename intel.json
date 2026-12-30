@@ -304,22 +304,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
       "weight": 2.0
     },
-    "kev:CVE-2026-125160": {
-      "cves": [
-        "CVE-2026-125160"
-      ],
-      "kev": true,
-      "key": "kev:CVE-2026-125160",
-      "publishable": true,
-      "published": "2026-11-30T00:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:36.114780+00:00",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
-      "title": "CVE-2026-125160 TYPO3 TYPO3 CMS: TYPO3 CMS Information Disclosure Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
-      "weight": 2.0
-    },
     "kev:CVE-2026-125615": {
       "cves": [
         "CVE-2026-125615"
@@ -1006,22 +990,6 @@
       "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent\u2019s credentials.",
       "title": "CVE-2026-58073 Veeam Service Provider Console: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-      "weight": 2.0
-    },
-    "kev:CVE-2026-61500": {
-      "cves": [
-        "CVE-2026-61500"
-      ],
-      "kev": true,
-      "key": "kev:CVE-2026-61500",
-      "publishable": true,
-      "published": "2026-11-30T00:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T02:24:36.114790+00:00",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
-      "title": "CVE-2026-61500 Rejetto HTTP File Server (HFS): Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
       "weight": 2.0
     },
     "kev:CVE-2026-80325": {
@@ -8550,5 +8518,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-29T22:15:27.434378+00:00"
+  "updated": "2026-12-30T06:42:12.891991+00:00"
 }
