@@ -992,6 +992,22 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
       "weight": 2.0
     },
+    "kev:CVE-2026-160777": {
+      "cves": [
+        "CVE-2026-160777"
+      ],
+      "kev": true,
+      "key": "kev:CVE-2026-160777",
+      "publishable": true,
+      "published": "2026-12-31T00:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-31T16:29:12.626946+00:00",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+      "title": "CVE-2026-160777 Halo Service Solutions HaloPSA: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+      "weight": 2.0
+    },
     "kev:CVE-2026-161211": {
       "cves": [
         "CVE-2026-161211"
@@ -1301,20 +1317,6 @@
       "url": "https://blog.talosintelligence.com/the-good-chocolate/",
       "weight": 1.5
     },
-    "url:https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
-      "publishable": true,
-      "published": "2026-12-01T11:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:20.712197+00:00",
-      "source": "Cisco Talos",
-      "summary": "Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.",
-      "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
-      "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
-      "weight": 1.5
-    },
     "url:https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424": {
       "cves": [],
       "kev": false,
@@ -1542,6 +1544,20 @@
       "summary": "The Information Commission, Britain\u2019s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 \u2014 an \u201ceasily exploitable\u201d vulnerability in Oracle\u2019s WebLogic server first disclosed in 2017.",
       "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
       "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "publishable": true,
+      "published": "2026-12-31T14:37:00+00:00",
+      "ransomware": true,
+      "seen_at": "2026-12-31T16:29:16.441722+00:00",
+      "source": "The Record",
+      "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
       "weight": 1.0
     },
     "url:https://therecord.media/california-lawmakers-push-ai-safety-legislation": {
@@ -1824,6 +1840,20 @@
       "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
       "weight": 1.0
     },
+    "url:https://therecord.media/european-banks-shut-online-services-amid-ai-fears": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "publishable": true,
+      "published": "2026-12-31T11:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-31T16:29:16.441736+00:00",
+      "source": "The Record",
+      "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks \u2014 some after security breaches, others as a precaution \u2014 amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+      "title": "European banks shut off online services as cyberattacks surge",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "weight": 1.0
+    },
     "url:https://therecord.media/eurostar-cyberattack-europe-trains": {
       "cves": [],
       "kev": false,
@@ -1906,6 +1936,20 @@
       "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
       "title": "French law firm whose clients include Telegram\u2019s Durov confirms cyberattack",
       "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+      "weight": 1.0
+    },
+    "url:https://therecord.media/france-cyberattacks-website-offline": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/france-cyberattacks-website-offline",
+      "publishable": true,
+      "published": "2026-12-31T14:15:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-31T16:29:16.441731+00:00",
+      "source": "The Record",
+      "summary": "The French government took its tax website offline and suspended driver\u2019s license applications following a cyber intrusion, with Prime Minister S\u00e9bastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public services.",
+      "title": "France pulls the plug on state websites amid \u2018unprecedented\u2019 hacks",
+      "url": "https://therecord.media/france-cyberattacks-website-offline",
       "weight": 1.0
     },
     "url:https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children": {
@@ -2692,6 +2736,20 @@
       "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
       "weight": 1.0
     },
+    "url:https://therecord.media/spain-football-rfef-cyberattack": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://therecord.media/spain-football-rfef-cyberattack",
+      "publishable": true,
+      "published": "2026-12-31T13:15:00+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-31T16:29:16.441734+00:00",
+      "source": "The Record",
+      "summary": "Spain\u2019s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+      "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+      "url": "https://therecord.media/spain-football-rfef-cyberattack",
+      "weight": 1.0
+    },
     "url:https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat": {
       "cves": [],
       "kev": false,
@@ -3070,6 +3128,20 @@
       "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
       "weight": 1.5
     },
+    "url:https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "publishable": true,
+      "published": "2026-12-31T15:00:31+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-31T16:29:15.129822+00:00",
+      "source": "Unit 42",
+      "summary": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale. The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns appeared first on Unit 42 .",
+      "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "weight": 1.5
+    },
     "url:https://unit42.paloaltonetworks.com/future-of-oauth-threats/": {
       "cves": [],
       "kev": false,
@@ -3226,20 +3298,6 @@
       "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-      "publishable": true,
-      "published": "2026-12-01T16:10:33+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.164362+00:00",
-      "source": "BleepingComputer",
-      "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
-      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/": {
       "cves": [],
       "kev": false,
@@ -3336,20 +3394,6 @@
       "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
       "title": "Microsoft Defender fails to block malicious sites on iPhones",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-      "publishable": true,
-      "published": "2026-12-01T11:56:28+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.164367+00:00",
-      "source": "BleepingComputer",
-      "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
-      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/": {
@@ -3814,6 +3858,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "publishable": true,
+      "published": "2026-12-31T16:14:11+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-31T16:29:16.213902+00:00",
+      "source": "BleepingComputer",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/": {
       "cves": [],
       "kev": false,
@@ -4122,20 +4180,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-      "publishable": true,
-      "published": "2026-12-01T13:08:08+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.164366+00:00",
-      "source": "BleepingComputer",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
-      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/": {
       "cves": [],
       "kev": false,
@@ -4162,20 +4206,6 @@
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
       "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-      "publishable": true,
-      "published": "2026-12-01T10:47:28+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.164368+00:00",
-      "source": "BleepingComputer",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
-      "title": "CISA warns of hackers using AI tools to target federal agencies",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/": {
@@ -5322,20 +5352,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-      "publishable": true,
-      "published": "2026-12-01T14:18:36+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.164364+00:00",
-      "source": "BleepingComputer",
-      "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
-      "title": "Japan's largest power company JERA hacked, operations unaffected",
-      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/": {
       "cves": [],
       "kev": false,
@@ -6332,6 +6348,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "publishable": true,
+      "published": "2026-12-31T15:49:47+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-31T16:29:16.213911+00:00",
+      "source": "BleepingComputer",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/": {
       "cves": [],
       "kev": false,
@@ -6358,6 +6388,20 @@
       "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
       "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
       "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "publishable": true,
+      "published": "2026-12-31T08:15:23+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-31T16:29:16.213916+00:00",
+      "source": "BleepingComputer",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/": {
@@ -6486,20 +6530,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-      "publishable": true,
-      "published": "2026-12-01T15:01:11+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.164363+00:00",
-      "source": "BleepingComputer",
-      "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
-      "title": "Why the Service Desk Must Rethink Identity Verification",
-      "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/": {
       "cves": [
         "CVE-2026-145705"
@@ -6572,20 +6602,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-      "publishable": true,
-      "published": "2026-12-01T07:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.164370+00:00",
-      "source": "BleepingComputer",
-      "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
-      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/": {
       "cves": [],
       "kev": false,
@@ -6612,6 +6628,20 @@
       "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
       "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
       "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "publishable": true,
+      "published": "2026-12-31T14:45:30+00:00",
+      "ransomware": false,
+      "seen_at": "2026-12-31T16:29:16.213914+00:00",
+      "source": "BleepingComputer",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/": {
@@ -6958,23 +6988,6 @@
       "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware vCenter OS Command Injection Vulnerability CVE-2026-160616 PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability CVE-2026-160618 PaperCut MF External Control of File Name or Path Vulnerability CVE-2026-160619 PaperCut MF Deserialization of Untrusted Data Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates ",
       "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01": {
-      "cves": [
-        "CVE-2026-80466",
-        "CVE-2026-88850"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
-      "publishable": true,
-      "published": "2026-12-01T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:18.936946+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WAGO OS Linux are affected: custom wago_os_linux &lt;4.10.0 (70) installed on CC100 0751-9x01 (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux &lt;4.10.0 (70) installed on Edge Controller 0752-8303-8000-0002 (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux &lt;4.10.0 (70) installed on PFC100 G2 0750-811x-xxxx-xxxx (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux &lt;4.10.0 (70) installed on PFC200 G2 0750-821x-xxx-xxx (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux &lt;4.10.0 (70) installed on TP600 0762-420x-8000-000x, 0762-430x-8000-000x, 0762-520x-8000-000x, 0762-530x-8000-000x, 0762-620x-8000-000x, 0762-630x-8000-000x (CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-20",
-      "title": "WAGO OS Linux",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
       "weight": 1.8
     },
     "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01": {
@@ -7741,41 +7754,6 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
       "weight": 1.8
     },
-    "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01": {
-      "cves": [
-        "CVE-2026-128050",
-        "CVE-2026-128061",
-        "CVE-2026-128062"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-      "publishable": true,
-      "published": "2026-12-01T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:18.936934+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink &lt;26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062) CVSS Vendor Equipment v3 9.8 Innovar Healthcare BridgeLink 3 Vulnerabilities Use of Default Credentials, Insufficiently Protected Credentials, Weak Password Requirements Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Nextgen Healthcare - United States BridgeLink - United States Open Integration Engine - Germany Vulnerabilities Expand All + CVE-2026-128050 If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network",
-      "title": "Nextgen Healthcare Mirth Connect",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-      "weight": 1.8
-    },
-    "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02": {
-      "cves": [
-        "CVE-2026-125130",
-        "CVE-2026-126500"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-      "publishable": true,
-      "published": "2026-12-01T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:18.936943+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit &gt;=3.5.4|&lt;=3.7.0 (CVE-2026-125130, CVE-2026-126500) CVSS Vendor Equipment v3 9.1 OFFIS DCMTK Toolkit 2 Vulnerabilities Missing Authorization, Partial String Comparison Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-125130 An unauthenticated attacker could delete stored objects from a read-only storage area and insert different objects in their place. Read More 1 Affected Product OFFIS DCMTK Toolkit &gt;=3.5.4|&lt;=3.7.0 Product Status: known_affected Remediations Mitigation OFFIS DCMTK was notified of these vulnerabilities and has provided a fix. Mitigation The fix is included in the la",
-      "title": "OFFIS DCMTK (DICOM Toolkit)",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-      "weight": 1.8
-    },
     "url:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01": {
       "cves": [
         "CVE-2026-130825",
@@ -8222,20 +8200,6 @@
       "url": "https://www.huntress.com/blog/macos-tcc-privacy-controls",
       "weight": 1.4
     },
-    "url:https://www.huntress.com/blog/managed-espm-endpoint-attack-prevention": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/managed-espm-endpoint-attack-prevention",
-      "publishable": true,
-      "published": "2026-12-01T15:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.117279+00:00",
-      "source": "Huntress Blog",
-      "summary": "Managed ESPM is now available for endpoint attack prevention. Block ClickFix and rogue RMMs, and see what the internet sees before attackers get in.",
-      "title": "Endpoint Attack Prevention with Huntress Managed ESPM",
-      "url": "https://www.huntress.com/blog/managed-espm-endpoint-attack-prevention",
-      "weight": 1.4
-    },
     "url:https://www.huntress.com/blog/msp-tragic-quadrant-playbook": {
       "cves": [],
       "kev": false,
@@ -8650,5 +8614,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2026-12-31T06:38:11.757633+00:00"
+  "updated": "2026-12-31T16:29:16.441999+00:00"
 }
