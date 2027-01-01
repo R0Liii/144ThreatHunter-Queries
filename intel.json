@@ -1348,20 +1348,6 @@
       "url": "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/",
       "weight": 1.6
     },
-    "url:https://therecord.media/accenture-foxconn-ransomware-cyber": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/accenture-foxconn-ransomware-cyber",
-      "publishable": true,
-      "published": "2026-12-02T18:30:00+00:00",
-      "ransomware": true,
-      "seen_at": "2026-12-02T21:40:40.986668+00:00",
-      "source": "The Record",
-      "summary": "The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data.",
-      "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
-      "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
-      "weight": 1.0
-    },
     "url:https://therecord.media/agco-agriculture-company-ptx-hacked": {
       "cves": [],
       "kev": false,
@@ -1644,20 +1630,6 @@
       "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
       "weight": 1.0
     },
-    "url:https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
-      "publishable": true,
-      "published": "2026-12-02T17:55:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-02T21:40:40.986670+00:00",
-      "source": "The Record",
-      "summary": "In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries \"that impact the security of some cryptographic systems currently in use.\"",
-      "title": "Feds: AI firms disclosed \u2018recent discoveries\u2019 on cryptography; NSA wants quicker switch to quantum resistance",
-      "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
-      "weight": 1.0
-    },
     "url:https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS": {
       "cves": [],
       "kev": false,
@@ -1866,20 +1838,6 @@
       "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
       "title": "Fidelity becomes latest UK investment platform to report data breach",
       "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-      "weight": 1.0
-    },
-    "url:https://therecord.media/flock-safety-cameras-layoffs": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/flock-safety-cameras-layoffs",
-      "publishable": true,
-      "published": "2026-12-02T21:30:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-02T21:40:40.986656+00:00",
-      "source": "The Record",
-      "summary": "Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.",
-      "title": "Flock announces major staff reduction amid ongoing backlash",
-      "url": "https://therecord.media/flock-safety-cameras-layoffs",
       "weight": 1.0
     },
     "url:https://therecord.media/france-cyberattack-bred-breach": {
@@ -2540,20 +2498,6 @@
       "url": "https://therecord.media/rotterdam-port-cyberattack-data",
       "weight": 1.0
     },
-    "url:https://therecord.media/russia-kyiv-cyberattack-electricity": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/russia-kyiv-cyberattack-electricity",
-      "publishable": true,
-      "published": "2026-12-02T15:45:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-02T21:40:40.986673+00:00",
-      "source": "The Record",
-      "summary": "Russian hackers targeted the website of Kyiv\u2019s electricity distribution company, disrupting a service that residents rely on to navigate prolonged power outages caused by Russian strikes on Ukraine\u2019s energy infrastructure.",
-      "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
-      "url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
-      "weight": 1.0
-    },
     "url:https://therecord.media/russia-pharmacies-cyberattack-outage": {
       "cves": [],
       "kev": false,
@@ -2720,20 +2664,6 @@
       "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
       "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
       "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-      "weight": 1.0
-    },
-    "url:https://therecord.media/spyware-pegasus-poland-israel": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/spyware-pegasus-poland-israel",
-      "publishable": true,
-      "published": "2026-12-02T19:15:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-02T21:40:40.986665+00:00",
-      "source": "The Record",
-      "summary": "Polish Prime Minister Donald Tusk said the Israel-based manufacturer of powerful zero-click spyware had \u201cfull access\u201d to private data former Polish government officials collected from political opponents, including Tusk\u2019s wife, daughter and lawyer.",
-      "title": "NSO Group had \u2018full access\u2019 to data collected through spyware, Polish PM says",
-      "url": "https://therecord.media/spyware-pegasus-poland-israel",
       "weight": 1.0
     },
     "url:https://therecord.media/starlink-hack-vienna-students": {
@@ -3086,20 +3016,6 @@
       "summary": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited appeared first on Unit 42 .",
       "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
       "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-      "weight": 1.5
-    },
-    "url:https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
-      "publishable": true,
-      "published": "2026-12-02T15:00:42+00:00",
-      "ransomware": true,
-      "seen_at": "2026-12-02T21:40:39.143170+00:00",
-      "source": "Unit 42",
-      "summary": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42 .",
-      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
-      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
       "weight": 1.5
     },
     "url:https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/": {
@@ -3592,20 +3508,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-      "publishable": true,
-      "published": "2026-12-02T17:18:56+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-02T21:40:40.856519+00:00",
-      "source": "BleepingComputer",
-      "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability. [...]",
-      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/": {
       "cves": [],
       "kev": false,
@@ -3618,20 +3520,6 @@
       "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
       "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
       "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-      "publishable": true,
-      "published": "2026-12-02T19:30:57+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-02T21:40:40.856515+00:00",
-      "source": "BleepingComputer",
-      "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
-      "title": "AI pentest tool used to breach ISP\u2019s Linux servers, steal customer data",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/": {
@@ -3870,20 +3758,6 @@
       "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
       "title": "Australian agencies pause online services over holidays to thwart hackers",
       "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-      "publishable": true,
-      "published": "2026-12-02T21:06:22+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-02T21:40:40.856501+00:00",
-      "source": "BleepingComputer",
-      "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
-      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/": {
@@ -4618,20 +4492,6 @@
       "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
       "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-      "publishable": true,
-      "published": "2026-12-02T19:28:48+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-02T21:40:40.856517+00:00",
-      "source": "BleepingComputer",
-      "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
-      "title": "Foxconn confirms security breach after hackers demand $15 million",
-      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/": {
@@ -5480,6 +5340,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "publishable": true,
+      "published": "2027-01-01T13:31:39+00:00",
+      "ransomware": false,
+      "seen_at": "2027-01-01T22:18:54.077025+00:00",
+      "source": "BleepingComputer",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/": {
       "cves": [],
       "kev": false,
@@ -5520,20 +5394,6 @@
       "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
       "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
       "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-      "publishable": true,
-      "published": "2026-12-02T20:57:23+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-02T21:40:40.856511+00:00",
-      "source": "BleepingComputer",
-      "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
-      "title": "New TZRat Android malware silently livestreams victims\u2019 screens",
-      "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/": {
@@ -5660,20 +5520,6 @@
       "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
       "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-      "publishable": true,
-      "published": "2026-12-02T16:06:23+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-02T21:40:40.856521+00:00",
-      "source": "BleepingComputer",
-      "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
-      "title": "pCloud confirms hackers accessed encrypted password vaults",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/": {
@@ -6276,20 +6122,6 @@
       "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
       "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
       "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-      "publishable": true,
-      "published": "2026-12-02T13:05:42+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-02T21:40:40.856523+00:00",
-      "source": "BleepingComputer",
-      "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
-      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-      "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/": {
@@ -7656,20 +7488,6 @@
       "url": "https://www.huntress.com/blog/2026-rapid-response-rewind",
       "weight": 1.4
     },
-    "url:https://www.huntress.com/blog/ad-rms-the-forgery-crosses-the-trust": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/ad-rms-the-forgery-crosses-the-trust",
-      "publishable": true,
-      "published": "2026-12-02T14:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:40.982310+00:00",
-      "source": "Huntress Blog",
-      "summary": "A stolen AD RMS licensor private key is not a one-deployment problem. Across a trust, it forges identities that any trusting deployment honors, opening that deployment's own documents, which were never protected with the stolen key.",
-      "title": "AD RMS Part 3: The Forgery Crosses the Trust",
-      "url": "https://www.huntress.com/blog/ad-rms-the-forgery-crosses-the-trust",
-      "weight": 1.4
-    },
     "url:https://www.huntress.com/blog/ai-agent-governance-human-oversight": {
       "cves": [],
       "kev": false,
@@ -8378,5 +8196,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2027-01-01T12:54:23.694371+00:00"
+  "updated": "2027-01-01T22:18:54.211359+00:00"
 }
