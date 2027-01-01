@@ -1672,20 +1672,6 @@
       "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
       "weight": 1.0
     },
-    "url:https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
-      "publishable": true,
-      "published": "2026-12-01T16:59:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.237292+00:00",
-      "source": "The Record",
-      "summary": "The federal cyber agency published a brief advisory on agentic offensive frameworks (AOFs), saying it has observed platforms like Artex and Cairn used in a range of attacks on government agencies.",
-      "title": "CISA responding to \u2018numerous\u2019 AI attacks on federal, state agencies",
-      "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
-      "weight": 1.0
-    },
     "url:https://therecord.media/citrix-cyberattack-breach-cloud": {
       "cves": [],
       "kev": false,
@@ -1782,20 +1768,6 @@
       "summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
       "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
       "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
-      "weight": 1.0
-    },
-    "url:https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
-      "publishable": true,
-      "published": "2026-12-01T18:39:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.237289+00:00",
-      "source": "The Record",
-      "summary": "Cook County Illinois' Circuit Court faced a cyberattack and subsequent disruptions on Thanksgiving, and Alabama's state pension system had to take its site offline.",
-      "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
-      "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
       "weight": 1.0
     },
     "url:https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": {
@@ -2610,20 +2582,6 @@
       "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
       "weight": 1.0
     },
-    "url:https://therecord.media/securitalia-italy-security-company-fined-tracking-workers": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
-      "publishable": true,
-      "published": "2026-12-01T19:25:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.237287+00:00",
-      "source": "The Record",
-      "summary": "Italy's Privacy Guarantor said security provider Sicuritalia broke worker protection laws by automatically detecting their geographic location every two minutes without proper disclosure.",
-      "title": "Italian security firm fined for alleged secret tracking of workers\u2019 geolocations",
-      "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
-      "weight": 1.0
-    },
     "url:https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump": {
       "cves": [],
       "kev": false,
@@ -2820,20 +2778,6 @@
       "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
       "weight": 1.0
     },
-    "url:https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
-      "publishable": true,
-      "published": "2026-12-01T18:09:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.237291+00:00",
-      "source": "The Record",
-      "summary": "Cryptocurrency fraudsters are targeting tech startup founders by learning from public data about them, earning their trust and then finalizing with a meeting in-person, the FBI says.",
-      "title": "Tech startup founders get FBI warning about emerging crypto theft scam",
-      "url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
-      "weight": 1.0
-    },
     "url:https://therecord.media/texas-bank-cyberattack-ransomware": {
       "cves": [],
       "kev": false,
@@ -2974,20 +2918,6 @@
       "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
       "weight": 1.0
     },
-    "url:https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
-      "publishable": true,
-      "published": "2026-12-01T19:30:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.237281+00:00",
-      "source": "The Record",
-      "summary": "VKontakte, often described as Russia\u2019s equivalent of Facebook, returned to the App Store disguised as an app for dog owners. The company called it the \u201cbiggest update yet.\u201d",
-      "title": "Russia\u2019s VK sneaks back onto App Store disguised as an app for dog owners",
-      "url": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
-      "weight": 1.0
-    },
     "url:https://therecord.media/warner-senate-intelligence-ai": {
       "cves": [],
       "kev": false,
@@ -3044,20 +2974,6 @@
       "url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
       "weight": 1.5
     },
-    "url:https://unit42.paloaltonetworks.com/black-october/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://unit42.paloaltonetworks.com/black-october/",
-      "publishable": true,
-      "published": "2026-12-01T21:45:59+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:20.565316+00:00",
-      "source": "Unit 42",
-      "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Black October and This Moment in Cybersecurity appeared first on Unit 42 .",
-      "title": "Black October and This Moment in Cybersecurity",
-      "url": "https://unit42.paloaltonetworks.com/black-october/",
-      "weight": 1.5
-    },
     "url:https://unit42.paloaltonetworks.com/booba-project-extortion/": {
       "cves": [],
       "kev": false,
@@ -3070,20 +2986,6 @@
       "summary": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .",
       "title": "Booba Project: A New Extortion Group Targeting Healthcare",
       "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
-      "weight": 1.5
-    },
-    "url:https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
-      "publishable": true,
-      "published": "2026-12-01T23:00:43+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-02T21:40:39.143180+00:00",
-      "source": "Unit 42",
-      "summary": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise. The post Pushing the Boundaries of PPL: EDR Tampering via PPLhost appeared first on Unit 42 .",
-      "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
-      "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
       "weight": 1.5
     },
     "url:https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/": {
@@ -3168,20 +3070,6 @@
       "summary": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com\u2019s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .",
       "title": "The Com\u2019s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
       "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
-      "weight": 1.5
-    },
-    "url:https://unit42.paloaltonetworks.com/incident-response-tipping-point/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
-      "publishable": true,
-      "published": "2026-12-01T21:45:59+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:39.839537+00:00",
-      "source": "Unit 42",
-      "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions appeared first on Unit 42 .",
-      "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
-      "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
       "weight": 1.5
     },
     "url:https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/": {
@@ -3872,20 +3760,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-      "publishable": true,
-      "published": "2026-12-01T17:50:15+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.164360+00:00",
-      "source": "BleepingComputer",
-      "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
-      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/": {
       "cves": [],
       "kev": false,
@@ -4108,20 +3982,6 @@
       "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
       "title": "Booking.com warns of third-party breach exposing ID verification data",
       "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-      "publishable": true,
-      "published": "2026-12-01T18:07:57+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.164359+00:00",
-      "source": "BleepingComputer",
-      "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
-      "title": "Canada says AI-driven attack breached its export permit system",
-      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/": {
@@ -4548,20 +4408,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-      "publishable": true,
-      "published": "2026-12-01T21:59:05+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.164349+00:00",
-      "source": "BleepingComputer",
-      "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
-      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/": {
       "cves": [],
       "kev": false,
@@ -4686,20 +4532,6 @@
       "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
       "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-      "publishable": true,
-      "published": "2026-12-01T20:35:25+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.164356+00:00",
-      "source": "BleepingComputer",
-      "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
-      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/": {
@@ -6264,20 +6096,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-      "publishable": true,
-      "published": "2026-12-01T19:59:41+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:21.164358+00:00",
-      "source": "BleepingComputer",
-      "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
-      "title": "UK probes suspected AI-powered cyberattack on pensions department",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/": {
       "cves": [],
       "kev": false,
@@ -6402,6 +6220,20 @@
       "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
       "title": "New Vim flaw allows Linux, macOS command execution when opening files",
       "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "publishable": true,
+      "published": "2026-12-31T20:56:54+00:00",
+      "ransomware": false,
+      "seen_at": "2027-01-01T01:26:16.788903+00:00",
+      "source": "BleepingComputer",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/": {
@@ -6988,6 +6820,22 @@
       "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware vCenter OS Command Injection Vulnerability CVE-2026-160616 PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability CVE-2026-160618 PaperCut MF External Control of File Name or Path Vulnerability CVE-2026-160619 PaperCut MF Deserialization of Untrusted Data Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates ",
       "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "weight": 1.8
+    },
+    "url:https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog": {
+      "cves": [
+        "CVE-2026-160777"
+      ],
+      "kev": false,
+      "key": "url:https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "publishable": true,
+      "published": "2026-12-31T12:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2027-01-01T01:26:14.576947+00:00",
+      "source": "CISA Cybersecurity Advisories",
+      "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further est",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
       "weight": 1.8
     },
     "url:https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01": {
@@ -8314,20 +8162,6 @@
       "url": "https://www.huntress.com/blog/tragic-quadrant-everyday-pests",
       "weight": 1.4
     },
-    "url:https://www.huntress.com/blog/what-is-threat-hunting": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/what-is-threat-hunting",
-      "publishable": true,
-      "published": "2026-12-01T21:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:40.982314+00:00",
-      "source": "Huntress Blog",
-      "summary": "Huntress breaks down threat hunting, how the process works, which methodologies matter, and why human-led detection catches what automation misses.",
-      "title": "Threat Hunting: What It Is, How It Works, & Why It Matters",
-      "url": "https://www.huntress.com/blog/what-is-threat-hunting",
-      "weight": 1.4
-    },
     "url:https://www.huntress.com/blog/why-hackers-don't-need-passwords-anymore": {
       "cves": [],
       "kev": false,
@@ -8341,34 +8175,6 @@
       "title": "What Is Cookie Hijacking? Attacks & Prevention",
       "url": "https://www.huntress.com/blog/why-hackers-don't-need-passwords-anymore",
       "weight": 1.4
-    },
-    "url:https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
-      "publishable": true,
-      "published": "2026-12-01T17:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-01T22:46:19.068066+00:00",
-      "source": "Microsoft Security Blog",
-      "summary": "\u200bWe\u2019re honored that Microsoft has been named a Leader in the inaugural Gartner\u00ae Magic Quadrant\u2122 for Integrated Security Operations Center Systems. The post Microsoft named a Leader in the first-ever Gartner\u00ae Magic Quadrant\u2122 for Integrated Security Operations Center Systems appeared first on Microsoft Security Blog .",
-      "title": "Microsoft named a Leader in the first-ever Gartner\u00ae Magic Quadrant\u2122 for Integrated Security Operations Center Systems",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
-      "weight": 1.5
-    },
-    "url:https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-      "publishable": true,
-      "published": "2026-12-01T22:34:57+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-02T21:40:37.327902+00:00",
-      "source": "Microsoft Security Blog",
-      "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog .",
-      "title": "Threat actors use AI-assisted framework to target Linux systems",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-      "weight": 1.5
     },
     "url:https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/": {
       "cves": [],
@@ -8612,7 +8418,21 @@
       "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
       "weight": 1.5
+    },
+    "url:https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "publishable": true,
+      "published": "2026-12-31T20:00:00+00:00",
+      "ransomware": false,
+      "seen_at": "2027-01-01T01:26:14.857049+00:00",
+      "source": "Microsoft Security Blog",
+      "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .",
+      "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "weight": 1.5
     }
   },
-  "updated": "2026-12-31T16:29:16.441999+00:00"
+  "updated": "2027-01-01T01:26:17.213406+00:00"
 }
