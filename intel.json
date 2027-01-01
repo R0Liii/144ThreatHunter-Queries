@@ -3186,20 +3186,6 @@
       "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-      "publishable": true,
-      "published": "2026-12-02T08:54:02+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-02T21:40:40.856530+00:00",
-      "source": "BleepingComputer",
-      "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
-      "title": "Google upgrades Android security and scam protection features",
-      "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/": {
       "cves": [],
       "kev": false,
@@ -4590,20 +4576,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-      "publishable": true,
-      "published": "2026-12-02T10:16:28+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-02T21:40:40.856527+00:00",
-      "source": "BleepingComputer",
-      "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
-      "title": "FBI warns of scammers impersonating European venture capitalists",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/": {
       "cves": [],
       "kev": false,
@@ -5084,20 +5056,6 @@
       "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
       "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
       "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-      "publishable": true,
-      "published": "2026-12-02T11:31:04+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-02T21:40:40.856525+00:00",
-      "source": "BleepingComputer",
-      "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
-      "title": "HPE warns of hardcoded credentials in Networking COP platform",
-      "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/": {
@@ -7670,20 +7628,6 @@
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
       "weight": 1.8
     },
-    "url:https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
-      "publishable": true,
-      "published": "2026-12-02T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-02T21:40:37.067009+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "Military installations depend on critical infrastructure\u2014including electricity, water, transportation, communications, fuel and other essential services\u2014often owned and operated by private utilities, commercial partners, and local government.&nbsp; This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners. It is not a crisis-management or incident-response playbook. Instead, this guide focuses on steady-state preparedness before a crisis occurs. It outlines a practical, five-step framework that can help clarify shared dependencies and strengthen resilience: Identify key stakeholders across defense, federal, state, local and private sector organizations; Map mission dependencies and identify interdependencies and potential single points of f",
-      "title": "Defense Critical Infrastructure Community Coordination Guide",
-      "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
-      "weight": 1.8
-    },
     "url:https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises": {
       "cves": [],
       "kev": false,
@@ -8434,5 +8378,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2027-01-01T01:26:17.213406+00:00"
+  "updated": "2027-01-01T12:54:23.694371+00:00"
 }
