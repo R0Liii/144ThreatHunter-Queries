@@ -1198,20 +1198,6 @@
       "url": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
       "weight": 1.5
     },
-    "url:https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
-      "publishable": true,
-      "published": "2026-12-03T11:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:40.058220+00:00",
-      "source": "Cisco Talos",
-      "summary": "Talos reconstructed a UAT-10147 operation against a Vietnamese government server, tracing the actor\u2019s reconnaissance, credential attacks, and attempts to exploit web applications and ArcGIS services.",
-      "title": "Countering AI with AI: Reconstructing UAT-10147\u2019s observed operational attack chain",
-      "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
-      "weight": 1.5
-    },
     "url:https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/": {
       "cves": [
         "CVE-2026-142748",
@@ -2398,20 +2384,6 @@
       "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
       "weight": 1.0
     },
-    "url:https://therecord.media/ransomware-united-kingdom-ban": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/ransomware-united-kingdom-ban",
-      "publishable": true,
-      "published": "2026-12-03T13:30:00+00:00",
-      "ransomware": true,
-      "seen_at": "2026-12-04T01:10:41.175495+00:00",
-      "source": "The Record",
-      "summary": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks.",
-      "title": "UK moves forward on ransomware ban, waters down reporting requirements",
-      "url": "https://therecord.media/ransomware-united-kingdom-ban",
-      "weight": 1.0
-    },
     "url:https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches": {
       "cves": [],
       "kev": false,
@@ -2718,20 +2690,6 @@
       "summary": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency\u2019s offices.",
       "title": "Texas investigating cyberattack on state environmental agency",
       "url": "https://therecord.media/texas-cyberattack-environmental-outage",
-      "weight": 1.0
-    },
-    "url:https://therecord.media/uk-cryptography-cyber-encryption": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/uk-cryptography-cyber-encryption",
-      "publishable": true,
-      "published": "2026-12-03T15:15:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:41.175493+00:00",
-      "source": "The Record",
-      "summary": "Britain\u2019s National Cyber Security Centre said that a new threat to encryption affects algorithms \u201ccurrently in use\u201d and is independent from the theoretical attack on next-generation cryptography Anthropic warned about this week.",
-      "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
-      "url": "https://therecord.media/uk-cryptography-cyber-encryption",
       "weight": 1.0
     },
     "url:https://therecord.media/uk-labor-party-data-breach": {
@@ -3210,34 +3168,6 @@
       "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
       "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-      "publishable": true,
-      "published": "2026-12-03T10:20:08+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:41.068862+00:00",
-      "source": "BleepingComputer",
-      "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
-      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-      "publishable": true,
-      "published": "2026-12-03T07:25:58+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:41.068869+00:00",
-      "source": "BleepingComputer",
-      "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
-      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/": {
@@ -4210,20 +4140,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "publishable": true,
-      "published": "2026-12-03T14:14:17+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:41.068823+00:00",
-      "source": "BleepingComputer",
-      "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/": {
       "cves": [],
       "kev": false,
@@ -4874,20 +4790,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "publishable": true,
-      "published": "2026-12-03T15:01:11+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:41.068821+00:00",
-      "source": "BleepingComputer",
-      "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/": {
       "cves": [],
       "kev": false,
@@ -5534,20 +5436,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-      "publishable": true,
-      "published": "2026-12-03T09:08:34+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:41.068865+00:00",
-      "source": "BleepingComputer",
-      "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/": {
       "cves": [],
       "kev": false,
@@ -5814,6 +5702,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
       "weight": 1.0
     },
+    "url:https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+      "publishable": true,
+      "published": "2027-01-02T15:11:21+00:00",
+      "ransomware": false,
+      "seen_at": "2027-01-02T15:25:42.107452+00:00",
+      "source": "BleepingComputer",
+      "summary": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what BleepingComputer believes are the most impactful cybersecurity stories. [...]",
+      "title": "The biggest cybersecurity and cyberattack stories of 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+      "weight": 1.0
+    },
     "url:https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/": {
       "cves": [],
       "kev": false,
@@ -5854,20 +5756,6 @@
       "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
       "title": "Trend Micro discloses data breach after NemesIIS attacks",
       "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-      "weight": 1.0
-    },
-    "url:https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "publishable": true,
-      "published": "2026-12-03T11:33:14+00:00",
-      "ransomware": true,
-      "seen_at": "2026-12-04T01:10:41.068853+00:00",
-      "source": "BleepingComputer",
-      "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/": {
@@ -6194,20 +6082,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "publishable": true,
-      "published": "2026-12-03T13:30:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:41.068824+00:00",
-      "source": "BleepingComputer",
-      "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/": {
       "cves": [],
       "kev": false,
@@ -6235,22 +6109,6 @@
       "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
       "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
       "weight": 1.0
-    },
-    "url:https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog": {
-      "cves": [
-        "CVE-2026-87887"
-      ],
-      "kev": false,
-      "key": "url:https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "publishable": true,
-      "published": "2026-12-03T12:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:38.273641+00:00",
-      "source": "CISA Cybersecurity Advisories",
-      "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "weight": 1.8
     },
     "url:https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog": {
       "cves": [
@@ -7598,20 +7456,6 @@
       "url": "https://www.huntress.com/blog/detecting-artex-intrusions",
       "weight": 1.4
     },
-    "url:https://www.huntress.com/blog/device-code-phishing-m365-registrations": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/device-code-phishing-m365-registrations",
-      "publishable": true,
-      "published": "2026-12-03T14:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:40.982301+00:00",
-      "source": "Huntress Blog",
-      "summary": "Huntress is tracking an active device code phishing campaign resulting in hundreds of rogue device registrations in M365 environments",
-      "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
-      "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
-      "weight": 1.4
-    },
     "url:https://www.huntress.com/blog/drupal-webshell-attack": {
       "cves": [],
       "kev": false,
@@ -8138,5 +7982,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2027-01-02T06:37:05.157737+00:00"
+  "updated": "2027-01-02T15:25:42.367798+00:00"
 }
