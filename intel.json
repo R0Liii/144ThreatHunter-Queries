@@ -1168,22 +1168,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
       "weight": 2.0
     },
-    "kev:CVE-2026-87887": {
-      "cves": [
-        "CVE-2026-87887"
-      ],
-      "kev": true,
-      "key": "kev:CVE-2026-87887",
-      "publishable": true,
-      "published": "2026-12-03T00:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:37.995295+00:00",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "title": "CVE-2026-87887 Acronis Acronis Backup: Acronis Acronis Backup Incorrect Authorization Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
-      "weight": 2.0
-    },
     "kev:CVE-2026-94182": {
       "cves": [
         "CVE-2026-94182"
@@ -2916,20 +2900,6 @@
       "summary": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .",
       "title": "Booba Project: A New Extortion Group Targeting Healthcare",
       "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
-      "weight": 1.5
-    },
-    "url:https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
-      "publishable": true,
-      "published": "2026-12-02T23:00:38+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:39.839534+00:00",
-      "source": "Unit 42",
-      "summary": "Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential. The post Perspectives on the Cryptographic Threat Horizon appeared first on Unit 42 .",
-      "title": "Perspectives on the Cryptographic Threat Horizon",
-      "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
       "weight": 1.5
     },
     "url:https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/": {
@@ -5480,20 +5450,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-      "publishable": true,
-      "published": "2026-12-02T22:32:39+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:41.068873+00:00",
-      "source": "BleepingComputer",
-      "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
-      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/": {
       "cves": [],
       "kev": false,
@@ -7938,20 +7894,6 @@
       "url": "https://www.huntress.com/blog/why-hackers-don't-need-passwords-anymore",
       "weight": 1.4
     },
-    "url:https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-      "publishable": true,
-      "published": "2026-12-03T02:34:26+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:38.478618+00:00",
-      "source": "Microsoft Security Blog",
-      "summary": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog .",
-      "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-      "weight": 1.5
-    },
     "url:https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/": {
       "cves": [],
       "kev": false,
@@ -8196,5 +8138,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2027-01-01T22:18:54.211359+00:00"
+  "updated": "2027-01-02T06:37:05.157737+00:00"
 }
