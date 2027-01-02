@@ -1273,20 +1273,6 @@
       "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
       "weight": 1.5
     },
-    "url:https://blog.talosintelligence.com/the-good-chocolate/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://blog.talosintelligence.com/the-good-chocolate/",
-      "publishable": true,
-      "published": "2026-12-03T19:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:40.058211+00:00",
-      "source": "Cisco Talos",
-      "summary": "Who can resist skipping straight to the \"Good Chocolate\" in an advent calendar? Hazel and Nick Biasini show you how to do the same with agentic defense, finding the most practical guardrails and deception tactics that move the needle.",
-      "title": "The Good Chocolate",
-      "url": "https://blog.talosintelligence.com/the-good-chocolate/",
-      "weight": 1.5
-    },
     "url:https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424": {
       "cves": [],
       "kev": false,
@@ -1740,20 +1726,6 @@
       "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
       "weight": 1.0
     },
-    "url:https://therecord.media/ec-says-meta-likely-broke-law-scam-ads": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
-      "publishable": true,
-      "published": "2026-12-03T20:18:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:41.175478+00:00",
-      "source": "The Record",
-      "summary": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
-      "title": "European Commission: Meta likely broke the law by allowing scam ads",
-      "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
-      "weight": 1.0
-    },
     "url:https://therecord.media/european-banks-shut-online-services-amid-ai-fears": {
       "cves": [],
       "kev": false,
@@ -1808,20 +1780,6 @@
       "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
       "title": "Fidelity becomes latest UK investment platform to report data breach",
       "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-      "weight": 1.0
-    },
-    "url:https://therecord.media/france-cyberattack-bred-breach": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/france-cyberattack-bred-breach",
-      "publishable": true,
-      "published": "2026-12-03T16:15:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:41.175490+00:00",
-      "source": "The Record",
-      "summary": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers\u2019 personal and banking information.",
-      "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
-      "url": "https://therecord.media/france-cyberattack-bred-breach",
       "weight": 1.0
     },
     "url:https://therecord.media/france-cyberattack-ransomware-anubis": {
@@ -2438,20 +2396,6 @@
       "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court\u2019s Chief Justice to issue an executive order suspending court dates until January 6.",
       "title": "Rhode Island cancels New Year court dates after cyberattack",
       "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
-      "weight": 1.0
-    },
-    "url:https://therecord.media/rotterdam-port-cyberattack-data": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://therecord.media/rotterdam-port-cyberattack-data",
-      "publishable": true,
-      "published": "2026-12-03T17:45:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:41.175487+00:00",
-      "source": "The Record",
-      "summary": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
-      "title": "Port of Rotterdam investigating theft of employee data",
-      "url": "https://therecord.media/rotterdam-port-cyberattack-data",
       "weight": 1.0
     },
     "url:https://therecord.media/russia-pharmacies-cyberattack-outage": {
@@ -3984,20 +3928,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
       "weight": 1.0
     },
-    "url:https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "publishable": true,
-      "published": "2026-12-03T19:21:39+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:41.068819+00:00",
-      "source": "BleepingComputer",
-      "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "weight": 1.0
-    },
     "url:https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/": {
       "cves": [
         "CVE-2026-136858"
@@ -4378,6 +4308,20 @@
       "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
       "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/foxit-cyberattack-exposes-credentials-for-up-to-5-000-organizations/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/foxit-cyberattack-exposes-credentials-for-up-to-5-000-organizations/",
+      "publishable": true,
+      "published": "2027-01-02T20:28:58+00:00",
+      "ransomware": false,
+      "seen_at": "2027-01-02T20:48:58.756609+00:00",
+      "source": "BleepingComputer",
+      "summary": "PDF software company Foxit has disclosed a cyberattack affecting multiple services, with hackers potentially accessing authentication credentials for up to 5,000 customer organizations. [...]",
+      "title": "Foxit cyberattack exposes credentials for up to 5,000 organizations",
+      "url": "https://www.bleepingcomputer.com/news/security/foxit-cyberattack-exposes-credentials-for-up-to-5-000-organizations/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/": {
@@ -5532,6 +5476,20 @@
       "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
       "title": "Resy dining reservation service taken offline after security incident",
       "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "weight": 1.0
+    },
+    "url:https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/": {
+      "cves": [],
+      "kev": false,
+      "key": "url:https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+      "publishable": true,
+      "published": "2027-01-02T16:04:44+00:00",
+      "ransomware": false,
+      "seen_at": "2027-01-02T20:48:58.756617+00:00",
+      "source": "BleepingComputer",
+      "summary": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware. [...]",
+      "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+      "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
       "weight": 1.0
     },
     "url:https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/": {
@@ -7640,20 +7598,6 @@
       "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
       "weight": 1.4
     },
-    "url:https://www.huntress.com/blog/operation-broken-ledger": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.huntress.com/blog/operation-broken-ledger",
-      "publishable": true,
-      "published": "2026-12-03T18:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T13:55:12.958516+00:00",
-      "source": "Huntress Blog",
-      "summary": "Operation Broke Ledger put 60+ scrambaiters, hackers, and law enforcement in Tampa for a week. See what Huntress learned fighting cybercrime as a network.",
-      "title": "Operation Broken Ledger: Scrambaiters Take on Cybercrime",
-      "url": "https://www.huntress.com/blog/operation-broken-ledger",
-      "weight": 1.4
-    },
     "url:https://www.huntress.com/blog/quickbooks-tech-support-scam": {
       "cves": [],
       "kev": false,
@@ -7737,20 +7681,6 @@
       "title": "What Is Cookie Hijacking? Attacks & Prevention",
       "url": "https://www.huntress.com/blog/why-hackers-don't-need-passwords-anymore",
       "weight": 1.4
-    },
-    "url:https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/": {
-      "cves": [],
-      "kev": false,
-      "key": "url:https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-      "publishable": true,
-      "published": "2026-12-03T17:00:00+00:00",
-      "ransomware": false,
-      "seen_at": "2026-12-04T01:10:38.478609+00:00",
-      "source": "Microsoft Security Blog",
-      "summary": "This month\u2019s In the Loop focuses on their practical implications for security, endpoint, and identity teams. The post What&#8217;s new in Microsoft Security: December 2026 appeared first on Microsoft Security Blog .",
-      "title": "What\u2019s new in Microsoft Security: December 2026",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-      "weight": 1.5
     },
     "url:https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/": {
       "cves": [],
@@ -7982,5 +7912,5 @@
       "weight": 1.5
     }
   },
-  "updated": "2027-01-02T15:25:42.367798+00:00"
+  "updated": "2027-01-02T20:48:59.097261+00:00"
 }
